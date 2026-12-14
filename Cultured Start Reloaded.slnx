@@ -1,0 +1,11 @@
+<Solution>
+  <Configurations>
+    <BuildType Name="Debug" />
+    <BuildType Name="Release" />
+    <Platform Name="x64" />
+  </Configurations>
+  <Project Path="Cultured Start Reloaded.csproj">
+    <Platform Project="x64" />
+  </Project>
+  <Project Path="tests/Cultured Start Reloaded.Tests.csproj" />
+</Solution>

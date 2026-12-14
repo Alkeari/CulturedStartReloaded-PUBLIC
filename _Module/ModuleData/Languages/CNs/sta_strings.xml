@@ -1,0 +1,2420 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" type="string">
+  <tags>
+    <tag language="简体中文" />
+  </tags>
+  <strings>
+    <string id="CSR_StartApplied" text="“文化开局”已成功应用。" />
+    <string id="CSR_StoryProgress_Title" text="剧情进度" />
+    <string id="CSR_StoryProgress_Desc" text="选择您希望从哪个进度开始主线剧情。 教程始终会被跳过。 所有之前的任务步骤都将自动完成。" />
+    <string id="CSR_Story_Phase1" text="龙旗：开始" />
+    <string id="CSR_Story_Phase1_Desc" text="完成新手教程后，您将开始“龙旗调查”任务，重建您的家族，并寻找龙旗碎片。" />
+    <string id="CSR_Story_Phase2" text="帝国 vs 反抗帝国：开始" />
+    <string id="CSR_Story_Phase2_Desc" text="选择您的阵营，并准备好您的龙旗。帝国与敌对势力之间的战争已经开始。" />
+    <string id="CSR_Story_Phase3" text="最终战争：开始" />
+    <string id="CSR_Story_Phase3_Desc" text="阴谋已揭露，最终与敌对王国的战争即将开始。" />
+    <string id="CSR_Story_Complete" text="故事已完成" />
+    <string id="CSR_Story_Complete_Desc" text="从游戏开始时，所有主要任务都已经完成。 您可以在沙盒模式下自由探索，无需进行任何主线任务。" />
+    <string id="CSR_Commoner_Option" text="从平民开始" />
+    <string id="CSR_Commoner_Desc" text="你将独自踏上旅程，起步于平凡。" />
+    <string id="CSR_Monarch_Option" text="作为君主统治" />
+    <string id="CSR_Monarch_Desc" text="你是一个国家的统治者。" />
+    <string id="CSR_LandedVassal_Option" text="作为贵族，为国王效力，并拥有土地" />
+    <string id="CSR_LandedVassal_Desc" text="你效忠于一位领主，并管理着一片领地。" />
+    <string id="CSR_LandlessVassal_Option" text="作为贵族，为国王效力，但不拥有领地" />
+    <string id="CSR_LandlessVassal_Desc" text="你效忠于一位领主，但没有自己的领地。" />
+    <string id="CSR_Mercenary_Option" text="作为雇佣兵" />
+    <string id="CSR_Mercenary_Desc" text="你为出价最高者挥剑效命。" />
+    <string id="CSR_Outlaw_Option" text="过上亡命之徒的生活" />
+    <string id="CSR_Outlaw_Desc" text="一个王国想要你的命；你的队伍生活在它的法律之外。" />
+    <string id="CSR_Caravan_Option" text="领导商队" />
+    <string id="CSR_Caravan_Desc" text="你将从拥有一批驮畜、贸易商品和护卫队，并沿着一条贸易路线开始游戏。" />
+    <string id="CSR_Rebel_Option" text="作为叛军领袖开始游戏" />
+    <string id="CSR_Rebel_Desc" text="你控制着一座城堡，正公开反抗它的领地。" />
+    <string id="CSR_Settlement_Title" text="选择你的领地" />
+    <string id="CSR_Settlement_Auto" text="由管家分配" />
+    <string id="CSR_Location_Auto" text="让命运决定" />
+    <string id="CSR_Resource_Gold" text="第纳尔" />
+    <string id="CSR_Resource_Influence" text="影响力" />
+    <string id="CSR_Resource_Troops" text="士兵" />
+    <string id="CSR_Resource_Level" text="等级" />
+    <string id="CSR_Gear_SlotTitle" text="武器栏 {SLOT}" />
+    <string id="CSR_Gear_KeepAuto" text="保留自动装备" />
+    <string id="CSR_Gear_KeepAuto_Desc" text="保留此装备栏生成的任何装备。" />
+    <string id="CSR_Gear_OneHandedSword" text="单手剑" />
+    <string id="CSR_Gear_OneHandedSword_Desc" text="一把单手剑，适合配合盾牌使用。" />
+    <string id="CSR_Gear_OneHandedAxe" text="单手斧" />
+    <string id="CSR_Gear_OneHandedAxe_Desc" text="一把单手斧，擅长攻击盾牌。" />
+    <string id="CSR_Gear_Mace" text="钉头锤" />
+    <string id="CSR_Gear_Mace_Desc" text="一种钝器，可以击碎盔甲，并使人失去战斗能力。" />
+    <string id="CSR_Gear_TwoHandedSword" text="双手剑" />
+    <string id="CSR_Gear_TwoHandedSword_Desc" text="一把出色的长刃武器，拥有出色的攻击范围和挥砍能力。" />
+    <string id="CSR_Gear_TwoHandedAxe" text="双手斧" />
+    <string id="CSR_Gear_TwoHandedAxe_Desc" text="一种沉重的双手斧或锤，用于造成毁灭性的打击。" />
+    <string id="CSR_Gear_Spear" text="矛" />
+    <string id="CSR_Gear_Spear_Desc" text="适合在战线中刺击的长柄武器；无法进行骑枪冲刺。" />
+    <string id="CSR_Gear_Lance" text="骑兵长矛" />
+    <string id="CSR_Gear_Lance_Desc" text="一种骑兵长矛，用于骑兵冲锋时用手臂固定。" />
+    <string id="CSR_Gear_ThrowingAxe" text="飞斧" />
+    <string id="CSR_Gear_ThrowingAxe_Desc" text="沉重的投掷斧，近距离攻击时具有强大的破坏力。" />
+    <string id="CSR_Gear_Javelin" text="标枪" />
+    <string id="CSR_Gear_Javelin_Desc" text="投掷的长矛，能够穿透盔甲和盾牌。" />
+    <string id="CSR_Gear_ThrowingKnife" text="飞刀" />
+    <string id="CSR_Gear_ThrowingKnife_Desc" text="轻巧、快速的投掷武器，通常成批携带。" />
+    <string id="CSR_Gear_Bow" text="弓" />
+    <string id="CSR_Gear_Bow_Desc" text="一把弓；建议搭配一筒箭使用。" />
+    <string id="CSR_Gear_Crossbow" text="弩" />
+    <string id="CSR_Gear_Crossbow_Desc" text="一把弩；建议搭配一箱弩箭。" />
+    <string id="CSR_Gear_SmallShield" text="小盾" />
+    <string id="CSR_Gear_SmallShield_Desc" text="一种轻便、快速的小盾或圆形盾牌。" />
+    <string id="CSR_Gear_LargeShield" text="大盾" />
+    <string id="CSR_Gear_LargeShield_Desc" text="一个宽大的盾牌，防护范围广。" />
+    <string id="CSR_Gear_Arrows" text="箭" />
+    <string id="CSR_Gear_Arrows_Desc" text="一筒箭，供您的弓使用。" />
+    <string id="CSR_Gear_Bolts" text="弩矢" />
+    <string id="CSR_Gear_Stone" text="石块" />
+    <string id="CSR_Gear_Stone_Desc" text="一袋投掷用的石块；朴实、无声，且无需花费。" />
+    <string id="CSR_Gear_Bolts_Desc" text="一套弩箭，用于您的弩。" />
+    <string id="CSR_Gear_Picker_Desc" text="所有符合条件的物品，按最高等级排序；可按名称、类型或等级进行搜索。" />
+    <string id="CSR_Gear_Picker_Confirm" text="拿起它" />
+    <string id="CSR_Gear_Picker_Cancel" text="算了" />
+    <string id="CSR_Gear_ItemLabel" text="{ITEM_NAME} (等级 {TIER})" />
+    <string id="CSR_Gear_ItemLabelClass" text="{ITEM_NAME} (品质：{TIER}，类型：{CLASS})" />
+    <string id="CSR_Gear_ItemHint" text="等级：{TIER} {TYPE}。文化：{CULTURE}。价值：{VALUE} 金币。重量：{WEIGHT}。" />
+    <string id="CSR_Gear_NoCulture" text="无" />
+    <string id="CSR_StartPartial" text="您的初始设置已生效，但部分设置已恢复到默认状态：" />
+    <string id="CSR_Fallback_Family" text="部分亲属关系无法创建。" />
+    <string id="CSR_Fallback_Companion" text="您的部分同伴无法加入您。" />
+    <string id="CSR_Fallback_Troop" text="您的部分部队无法集结。" />
+    <string id="CSR_Fallback_Equipment" text="您的部分装备无法发放。" />
+    <string id="CSR_Fallback_Resource" text="部分初始资源无法分配。" />
+    <string id="CSR_Fallback_Location" text="由于您选择的地点无法使用，所以您将从附近的地点开始游戏。" />
+    <string id="CSR_Fallback_Garrison" text="你的城堡或城镇无法获得士兵来防御。" />
+    <string id="CSR_Fallback_Realm" text="您的领地中的一部分无法按照您设定的方式建立。" />
+    <string id="CSR_Fallback_Standing" text="您的部分荣誉称号可能无法授予。" />
+    <string id="CSR_Fallback_Rising" text="你的反抗计划中，有一部分未能实现。" />
+    <string id="CSR_Fallback_Culture" text="您的文化特性未能完全应用。" />
+    <string id="CSR_Fallback_Narrative" text="您的部分人生轨迹可能无法应用。" />
+    <string id="CSR_Fallback_Story" text="主线剧情无法推进到您选择的进度。" />
+    <string id="CSR_Fallback_Other" text="你选择的某些选项在游戏开始时无法生效。" />
+    <string id="CSR_KingdomNameTemplate" text="{CLAN_NAME} 王国" />
+    <string id="CSR_KingdomName_Title" text="命名你的王国" />
+    <string id="CSR_KingdomName_Desc" text="选择一个名字，让你的领地在历史中被铭记。" />
+    <string id="CSR_KingdomName_Confirm" text="宣告王国降临" />
+    <string id="CSR_KingdomName_Cancel" text="保留当前名称" />
+    <string id="CSR_KingdomName_Own" text="自行命名王国" />
+    <string id="CSR_RealmPat_AdjNoun" text="{ADJ} {NOUN}" />
+    <string id="CSR_RealmPat_AdjNounPlace" text="{PLACE}的{ADJ} {NOUN}" />
+    <string id="CSR_RealmPat_NounPlace" text="{PLACE}的{NOUN}" />
+    <string id="CSR_RealmPat_PlaceNoun" text="{PLACE} {NOUN}" />
+    <string id="CSR_RealmTitle_The" text="{NAME}" />
+    <string id="CSR_RealmTitle_OfPlace" text="{PLACE}的{NAME}领地" />
+    <string id="CSR_RulerTitle_King" text="国王" />
+    <string id="CSR_RulerTitle_Queen" text="女王" />
+    <string id="CSR_RealmDom_Coast" text="沿海地区" />
+    <string id="CSR_RealmDom_Downs" text="平原" />
+    <string id="CSR_RealmDom_Fens" text="沼泽" />
+    <string id="CSR_RealmDom_Frontier" text="边境" />
+    <string id="CSR_RealmDom_Headlands" text="岬地" />
+    <string id="CSR_RealmDom_Highlands" text="高原" />
+    <string id="CSR_RealmDom_Hills" text="丘陵" />
+    <string id="CSR_RealmDom_Marches" text="边境" />
+    <string id="CSR_RealmDom_Moors" text="沼泽" />
+    <string id="CSR_RealmDom_Passes" text="山路隘口" />
+    <string id="CSR_RealmDom_Plains" text="平原" />
+    <string id="CSR_RealmDom_Reaches" text="郡" />
+    <string id="CSR_RealmDom_Rivers" text="河流" />
+    <string id="CSR_RealmDom_Shores" text="海岸" />
+    <string id="CSR_RealmDom_Steppe" text="草原" />
+    <string id="CSR_RealmDom_Straits" text="海峡" />
+    <string id="CSR_RealmDom_Vales" text="山谷" />
+    <string id="CSR_RealmDom_Waters" text="水域" />
+    <string id="CSR_RealmDom_Wilds" text="荒野" />
+    <string id="CSR_RealmDom_Wolds" text="丘陵" />
+    <string id="CSR_RealmPat_AdjDomain" text="{ADJ} {DOMAIN}" />
+    <string id="CSR_RealmPat_AdjNounDomain" text="{ADJ}{DOMAIN}的{NOUN}" />
+    <string id="CSR_RealmPat_DomainNoun" text="{DOMAIN} {NOUN}" />
+    <string id="CSR_RealmPat_NounDomain" text="{DOMAIN}的{NOUN}" />
+    <string id="CSR_Name_Prompt_Title" text="你的名字" />
+    <string id="CSR_Name_Prompt_Desc" text="你叫什么名字？" />
+    <string id="CSR_ClanName_Prompt_Title" text="您的家族" />
+    <string id="CSR_ClanName_Prompt_Desc" text="您的贵族家族叫什么名字？" />
+    <string id="CSR_Name_Confirm" text="使用此名称" />
+    <string id="CSR_Lore_Claim1" text="{REALM}的王冠由{RULER}{FOUNDER}传下，他提出对{SEAT}的旧宣称并凭借武力强行夺取了它，而非经由任何宫廷的许可。" />
+    <string id="CSR_Lore_Claim2" text="{RULER}{FOUNDER}在{SEAT}宣告建立{REALM}，其宣称比实际占据这片领地还要久远，最终一切都以刀剑决断。" />
+    <string id="CSR_Lore_Claim3" text="{RULER} {FOUNDER} 他征服了{SEAT}，并在同年在那里加冕。前任的统治者从未承认这一领土归属。统治者的家族：{CLAN}。" />
+    <string id="CSR_Lore_Settle1" text="在{SEAT}，{RULER} {FOUNDER} 举起了{REALM}的王冠，这片土地原本属于一个衰弱的王国，但王国已经失去了对它的控制，因此很少有人提出异议。" />
+    <string id="CSR_Lore_Settle2" text="{REALM} 最初只是围绕着{SEAT}这个城镇的一个小区域。在人们称其为王国之前很久，{RULER}，即{FOUNDER}，就已经统治着这片土地。" />
+    <string id="CSR_Lore_Settle3" text="{CLAN}家族的{RULER}{FOUNDER}在无人防守的{SEAT}宣告建立{REALM}，并公然挑衅邻国，看谁敢提出异议。" />
+    <string id="CSR_Lore_Sworn1" text="与创始人一同建立基业的家族，在同一时期就被认为是贵族，他们拥有自己的领地，但需要承诺在战争中效忠于创始人。" />
+    <string id="CSR_Lore_Sworn2" text="那些早早效忠的人，立刻被授予土地和爵位，而他们的后代从未让王室忘记谁先效忠。" />
+    <string id="CSR_Lore_Sworn3" text="它的贵族身份并非世袭而来，而是通过努力获得的，其地位是在建国初期，由最初的同伴们共同提升而来的。" />
+    <string id="CSR_Lore_Alone1" text="当时，没有哪个强大的家族与创始人一同出席宣誓仪式。这个王国的基础建立在一个家族的实力之上，以及那些能够被说服加入其中的人。" />
+    <string id="CSR_Lore_Alone2" text="它几乎没有古老的贵族传统，它的统治者认为这是自由，而它的邻国则认为这是弱点。" />
+    <string id="CSR_Lore_Alone3" text="这个家族是统治者的开创者，他们独自掌控着这片领地，而他们所获得的每一位领主，都必须通过努力争取，而不是通过继承获得。" />
+    <string id="CSR_Lore_Culture1" text="这里的居民保留着{CULTURE}的传统习俗，而且他们的宫廷比大多数地方更加严格地遵守这些习俗。" />
+    <string id="CSR_Lore_Culture2" text="它继承了这片土地，也继承了{CULTURE}的法律和纷争。" />
+    <string id="CSR_Lore_Culture3" text="无论地图上显示什么，在言语、礼仪和厅堂的布置上，这里都充满了{CULTURE}的文化气息。" />
+    <string id="CSR_Lore_Close1" text="它是否会超越其创始人的影响力，这个问题已经开始被周围的人们公开讨论。" />
+    <string id="CSR_Lore_Close2" text="维系它的力量是近期的，而所有人都清楚地知道，皇冠和传统是截然不同的。" />
+    <string id="CSR_Lore_Close3" text="它的边界是用一个朝代的墨水画出的，而没有人知道这墨水究竟会渗透到多深。" />
+    <string id="CSR_HeroLore_BornPlain" text="{NAME} 拥有 {CULTURE} 的血统。" />
+    <string id="CSR_HeroLore_Sworn1" text="{NAME}是{CLAN}的领袖，他在王国建立之初就被封为领主，并居住在{SEAT}。至于这份荣誉是靠实力获得的，还是仅仅因为时机合适，其他地方的人们对此仍在争论。" />
+    <string id="CSR_HeroLore_Sworn2" text="{NAME}出身于{CLAN}，很早就表达了忠诚，并因此获得了{SEAT}作为奖励，但他经常提醒国王，这份忠诚是先于一切的。" />
+    <string id="CSR_HeroLore_Sworn3" text="{CLAN}家族为了向新王国宣誓效忠，获得了{SEAT}的领地。{NAME}履行这份誓言，比许多人预期的要好。" />
+    <string id="CSR_HeroLore_Rebel1" text="{NAME} 带领{CLAN}加入了叛乱，为了一个崇高的目标，他冒着损害自己声誉的风险。" />
+    <string id="CSR_HeroLore_Rebel2" text="{CLAN} 家族加入了由 {NAME} 领导的叛乱，他们与那些没有加入的人相比，实际上没有什么可失去的。" />
+    <string id="CSR_HeroLore_Rebel3" text="{NAME}是{CLAN}的领主，也是最早加入叛乱的人之一。最终结果将决定他的行为是勇敢还是鲁莽。" />
+    <string id="CSR_HeroLore_Station_Monarch" text="{SUBJECT}现在戴上了由{POSSESSIVE}亲手铸就的王冠。" />
+    <string id="CSR_HeroLore_Station_Rebel" text="{SUBJECT} 现在领导着一个家族，该家族公开起义。" />
+    <string id="CSR_HeroLore_Station_Landed" text="{SUBJECT} 现在拥有土地，并已向一位统治者宣誓效忠。" />
+    <string id="CSR_HeroLore_Station_Landless" text="{SUBJECT} 现在效力于一位统治者，并希望能够得到土地。" />
+    <string id="CSR_HeroLore_Station_Merc" text="现在，{SUBJECT} 领导着一支雇佣兵队伍，他们为了报酬而战斗。" />
+    <string id="CSR_HeroLore_Station_Outlaw" text="{SUBJECT}如今流亡于大道之上，而大道之上也流传着{POSSESSIVE}名字。" />
+    <string id="CSR_HeroLore_Station_Caravan" text="{SUBJECT} 现在靠在地图上运输货物为生。" />
+    <string id="CSR_HeroLore_Station_Commoner" text="{SUBJECT}如今启程远行，身边除了{SUBJECT_LOWER}能随身携带的物品外几乎一无所有。" />
+    <string id="CSR_HeroLore_SheCap" text="她" />
+    <string id="CSR_HeroLore_HeCap" text="他" />
+    <string id="CSR_HeroLore_She" text="她" />
+    <string id="CSR_HeroLore_He" text="他" />
+    <string id="CSR_HeroLore_Her" text="她的" />
+    <string id="CSR_HeroLore_His" text="他的" />
+    <string id="CSR_RealmAdj_Golden" text="金色的" />
+    <string id="CSR_RealmAdj_Sovereign" text="主权" />
+    <string id="CSR_RealmAdj_Imperial" text="帝制" />
+    <string id="CSR_RealmAdj_Radiant" text="光辉" />
+    <string id="CSR_RealmAdj_Crowned" text="王冠" />
+    <string id="CSR_RealmAdj_Argent" text="银色" />
+    <string id="CSR_RealmAdj_Resplendent" text="辉煌" />
+    <string id="CSR_RealmAdj_Exalted" text="辉煌" />
+    <string id="CSR_RealmAdj_Gilded" text="镀金的" />
+    <string id="CSR_RealmAdj_Serene" text="宁静" />
+    <string id="CSR_RealmAdj_Illustrious" text="显赫" />
+    <string id="CSR_RealmAdj_Highborn" text="贵族" />
+    <string id="CSR_RealmAdj_Iron" text="铁制" />
+    <string id="CSR_RealmAdj_Unbroken" text="未破" />
+    <string id="CSR_RealmAdj_Steadfast" text="坚定" />
+    <string id="CSR_RealmAdj_Vigilant" text="警惕" />
+    <string id="CSR_RealmAdj_Adamant" text="坚石" />
+    <string id="CSR_RealmAdj_Undaunted" text="无畏" />
+    <string id="CSR_RealmAdj_Tempered" text="钢铁" />
+    <string id="CSR_RealmAdj_Stalwart" text="坚固" />
+    <string id="CSR_RealmAdj_Unyielding" text="坚韧" />
+    <string id="CSR_RealmAdj_Indomitable" text="不可征服" />
+    <string id="CSR_RealmAdj_Bannered" text="扬旗" />
+    <string id="CSR_RealmAdj_Embattled" text="围攻的" />
+    <string id="CSR_RealmAdj_Free" text="自由" />
+    <string id="CSR_RealmAdj_Open" text="开放" />
+    <string id="CSR_RealmAdj_Common" text="联合" />
+    <string id="CSR_RealmAdj_Unbound" text="无束" />
+    <string id="CSR_RealmAdj_Untethered" text="独立" />
+    <string id="CSR_RealmAdj_Elected" text="选出的" />
+    <string id="CSR_RealmAdj_Concordant" text="和谐的" />
+    <string id="CSR_RealmAdj_Peaceable" text="和平的" />
+    <string id="CSR_RealmAdj_Unfettered" text="自由的" />
+    <string id="CSR_RealmAdj_Plainspoken" text="直言" />
+    <string id="CSR_RealmAdj_Equal" text="平等" />
+    <string id="CSR_RealmAdj_Willing" text="乐意" />
+    <string id="CSR_RealmAdj_Hallowed" text="神圣的" />
+    <string id="CSR_RealmAdj_Sacred" text="神圣" />
+    <string id="CSR_RealmAdj_Blessed" text="福泽" />
+    <string id="CSR_RealmAdj_Faithful" text="忠诚" />
+    <string id="CSR_RealmAdj_Devout" text="虔诚" />
+    <string id="CSR_RealmAdj_Consecrated" text="神圣的" />
+    <string id="CSR_RealmAdj_Solemn" text="庄严" />
+    <string id="CSR_RealmAdj_Reverent" text="敬畏" />
+    <string id="CSR_RealmAdj_Anointed" text="圣洁的" />
+    <string id="CSR_RealmAdj_Pious" text="虔诚" />
+    <string id="CSR_RealmAdj_Sanctified" text="神圣的" />
+    <string id="CSR_RealmAdj_Abiding" text="永恒" />
+    <string id="CSR_RealmAdj_Elder" text="太古" />
+    <string id="CSR_RealmAdj_Ancient" text="古老" />
+    <string id="CSR_RealmAdj_Everlasting" text="永恒" />
+    <string id="CSR_RealmAdj_Enduring" text="持久的" />
+    <string id="CSR_RealmAdj_Undying" text="永恒" />
+    <string id="CSR_RealmAdj_Timeless" text="永恒的" />
+    <string id="CSR_RealmAdj_Primeval" text="原始" />
+    <string id="CSR_RealmAdj_Immemorial" text="古老" />
+    <string id="CSR_RealmAdj_Venerable" text="尊贵" />
+    <string id="CSR_RealmAdj_Perennial" text="常青" />
+    <string id="CSR_RealmAdj_Storied" text="传奇" />
+    <string id="CSR_RealmAdj_Hoary" text="灰白" />
+    <string id="CSR_RealmAdj_Gray" text="灰色" />
+    <string id="CSR_RealmAdj_Crimson" text="绯红" />
+    <string id="CSR_RealmAdj_Silent" text="寂静" />
+    <string id="CSR_RealmAdj_Shadowed" text="阴影" />
+    <string id="CSR_RealmAdj_Sable" text="墨黑" />
+    <string id="CSR_RealmAdj_Ashen" text="灰烬" />
+    <string id="CSR_RealmAdj_Riven" text="分裂的" />
+    <string id="CSR_RealmAdj_Grim" text="肃穆" />
+    <string id="CSR_RealmAdj_Stark" text="严酷" />
+    <string id="CSR_RealmAdj_Bleak" text="荒凉" />
+    <string id="CSR_RealmAdj_Wintered" text="凛冬" />
+    <string id="CSR_RealmAdj_Thorned" text="荆棘" />
+    <string id="CSR_RealmNoun_Kingdom" text="王国" />
+    <string id="CSR_RealmNoun_Realm" text="王国" />
+    <string id="CSR_RealmNoun_Crown" text="王冠" />
+    <string id="CSR_RealmNoun_Dominion" text="王国" />
+    <string id="CSR_RealmNoun_Throne" text="王位" />
+    <string id="CSR_RealmNoun_Reach" text="疆域" />
+    <string id="CSR_RealmNoun_March" text="边境国" />
+    <string id="CSR_RealmNoun_Sovereignty" text="至尊权柄" />
+    <string id="CSR_RealmNoun_Hegemony" text="霸权" />
+    <string id="CSR_RealmNoun_Ascendancy" text="统治" />
+    <string id="CSR_RealmNoun_Concord" text="协和" />
+    <string id="CSR_RealmNoun_Accord" text="协和" />
+    <string id="CSR_RealmNoun_Banner" text="旗帜" />
+    <string id="CSR_RealmNoun_Host" text="军队" />
+    <string id="CSR_RealmNoun_Demesne" text="领地" />
+    <string id="CSR_RealmNoun_Principality" text="公国" />
+    <string id="CSR_RealmNoun_Protectorate" text="保护国" />
+    <string id="CSR_RealmNoun_Commonwealth" text="共和国" />
+    <string id="CSR_Founding_Title" text="您的王国是如何建立的" />
+    <string id="CSR_Founding_Desc" text="您的领地是如何获得的？" />
+    <string id="CSR_Founding_Settler" text="拓荒者" />
+    <string id="CSR_Founding_Settler_Desc" text="你的领地来自于一个衰弱王国中被忽视的土地。今天，没有人会对你宣战。" />
+    <string id="CSR_Founding_Claimant" text="声索者" />
+    <string id="CSR_Founding_Claimant_Desc" text="你强行声称了这片领土。 被剥夺领土的人宣布对你的新王国宣战。" />
+    <string id="CSR_QuestSkipped" text="已被“文化开局”跳过：剧情已推进至此阶段之后。" />
+    <string id="CSR_EnableMod" text="启用模组" />
+    <string id="CSR_EnableMod_Hint" text="启用此选项后，将提供“默认开局”、“文化开局”以及“开局编辑器”等选择；更改将在您下次开始游戏时生效。" />
+    <string id="CSR_VanillaSkills" text="保持角色技能与基础游戏一致" />
+    <string id="CSR_VanillaSkills_Hint" text="当此选项启用时，你的角色背景故事只会提供专精点和属性点。你的技能等级将保持与基础游戏中的设定完全一致。" />
+    <string id="CSR_CreationMenus" text="角色创建菜单" />
+    <string id="CSR_CreationMenus_LifeStory" text="人生故事" />
+    <string id="CSR_CreationMenus_Standing" text="社会地位" />
+    <string id="CSR_CreationMenus_ScenarioChapters" text="情景章节" />
+    <string id="CSR_CreationMenus_GearandFinish" text="装备和最后步骤" />
+    <string id="CSR_ShowMenu_Family" text="家庭背景" />
+    <string id="CSR_ShowMenu_Family_Hint" text="在“文化开局”中询问本章节。关闭：不询问你的家庭背景，也不会因此获得任何东西。" />
+    <string id="CSR_ShowMenu_Childhood" text="童年" />
+    <string id="CSR_ShowMenu_Childhood_Hint" text="在“文化开局”中询问本章节。关闭：不询问你的童年，也不会因此获得任何东西。" />
+    <string id="CSR_ShowMenu_Education" text="教育" />
+    <string id="CSR_ShowMenu_Education_Hint" text="在“文化开局”中询问本章节。关闭：不询问你的教育，也不会因此获得任何东西。" />
+    <string id="CSR_ShowMenu_Youth" text="青年" />
+    <string id="CSR_ShowMenu_Youth_Hint" text="在“文化开局”中询问本章节。关闭：不询问你的青年时代，也不会因此获得任何东西。" />
+    <string id="CSR_ShowMenu_Turning" text="转折点" />
+    <string id="CSR_ShowMenu_Turning_Hint" text="在“文化开局”中询问本章节。关闭：不询问你的人生转折，也不会因此获得任何东西。" />
+    <string id="CSR_ShowMenu_Reason" text="您的旅行目的" />
+    <string id="CSR_ShowMenu_Reason_Hint" text="在“文化开局”中询问本章节。关闭：不询问你启程的原因，也不会因此获得任何东西。" />
+    <string id="CSR_ShowMenu_Age" text="自那以后" />
+    <string id="CSR_ShowMenu_Age_Hint" text="在“文化开局”中询问本章节。关闭：不询问你的年龄，使用默认年龄。" />
+    <string id="CSR_ShowMenu_StoryProgress" text="故事进度" />
+    <string id="CSR_ShowMenu_StoryProgress_Hint" text="当此选项启用时，游戏会在角色创建过程中询问您关于角色背景的相关信息。当此选项禁用时，游戏不会询问主线剧情的进度，而是会从一开始重新开始。" />
+    <string id="CSR_ShowMenu_Means" text="社会地位和财富" />
+    <string id="CSR_ShowMenu_Means_Hint" text="当此选项启用时，游戏会在角色创建过程中询问您角色的社会地位。当此选项禁用时，游戏不会询问您的社会地位，您将以标准起始资金开始游戏。" />
+    <string id="CSR_ShowMenu_HouseholdKin" text="家人" />
+    <string id="CSR_ShowMenu_HouseholdKin_Hint" text="当此选项启用时，游戏会在角色创建过程中询问您关于您角色家庭背景的信息。当此选项禁用时，游戏不会询问您的家庭情况，您的角色将以没有任何亲属关系开始游戏。" />
+    <string id="CSR_ShowMenu_Companions" text="同伴" />
+    <string id="CSR_ShowMenu_Companions_Hint" text="当此选项启用时，游戏会在角色创建过程中询问关于您角色这一部分的信息。当此选项禁用时，游戏不会询问同伴相关信息，并且您将以没有同伴的状态开始游戏。" />
+    <string id="CSR_ShowMenu_Warband" text="军团" />
+    <string id="CSR_ShowMenu_Warband_Hint" text="当此选项启用时，游戏会在角色创建过程中询问关于您角色的相关信息。当此选项禁用时，游戏不会询问您的队伍相关信息，您将以标准队伍开始游戏。" />
+    <string id="CSR_ShowMenu_Contract" text="雇佣兵契约" />
+    <string id="CSR_ShowMenu_Contract_Hint" text="当此选项启用时，游戏会在角色创建过程中询问您关于角色的相关信息。当此选项禁用时，游戏不会询问您的薪资，而是采用领地提供的标准待遇。" />
+    <string id="CSR_ShowMenu_Crime" text="犯罪行为" />
+    <string id="CSR_ShowMenu_Crime_Hint" text="当此选项启用时，游戏会在角色创建过程中询问您角色的这一方面。当此选项禁用时，游戏将不会询问您的犯罪记录，并将使用默认评级。" />
+    <string id="CSR_ShowMenu_Fief" text="您的城堡或城镇" />
+    <string id="CSR_ShowMenu_Fief_Hint" text="当此选项启用时，游戏会在角色创建过程中询问关于您领地相关的信息。当此选项禁用时，游戏不会询问您领地的驻军和工坊情况，而是保持默认设置。" />
+    <string id="CSR_ShowMenu_Rising" text="反抗运动" />
+    <string id="CSR_ShowMenu_Rising_Hint" text="当此选项启用时，游戏会在角色创建过程中询问您关于您角色的相关背景信息。当此选项禁用时，其他反抗势力不会被询问相关信息，您的角色将独自行动。" />
+    <string id="CSR_ShowMenu_Founding" text="建国故事" />
+    <string id="CSR_ShowMenu_Founding_Hint" text="当此选项启用时，游戏会在角色创建过程中询问您关于您角色身世的相关信息。当此选项禁用时，游戏不会询问您的王国是如何建立的，您将以一个拓荒者的身份开始游戏。" />
+    <string id="CSR_ShowMenu_KingdomName" text="王国名称" />
+    <string id="CSR_ShowMenu_KingdomName_Hint" text="当此选项启用时，游戏会在角色创建过程中询问您关于您角色的这一部分的信息。当此选项禁用时，您的王国名称不会在创建过程中被设定，而是在地图打开后，游戏会再次询问。" />
+    <string id="CSR_ShowMenu_Traditions" text="王国传统" />
+    <string id="CSR_ShowMenu_Traditions_Hint" text="当此选项启用时，游戏会在角色创建过程中询问您关于您角色的这一方面的信息。当此选项禁用时，游戏不会询问您领地的传统，并且您的领地将以没有任何政策的状态开始。" />
+    <string id="CSR_ShowMenu_SwornHouses" text="忠诚的贵族家族" />
+    <string id="CSR_ShowMenu_SwornHouses_Hint" text="当此选项启用时，游戏会在引导开局中询问本章节。关闭：不询问效忠家族，您的王国开局时将没有效忠家族。" />
+    <string id="CSR_ShowMenu_FirstWar" text="第一次战争" />
+    <string id="CSR_ShowMenu_FirstWar_Hint" text="当此选项启用时，游戏会在角色创建过程中询问您角色的这一部分。当此选项禁用时，游戏将不会询问您的首次战争经历，而是使用默认的初始设定。" />
+    <string id="CSR_ShowMenu_Ledger" text="您的商队货物" />
+    <string id="CSR_ShowMenu_Ledger_Hint" text="当此选项启用时，游戏会在角色创建过程中询问您角色的这部分信息。当此选项禁用时，游戏不会询问您的商队所载物品，也不会增加任何物品。" />
+    <string id="CSR_ShowMenu_Beasts" text="驮畜" />
+    <string id="CSR_ShowMenu_Beasts_Hint" text="当此选项启用时，游戏会在角色创建过程中询问您关于角色的这一部分的信息。当此选项禁用时，游戏不会询问关于驮畜的信息，并且会使用默认数量。" />
+    <string id="CSR_ShowMenu_Location" text="起始位置" />
+    <string id="CSR_ShowMenu_Location_Hint" text="当此选项启用时，游戏会在角色创建过程中询问您关于角色背景的详细信息。当此选项禁用时，游戏不会询问您的角色起点，而是由命运决定。" />
+    <string id="CSR_ShowMenu_Gear" text="装备" />
+    <string id="CSR_ShowMenu_Gear_Hint" text="当此选项启用时，游戏会在角色创建过程中询问你关于角色服装的偏好。当此选项禁用时，游戏不会询问你的服装选择，而是由后勤人员为你安排服装。" />
+    <string id="CSR_ShowMenu_Arms" text="武器" />
+    <string id="CSR_ShowMenu_Arms_Hint" text="当此选项启用时，游戏会在角色创建过程中询问您角色的武器装备情况。当此选项禁用时，游戏不会询问您的武器，而是由后勤部门为您提供武器装备。" />
+    <string id="CSR_ShowMenu_Provisions" text="食物与补给品" />
+    <string id="CSR_ShowMenu_Provisions_Hint" text="当此选项启用时，游戏会在角色创建过程中询问您关于角色的这一部分。当此选项禁用时，游戏不会询问您的需求，而是会为您准备一份合理的食物补给。" />
+    <string id="CSR_ShowMenu_Epilogue" text="尾声" />
+    <string id="CSR_ShowMenu_Epilogue_Hint" text="当此选项启用时，游戏会在角色创建过程中询问关于您角色相关的信息。当此选项禁用时，在您开始冒险之前，游戏不会再次回顾您的故事背景。" />
+    <string id="CSR_General" text="常规" />
+    <string id="CSR_StartTypes" text="开局类型" />
+    <string id="CSR_EnableMonarch" text="允许以君主身份开始游戏" />
+    <string id="CSR_EnableMonarch_Hint" text="允许你在角色创建时选择以君主身份开始游戏。 如果你关闭了所有起始选项，那么所有选项都会被显示，因为至少需要选择一个。" />
+    <string id="CSR_MonarchClanTierMin" text="家族等级：最低" />
+    <string id="CSR_MonarchClanTierMin_Hint" text="您可以选择的最低家族等级。如果您逐步选择您的故事发展，较低等级的家族将被提升到这个等级。 “开局编辑器” 不受此限制。" />
+    <string id="CSR_MonarchGoldMin" text="黄金：最低金额" />
+    <string id="CSR_MonarchGoldMin_Hint" text="选择最低金额时，您将获得相应数量的金币。其他金额则按照等比例递增，直至达到最高金额。 “开局编辑器”也从最低金额开始。" />
+    <string id="CSR_MonarchGoldMax" text="黄金：最高等级" />
+    <string id="CSR_MonarchGoldMax_Hint" text="选择最高金额时，您将获得相应数量的金币。 这是一种您可以选择的金额，而不是上限。 “开局编辑器”也会使用这个金额。" />
+    <string id="CSR_MonarchInfluenceMin" text="影响力：最低" />
+    <string id="CSR_MonarchInfluenceMin_Hint" text="选择最低数值时，您将获得的影响力最少。其他数值则按照一定的比例递增，直到达到最高数值。 “开局编辑器”也从最低数值开始。" />
+    <string id="CSR_MonarchInfluenceMax" text="影响力：最高程度" />
+    <string id="CSR_MonarchInfluenceMax_Hint" text="选择最高数值时，您将获得相应的影响力。 这只是您可以选择的数值之一，并非上限。 “开局编辑器”也会使用这个数值。" />
+    <string id="CSR_MonarchTroopsMin" text="兵力：最低数量" />
+    <string id="CSR_MonarchTroopsMin_Hint" text="选择最低数量时，您将获得相应数量的士兵。其他数量则会按照一定的比例递增，直到达到最高数量。 “开局编辑器”也从最低数量开始。" />
+    <string id="CSR_MonarchTroopsMax" text="兵力：最高数量" />
+    <string id="CSR_MonarchTroopsMax_Hint" text="选择最高数值时，您将获得相应数量的士兵。这只是您可以选择的数值之一，并非上限。 “开局编辑器”也会使用这个数值。" />
+    <string id="CSR_MonarchEquipTierMin" text="装备等级：最低" />
+    <string id="CSR_MonarchEquipTierMin_Hint" text="在这个类型的开局中，你可以选择的最低装备等级是固定的。你的家族等级会决定你在这些等级范围内的具体装备等级。开局编辑器会自动选择装备。" />
+    <string id="CSR_MonarchEquipTierMax" text="装备等级：最高" />
+    <string id="CSR_MonarchEquipTierMax_Hint" text="在这个类型的开局中，您可以选择的最高装备等级是固定的。您的家族等级决定了您在这些限制内的装备等级。开局编辑器会自动选择装备。" />
+    <string id="CSR_MonarchCastleCount" text="更多城堡" />
+    <string id="CSR_MonarchCastleCount_Hint" text="您除了首都之外，可以从其他势力手中夺取的城堡数量。您从每个势力手中夺取一座城堡，该势力在游戏开始时将失去该城堡。当数值为-1时，您的王国建立方式将决定您拥有的城堡数量：对于您给予土地的每个贵族家族，您将获得一座城堡，如果您的地位较高，您还可以获得更多城堡。" />
+    <string id="CSR_EnableLandedVassal" text="允许以贵族身份开始游戏，并拥有土地" />
+    <string id="CSR_EnableLandedVassal_Hint" text="允许你在角色创建时选择以“领地附庸”的身份开始游戏。 如果你关闭了所有起始选项，那么所有选项都会被显示，因为至少需要选择一个。" />
+    <string id="CSR_LVClanTierMin" text="家族等级：最低" />
+    <string id="CSR_LVClanTierMin_Hint" text="您可以选择的最低家族等级。如果您逐步选择您的故事发展，较低等级的家族将被提升到这个等级。 “开局编辑器” 不受此限制。" />
+    <string id="CSR_LVGoldMin" text="黄金：最低金额" />
+    <string id="CSR_LVGoldMin_Hint" text="选择最低金额时，您将获得相应数量的金币。其他金额则按照等比例递增，直至达到最高金额。 “开局编辑器”也从最低金额开始。" />
+    <string id="CSR_LVGoldMax" text="黄金：最高等级" />
+    <string id="CSR_LVGoldMax_Hint" text="选择最高金额时，您将获得相应数量的金币。 这是一种您可以选择的金额，而不是上限。 “开局编辑器”也会使用这个金额。" />
+    <string id="CSR_LVInfluenceMin" text="影响力：最低" />
+    <string id="CSR_LVInfluenceMin_Hint" text="选择最低数值时，您将获得的影响力最少。其他数值则按照一定的比例递增，直到达到最高数值。 “开局编辑器”也从最低数值开始。" />
+    <string id="CSR_LVInfluenceMax" text="影响力：最高程度" />
+    <string id="CSR_LVInfluenceMax_Hint" text="选择最高数值时，您将获得相应的影响力。 这只是您可以选择的数值之一，并非上限。 “开局编辑器”也会使用这个数值。" />
+    <string id="CSR_LVTroopsMin" text="兵力：最低数量" />
+    <string id="CSR_LVTroopsMin_Hint" text="选择最低数量时，您将获得相应数量的士兵。其他数量则会按照一定的比例递增，直到达到最高数量。 “开局编辑器”也从最低数量开始。" />
+    <string id="CSR_LVTroopsMax" text="兵力：最高数量" />
+    <string id="CSR_LVTroopsMax_Hint" text="选择最高数值时，您将获得相应数量的士兵。这只是您可以选择的数值之一，并非上限。 “开局编辑器”也会使用这个数值。" />
+    <string id="CSR_LVEquipTierMin" text="装备等级：最低" />
+    <string id="CSR_LVEquipTierMin_Hint" text="在这个类型的开局中，你可以选择的最低装备等级是固定的。你的家族等级会决定你在这些等级范围内的具体装备等级。开局编辑器会自动选择装备。" />
+    <string id="CSR_LVEquipTierMax" text="装备等级：最高" />
+    <string id="CSR_LVEquipTierMax_Hint" text="在这个类型的开局中，您可以选择的最高装备等级是固定的。您的家族等级决定了您在这些限制内的装备等级。开局编辑器会自动选择装备。" />
+    <string id="CSR_EnableLandlessVassal" text="允许以贵族身份开始游戏，但不拥有领地" />
+    <string id="CSR_EnableLandlessVassal_Hint" text="允许你在角色创建时选择以“无地领主”的身份开始游戏。 如果你关闭了所有起始选项，那么所有选项都会被显示，因为至少需要选择一个。" />
+    <string id="CSR_LLVClanTierMin" text="家族等级：最低" />
+    <string id="CSR_LLVClanTierMin_Hint" text="您可以选择的最低家族等级。如果您逐步选择您的故事发展，较低等级的家族将被提升到这个等级。 “开局编辑器” 不受此限制。" />
+    <string id="CSR_LLVGoldMin" text="黄金：最低金额" />
+    <string id="CSR_LLVGoldMin_Hint" text="选择最低金额时，您将获得相应数量的金币。其他金额则按照等比例递增，直至达到最高金额。 “开局编辑器”也从最低金额开始。" />
+    <string id="CSR_LLVGoldMax" text="黄金：最高等级" />
+    <string id="CSR_LLVGoldMax_Hint" text="选择最高金额时，您将获得相应数量的金币。 这是一种您可以选择的金额，而不是上限。 “开局编辑器”也会使用这个金额。" />
+    <string id="CSR_LLVInfluenceMin" text="影响力：最低" />
+    <string id="CSR_LLVInfluenceMin_Hint" text="选择最低数值时，您将获得的影响力最少。其他数值则按照一定的比例递增，直到达到最高数值。 “开局编辑器”也从最低数值开始。" />
+    <string id="CSR_LLVInfluenceMax" text="影响力：最高程度" />
+    <string id="CSR_LLVInfluenceMax_Hint" text="选择最高数值时，您将获得相应的影响力。 这只是您可以选择的数值之一，并非上限。 “开局编辑器”也会使用这个数值。" />
+    <string id="CSR_LLVTroopsMin" text="兵力：最低数量" />
+    <string id="CSR_LLVTroopsMin_Hint" text="选择最低数量时，您将获得相应数量的士兵。其他数量则会按照一定的比例递增，直到达到最高数量。 “开局编辑器”也从最低数量开始。" />
+    <string id="CSR_LLVTroopsMax" text="兵力：最高数量" />
+    <string id="CSR_LLVTroopsMax_Hint" text="选择最高数值时，您将获得相应数量的士兵。这只是您可以选择的数值之一，并非上限。 “开局编辑器”也会使用这个数值。" />
+    <string id="CSR_LLVEquipTierMin" text="装备等级：最低" />
+    <string id="CSR_LLVEquipTierMin_Hint" text="在这个类型的开局中，你可以选择的最低装备等级是固定的。你的家族等级会决定你在这些等级范围内的具体装备等级。开局编辑器会自动选择装备。" />
+    <string id="CSR_LLVEquipTierMax" text="装备等级：最高" />
+    <string id="CSR_LLVEquipTierMax_Hint" text="在这个类型的开局中，您可以选择的最高装备等级是固定的。您的家族等级决定了您在这些限制内的装备等级。开局编辑器会自动选择装备。" />
+    <string id="CSR_EnableMercenary" text="允许以雇佣兵身份开始游戏" />
+    <string id="CSR_EnableMercenary_Hint" text="允许你在角色创建时选择以佣兵的身份开始游戏。 如果你关闭了所有起始选项，那么所有选项都会被显示，因为至少需要选择一个。" />
+    <string id="CSR_MercClanTierMin" text="家族等级：最低" />
+    <string id="CSR_MercClanTierMin_Hint" text="您可以选择的最低家族等级。如果您逐步选择您的故事发展，较低等级的家族将被提升到这个等级。 “开局编辑器” 不受此限制。" />
+    <string id="CSR_MercGoldMin" text="黄金：最低金额" />
+    <string id="CSR_MercGoldMin_Hint" text="选择最低金额时，您将获得相应数量的金币。其他金额则按照等比例递增，直至达到最高金额。 “开局编辑器”也从最低金额开始。" />
+    <string id="CSR_MercGoldMax" text="黄金：最高等级" />
+    <string id="CSR_MercGoldMax_Hint" text="选择最高金额时，您将获得相应数量的金币。 这是一种您可以选择的金额，而不是上限。 “开局编辑器”也会使用这个金额。" />
+    <string id="CSR_MercInfluenceMin" text="影响力：最低" />
+    <string id="CSR_MercInfluenceMin_Hint" text="选择最低数值时，您将获得的影响力最少。其他数值则按照一定的比例递增，直到达到最高数值。 “开局编辑器”也从最低数值开始。" />
+    <string id="CSR_MercInfluenceMax" text="影响力：最高程度" />
+    <string id="CSR_MercInfluenceMax_Hint" text="选择最高数值时，您将获得相应的影响力。 这只是您可以选择的数值之一，并非上限。 “开局编辑器”也会使用这个数值。" />
+    <string id="CSR_MercTroopsMin" text="兵力：最低数量" />
+    <string id="CSR_MercTroopsMin_Hint" text="选择最低数量时，您将获得相应数量的士兵。其他数量则会按照一定的比例递增，直到达到最高数量。 “开局编辑器”也从最低数量开始。" />
+    <string id="CSR_MercTroopsMax" text="兵力：最高数量" />
+    <string id="CSR_MercTroopsMax_Hint" text="选择最高数值时，您将获得相应数量的士兵。这只是您可以选择的数值之一，并非上限。 “开局编辑器”也会使用这个数值。" />
+    <string id="CSR_MercEquipTierMin" text="装备等级：最低" />
+    <string id="CSR_MercEquipTierMin_Hint" text="在这个类型的开局中，你可以选择的最低装备等级是固定的。你的家族等级会决定你在这些等级范围内的具体装备等级。开局编辑器会自动选择装备。" />
+    <string id="CSR_MercEquipTierMax" text="装备等级：最高" />
+    <string id="CSR_MercEquipTierMax_Hint" text="在这个类型的开局中，您可以选择的最高装备等级是固定的。您的家族等级决定了您在这些限制内的装备等级。开局编辑器会自动选择装备。" />
+    <string id="CSR_EnableCommoner" text="允许从普通平民开始游戏" />
+    <string id="CSR_EnableCommoner_Hint" text="允许你在角色创建时选择以“平民”身份开始。 如果你关闭了所有起始选项，那么所有选项都会被显示，因为至少需要选择一个。" />
+    <string id="CSR_CommClanTierMin" text="家族等级：最低" />
+    <string id="CSR_CommClanTierMin_Hint" text="您可以选择的最低家族等级。如果您逐步选择您的故事发展，较低等级的家族将被提升到这个等级。 “开局编辑器” 不受此限制。" />
+    <string id="CSR_CommGoldMin" text="黄金：最低金额" />
+    <string id="CSR_CommGoldMin_Hint" text="选择最低金额时，您将获得相应数量的金币。其他金额则按照等比例递增，直至达到最高金额。 “开局编辑器”也从最低金额开始。" />
+    <string id="CSR_CommGoldMax" text="黄金：最高等级" />
+    <string id="CSR_CommGoldMax_Hint" text="选择最高金额时，您将获得相应数量的金币。 这是一种您可以选择的金额，而不是上限。 “开局编辑器”也会使用这个金额。" />
+    <string id="CSR_CommTroopsMin" text="兵力：最低数量" />
+    <string id="CSR_CommTroopsMin_Hint" text="选择最低数量时，您将获得相应数量的士兵。其他数量则会按照一定的比例递增，直到达到最高数量。 “开局编辑器”也从最低数量开始。" />
+    <string id="CSR_CommTroopsMax" text="兵力：最高数量" />
+    <string id="CSR_CommTroopsMax_Hint" text="选择最高数值时，您将获得相应数量的士兵。这只是您可以选择的数值之一，并非上限。 “开局编辑器”也会使用这个数值。" />
+    <string id="CSR_CommEquipTierMin" text="装备等级：最低" />
+    <string id="CSR_CommEquipTierMin_Hint" text="在这个类型的开局中，你可以选择的最低装备等级是固定的。你的家族等级会决定你在这些等级范围内的具体装备等级。开局编辑器会自动选择装备。" />
+    <string id="CSR_CommEquipTierMax" text="装备等级：最高" />
+    <string id="CSR_CommEquipTierMax_Hint" text="在这个类型的开局中，您可以选择的最高装备等级是固定的。您的家族等级决定了您在这些限制内的装备等级。开局编辑器会自动选择装备。" />
+    <string id="CSR_EnableOutlaw" text="允许以逃犯身份开始游戏" />
+    <string id="CSR_EnableOutlaw_Hint" text="允许你在角色创建时选择以“逃犯”身份开始游戏。 如果你关闭了所有起始选项，那么所有选项都会被显示，因为至少需要选择一个。" />
+    <string id="CSR_OutlawClanTierMin" text="家族等级：最低" />
+    <string id="CSR_OutlawClanTierMin_Hint" text="您可以选择的最低家族等级。如果您逐步选择您的故事发展，较低等级的家族将被提升到这个等级。 “开局编辑器” 不受此限制。" />
+    <string id="CSR_OutlawGoldMin" text="黄金：最低金额" />
+    <string id="CSR_OutlawGoldMin_Hint" text="选择最低金额时，您将获得相应数量的金币。其他金额则按照等比例递增，直至达到最高金额。 “开局编辑器”也从最低金额开始。" />
+    <string id="CSR_OutlawGoldMax" text="黄金：最高等级" />
+    <string id="CSR_OutlawGoldMax_Hint" text="选择最高金额时，您将获得相应数量的金币。 这是一种您可以选择的金额，而不是上限。 “开局编辑器”也会使用这个金额。" />
+    <string id="CSR_OutlawTroopsMin" text="兵力：最低数量" />
+    <string id="CSR_OutlawTroopsMin_Hint" text="选择最低数量时，您将获得相应数量的士兵。其他数量则会按照一定的比例递增，直到达到最高数量。 “开局编辑器”也从最低数量开始。" />
+    <string id="CSR_OutlawTroopsMax" text="兵力：最高数量" />
+    <string id="CSR_OutlawTroopsMax_Hint" text="选择最高数值时，您将获得相应数量的士兵。这只是您可以选择的数值之一，并非上限。 “开局编辑器”也会使用这个数值。" />
+    <string id="CSR_OutlawEquipTierMin" text="装备等级：最低" />
+    <string id="CSR_OutlawEquipTierMin_Hint" text="在这个类型的开局中，你可以选择的最低装备等级是固定的。你的家族等级会决定你在这些等级范围内的具体装备等级。开局编辑器会自动选择装备。" />
+    <string id="CSR_OutlawEquipTierMax" text="装备等级：最高" />
+    <string id="CSR_OutlawEquipTierMax_Hint" text="在这个类型的开局中，您可以选择的最高装备等级是固定的。您的家族等级决定了您在这些限制内的装备等级。开局编辑器会自动选择装备。" />
+    <string id="CSR_OutlawCrime" text="初始犯罪评级" />
+    <string id="CSR_OutlawCrime_Hint" text="您在游戏中开始时拥有的“罪恶值”，取决于您所在的王国对您的追捕程度。如果您选择逐步推进您的故事，那么关于您所犯罪行的提问将决定您的罪恶值。" />
+    <string id="CSR_EnableCaravan" text="允许以商队领队身份开始游戏" />
+    <string id="CSR_EnableCaravan_Hint" text="允许你在角色创建时选择以“商队领队”的身份开始游戏。 如果你关闭了所有起始选项，那么所有选项都会被显示，因为至少需要选择一个。" />
+    <string id="CSR_CaravanClanTierMin" text="家族等级：最低" />
+    <string id="CSR_CaravanClanTierMin_Hint" text="您可以选择的最低家族等级。如果您逐步选择您的故事发展，较低等级的家族将被提升到这个等级。 “开局编辑器” 不受此限制。" />
+    <string id="CSR_CaravanGoldMin" text="黄金：最低金额" />
+    <string id="CSR_CaravanGoldMin_Hint" text="选择最低金额时，您将获得相应数量的金币。其他金额则按照等比例递增，直至达到最高金额。 “开局编辑器”也从最低金额开始。" />
+    <string id="CSR_CaravanGoldMax" text="黄金：最高等级" />
+    <string id="CSR_CaravanGoldMax_Hint" text="选择最高金额时，您将获得相应数量的金币。 这是一种您可以选择的金额，而不是上限。 “开局编辑器”也会使用这个金额。" />
+    <string id="CSR_CaravanTroopsMin" text="兵力：最低数量" />
+    <string id="CSR_CaravanTroopsMin_Hint" text="选择最低数量时，您将获得相应数量的士兵。其他数量则会按照一定的比例递增，直到达到最高数量。 “开局编辑器”也从最低数量开始。" />
+    <string id="CSR_CaravanTroopsMax" text="兵力：最高数量" />
+    <string id="CSR_CaravanTroopsMax_Hint" text="选择最高数值时，您将获得相应数量的士兵。这只是您可以选择的数值之一，并非上限。 “开局编辑器”也会使用这个数值。" />
+    <string id="CSR_CaravanEquipTierMin" text="装备等级：最低" />
+    <string id="CSR_CaravanEquipTierMin_Hint" text="在这个类型的开局中，你可以选择的最低装备等级是固定的。你的家族等级会决定你在这些等级范围内的具体装备等级。开局编辑器会自动选择装备。" />
+    <string id="CSR_CaravanEquipTierMax" text="装备等级：最高" />
+    <string id="CSR_CaravanEquipTierMax_Hint" text="在这个类型的开局中，您可以选择的最高装备等级是固定的。您的家族等级决定了您在这些限制内的装备等级。开局编辑器会自动选择装备。" />
+    <string id="CSR_CaravanMules" text="驮畜" />
+    <string id="CSR_CaravanMules_Hint" text="初始商队中的驮畜数量；在剧情路线中，由“驮畜”章节决定此项。" />
+    <string id="CSR_EnableRebel" text="允许以反叛家族的身份开始游戏" />
+    <string id="CSR_EnableRebel_Hint" text="允许你在角色创建时选择以“叛逆家族”开始。 如果你关闭了所有起始选项，那么所有选项都会被显示，因为至少需要选择一个。" />
+    <string id="CSR_RebelClanTierMin" text="家族等级：最低" />
+    <string id="CSR_RebelClanTierMin_Hint" text="您可以选择的最低家族等级。如果您逐步选择您的故事发展，较低等级的家族将被提升到这个等级。 “开局编辑器” 不受此限制。" />
+    <string id="CSR_RebelGoldMin" text="黄金：最低金额" />
+    <string id="CSR_RebelGoldMin_Hint" text="选择最低金额时，您将获得相应数量的金币。其他金额则按照等比例递增，直至达到最高金额。 “开局编辑器”也从最低金额开始。" />
+    <string id="CSR_RebelGoldMax" text="黄金：最高等级" />
+    <string id="CSR_RebelGoldMax_Hint" text="选择最高金额时，您将获得相应数量的金币。 这是一种您可以选择的金额，而不是上限。 “开局编辑器”也会使用这个金额。" />
+    <string id="CSR_RebelTroopsMin" text="兵力：最低数量" />
+    <string id="CSR_RebelTroopsMin_Hint" text="选择最低数量时，您将获得相应数量的士兵。其他数量则会按照一定的比例递增，直到达到最高数量。 “开局编辑器”也从最低数量开始。" />
+    <string id="CSR_RebelTroopsMax" text="兵力：最高数量" />
+    <string id="CSR_RebelTroopsMax_Hint" text="选择最高数值时，您将获得相应数量的士兵。这只是您可以选择的数值之一，并非上限。 “开局编辑器”也会使用这个数值。" />
+    <string id="CSR_RebelEquipTierMin" text="装备等级：最低" />
+    <string id="CSR_RebelEquipTierMin_Hint" text="在这个类型的开局中，你可以选择的最低装备等级是固定的。你的家族等级会决定你在这些等级范围内的具体装备等级。开局编辑器会自动选择装备。" />
+    <string id="CSR_RebelEquipTierMax" text="装备等级：最高" />
+    <string id="CSR_RebelEquipTierMax_Hint" text="在这个类型的开局中，您可以选择的最高装备等级是固定的。您的家族等级决定了您在这些限制内的装备等级。开局编辑器会自动选择装备。" />
+    <string id="CSR_GearMenu_Title" text="盔甲与坐骑" />
+    <string id="CSR_SlotName_Head" text="头甲" />
+    <string id="CSR_SlotName_Body" text="身甲" />
+    <string id="CSR_SlotName_Leg" text="腿甲" />
+    <string id="CSR_SlotName_Gloves" text="护手" />
+    <string id="CSR_SlotName_Cape" text="披风" />
+    <string id="CSR_SlotName_Horse" text="马" />
+    <string id="CSR_SlotName_Harness" text="马具" />
+    <string id="CSR_Founding_Name_Desc" text="现在就为你的王国命名，在战役开始之前。" />
+    <string id="CSR_KingdomName_Set" text="您的领地将被命名为：{KINGDOM_NAME}。" />
+    <string id="CSR_CustomAmount_Confirm" text="确认金额" />
+    <string id="CSR_CustomAmount_Invalid" text="这个数值无法使用。" />
+    <string id="CSR_Editor_Title" text="开局编辑器" />
+    <string id="CSR_Editor_Open" text="打开开局编辑器" />
+    <string id="CSR_Editor_OpenFailed" text="无法打开开局编辑器。 您仍然可以在常规菜单中进行所有设置。" />
+    <string id="CSR_Editor_Done" text="开始战役" />
+    <string id="CSR_Editor_Done_Confirm" text="使用此配置开始游戏？ 角色创建到此结束。" />
+    <string id="CSR_Editor_Done_Yes" text="开始游戏" />
+    <string id="CSR_Editor_Done_No" text="尚未确定" />
+    <string id="CSR_Editor_Close_Confirm" text="是否关闭并放弃在此次编辑中进行的修改？" />
+    <string id="CSR_Editor_Close_Yes" text="放弃并关闭" />
+    <string id="CSR_Editor_Close_No" text="继续编辑" />
+    <string id="CSR_Editor_Reset" text="重置此标签" />
+    <string id="CSR_Editor_Reset_Confirm" text="是否将此选项卡下的所有设置恢复为自动模式？" />
+    <string id="CSR_Editor_ResetHero" text="重置角色" />
+    <string id="CSR_Editor_ResetMemberBtn" text="重置成员" />
+    <string id="CSR_Editor_ResetGear" text="移除所有装备" />
+    <string id="CSR_Editor_ResetGear_Confirm" text="是否移除此选项卡下所有装备？ 如果希望自动选择装备，请使用“设置所有槽位”按钮。" />
+    <string id="CSR_Editor_ResetAll" text="重置所有设置" />
+    <string id="CSR_Editor_ResetAll_Confirm" text="将所有选项恢复为自动设置，并清除所有已设置的内容？已保存的预设设置将保留。" />
+    <string id="CSR_Editor_ResetSheet_Confirm" text="是否将此角色恢复到初始状态？" />
+    <string id="CSR_Editor_ResetMember_Confirm" text="重置此家族成员的所有设置？" />
+    <string id="CSR_Editor_Reset_Yes" text="重置" />
+    <string id="CSR_Editor_CompanionTrim_Confirm" text="降低数量将放弃{COUNT}名已自定义的同伴。是否继续？" />
+    <string id="CSR_Editor_CompanionTrim_Yes" text="放弃他们" />
+    <string id="CSR_Editor_RemoveMember_Confirm" text="移除此家庭成员？您为该角色选择的所有内容都将被删除。" />
+    <string id="CSR_Preset_Saved" text="预设已保存。" />
+    <string id="CSR_Preset_SaveFailed" text="预设配置无法保存。" />
+    <string id="CSR_Preset_LoadFailed" text="预设配置无法加载。" />
+    <string id="CSR_Preset_Overwrite_Confirm" text="是否用当前设置覆盖“{NAME}”的配置？" />
+    <string id="CSR_Preset_Overwrite_Yes" text="覆盖" />
+    <string id="CSR_Preset_Delete_Confirm" text="删除预设角色“{NAME}”？此操作不可逆。" />
+    <string id="CSR_Preset_OtherCulture" text="这个已保存的配置是为{COMPOSED}文化设计的，但这个角色属于{CURRENT}文化。所有自动选择的选项都是为{CURRENT}文化设置的。" />
+    <string id="CSR_CustomAmount_Snapped" text="已更改为：{VALUE}。 允许的范围是：{MIN} 到 {MAX}。" />
+    <string id="CSR_Group_Character" text="角色" />
+    <string id="CSR_Group_Gear" text="装备" />
+    <string id="CSR_Group_People" text="家庭与同伴" />
+    <string id="CSR_Section_Path" text="您的道路" />
+    <string id="CSR_Section_Realm" text="领域" />
+    <string id="CSR_Section_Holdings" text="资产和房产" />
+    <string id="CSR_Section_Standing" text="社会地位" />
+    <string id="CSR_Section_Wealth" text="财富" />
+    <string id="CSR_Section_Muster" text="士兵" />
+    <string id="CSR_Section_Inventory" text="物品栏" />
+    <string id="CSR_Hint_NumericRow" text="点击数值框，可以直接输入精确的数字。" />
+    <string id="CSR_Hint_Decrease" text="降低此数值。" />
+    <string id="CSR_Hint_Increase" text="提高此数值。" />
+    <string id="CSR_Hint_Revert" text="将此数值恢复为默认值。" />
+    <string id="CSR_Editor_ResetLine" text="重置" />
+    <string id="CSR_Hint_PickerRow" text="点击选择。" />
+    <string id="CSR_Hint_TabIdentity" text="您的游戏开局方式、您的王国、您的城堡和城镇，以及它们的设置。" />
+    <string id="CSR_Hint_TabAttributes" text="精确的属性点数。" />
+    <string id="CSR_Hint_TabSkills" text="每个技能的具体专精点。" />
+    <string id="CSR_Hint_TabSkillLevels" text="精确的技能等级。" />
+    <string id="CSR_Hint_TabPerks" text="按技能选择特长；未设置的技能将自动填充。" />
+    <string id="CSR_Hint_TabTraits" text="角色性格特质的等级。" />
+    <string id="CSR_Hint_TabResources" text="金钱、影响力、军队、等级以及队伍的物品栏。" />
+    <string id="CSR_Hint_TabBattleGear" text="精确的战斗装备、武器和旗帜。" />
+    <string id="CSR_Hint_TabCivilianGear" text="选择每件平民服装。" />
+    <string id="CSR_Hint_TabStealthGear" text="精确的隐蔽装备。" />
+    <string id="CSR_Hint_TabFamily" text="组建您的初始家族，逐一选择成员。" />
+    <string id="CSR_Hint_TabCompanions" text="与您一同旅行的同伴数量，以及他们的姓名。" />
+    <string id="CSR_Hint_TabPresets" text="保存和加载完整的角色配置。" />
+    <string id="CSR_Hint_Done" text="使用此开局开始战役；确认前会先询问。" />
+    <string id="CSR_Hint_Reset" text="重置此界面上的所有设置。系统会首先要求您确认。" />
+    <string id="CSR_Hint_Close" text="关闭编辑器，并将所有设置恢复到初始状态。" />
+    <string id="CSR_Hint_RotateLeft" text="向左旋转角色。" />
+    <string id="CSR_Hint_RotateRight" text="将角色向右旋转。" />
+    <string id="CSR_Hint_ZoomIn" text="拉近镜头。" />
+    <string id="CSR_Hint_ZoomOut" text="向后移动镜头。" />
+    <string id="CSR_Hint_ResetView" text="将视角恢复到场景原本的位置。" />
+    <string id="CSR_Hint_CultureFilter" text="按文化筛选列表。" />
+    <string id="CSR_Hint_ClassFilter" text="按物品类型筛选列表。" />
+    <string id="CSR_Hint_StrapFilter" text="显示、隐藏或强制使用带有肩带的盾牌。" />
+    <string id="CSR_Hint_TierToggle" text="显示或隐藏此等级。" />
+    <string id="CSR_Hint_PickerAuto" text="让后勤官为这个位置选择装备。" />
+    <string id="CSR_Hint_PickerNone" text="此栏位请留空。" />
+    <string id="CSR_Hint_PickerTake" text="选取所选物品。" />
+    <string id="CSR_Hint_PickerCancel" text="放弃修改，直接关闭。" />
+    <string id="CSR_Hint_SelectAll" text="一次性选择所有选项。" />
+    <string id="CSR_Hint_PickerConfirm" text="应用所选设置。" />
+    <string id="CSR_Hint_OptionRow" text="点击选择或取消选择。" />
+    <string id="CSR_Hint_OptionRowSingle" text="点击选择此选项。" />
+    <string id="CSR_Hint_DialogAffirm" text="执行您所选择的选项，点击此按钮即可。" />
+    <string id="CSR_Picker_SearchPlain" text="搜索……" />
+    <string id="CSR_Hint_PerkAuto" text="让该技能的特长自动选择。" />
+    <string id="CSR_Hint_PerkNone" text="该技能不选择任何特长。" />
+    <string id="CSR_Hint_PerkConfirm" text="应用所选的特长。" />
+    <string id="CSR_Hint_PerkSkill" text="显示该技能的特长。" />
+    <string id="CSR_Editor_PerksOpen" text="打开菜单" />
+    <string id="CSR_Hint_Back" text="返回到您打开此页面的列表。" />
+    <string id="CSR_Hint_ChooseAutomatic" text="选择此项自动设定时采用的数值；选择后立即生效。" />
+    <string id="CSR_Editor_HeroName" text="名称" />
+    <string id="CSR_Editor_HeroName_Desc" text="这个角色的名字。" />
+    <string id="CSR_Hint_HeroName" text="选择一个与该角色文化相关的名字，或者手动输入；如果选择“自动”，系统会自动生成一个名字。" />
+    <string id="CSR_Editor_Gender" text="性别" />
+    <string id="CSR_Editor_Female" text="女性" />
+    <string id="CSR_Editor_Male" text="男性" />
+    <string id="CSR_Editor_Culture" text="文化" />
+    <string id="CSR_Editor_CultureAuto_Detail" text="您的文化背景" />
+    <string id="CSR_Editor_HeroReset_Confirm" text="是否将此角色恢复到完全生成状态？为其所做的所有设置都将清除。" />
+    <string id="CSR_Hint_HeroSkillLevels" text="此角色的精确技能等级；未设置的技能将保持默认值。" />
+    <string id="CSR_Hint_PerksOpen" text="打开每项技能的特长面板。" />
+    <string id="CSR_Hint_Pip" text="将其设置为{VALUE}。再次点击当前数值，可以将其减小一。" />
+    <string id="CSR_Editor_OtherSkills" text="其他技能" />
+    <string id="CSR_Picker_RealmDetail" text="由{RULER}统治；拥有{HOUSES}个家族和{FIEFS}处封地" />
+    <string id="CSR_Picker_RealmDetailNoRuler" text="贵族家族：{HOUSES}个，城堡和城镇： {FIEFS}" />
+    <string id="CSR_Picker_RealmAutoDetail" text="一个可以作为开局的王国，在游戏开始时选择" />
+    <string id="CSR_Picker_CrownFoundDetail" text="一个全新的领地，由您创建并命名" />
+    <string id="CSR_Picker_Town" text="城镇" />
+    <string id="CSR_Picker_Castle" text="城堡" />
+    <string id="CSR_Picker_Village" text="村庄" />
+    <string id="CSR_Picker_SettlementOfRealm" text="{REALM}的{KIND}" />
+    <string id="CSR_Picker_SettlementUnclaimed" text="{KIND}：不受任何王国控制" />
+    <string id="CSR_Hint_PerkCard" text="选择或取消此特长；选择此特长会取消与其成对的特长。" />
+    <string id="CSR_Hint_PerkCardBoth" text="选择或取消此特长。" />
+    <string id="CSR_Hint_PerkLocked" text="将此技能提升至{LEVEL}即可选择此特长。" />
+    <string id="CSR_Perks_Level" text="技能等级：{LEVEL}" />
+    <string id="CSR_Perks_PairRule" text="从每对中选择一项特长，或将技能留为自动。" />
+    <string id="CSR_Perks_PairRuleBoth" text="一对中的两个特长可以同时选择。" />
+    <string id="CSR_Perks_Needs" text="需要技能等级 {LEVEL}" />
+    <string id="CSR_Editor_TabAttributes" text="属性" />
+    <string id="CSR_Editor_TabSkills" text="技能专精" />
+    <string id="CSR_Editor_TabTraits" text="特质" />
+    <string id="CSR_Editor_TabResources" text="资源" />
+    <string id="CSR_Editor_Renown" text="声望" />
+    <string id="CSR_Editor_Quartermaster" text="军需官推荐" />
+    <string id="CSR_Editor_Auto" text="自动" />
+    <string id="CSR_Editor_SetAllSlots" text="设置所有装备" />
+    <string id="CSR_Editor_SlotsChosen" text="已选择 {COUNT} 个" />
+    <string id="CSR_Hint_SetAllSlots" text="您可以将此选项卡上的所有装备都归还给后勤官，也可以选择为角色穿上其中一套服装，或者一次性清空所有装备。" />
+    <string id="CSR_Hint_ArmorRow" text="此列表显示了您当前文化和装备等级允许您选择的物品。" />
+    <string id="CSR_Hint_WeaponRow" text="您可以按照武器类型筛选军械库中的物品，或者将该栏位留给后勤官来安排。" />
+    <string id="CSR_Hint_BannerRow" text="该物品由队伍携带，而不是由角色直接装备，因此不会显示在角色身上。" />
+    <string id="CSR_Editor_Banner" text="旗帜" />
+    <string id="CSR_Editor_StartType" text="开始类型" />
+    <string id="CSR_Editor_Kingdom" text="王国" />
+    <string id="CSR_Editor_Holding" text="城堡或城镇" />
+    <string id="CSR_Editor_Location" text="初始地点" />
+    <string id="CSR_Editor_ClanTier" text="家族等级" />
+    <string id="CSR_Editor_Spouse" text="配偶" />
+    <string id="CSR_Editor_Companions" text="同伴" />
+    <string id="CSR_Mode_Title" text="你的道路" />
+    <string id="CSR_Mode_Desc" text="你希望如何塑造这个开端？" />
+    <string id="CSR_Mode_LifePath" text="文化开局" />
+    <string id="CSR_Mode_LifePath_Desc" text="回答七个问题，从你出身的家庭到你选择这条道路的原因。" />
+    <string id="CSR_Mode_Narrative" text="点数购买开局" />
+    <string id="CSR_Mode_Narrative_Desc" text="选择一个开局，然后用点数购买金币、士兵、装备等。接受缺陷可获得更多点数。" />
+    <string id="CSR_Mode_Custom" text="开局编辑器" />
+    <string id="CSR_Mode_Custom_Desc" text="打开开局编辑器，直接设置你角色的所有初始属性。" />
+    <string id="CSR_CustomHub_Title" text="自定义设置" />
+    <string id="CSR_CustomHub_Desc" text="您角色的所有初始设定都在“开局编辑器”中进行。打开它，塑造您的开局，然后满意后继续游戏。" />
+    <string id="CSR_CustomHub_Open_Desc" text="所有属性、装备、阵营选择以及家庭成员，都可以在这里一览无余。" />
+    <string id="CSR_Editor_TabIdentity" text="道路与领域" />
+    <string id="CSR_Editor_TabSkillLevels" text="技能等级" />
+    <string id="CSR_Editor_TabBattleGear" text="战斗装备" />
+    <string id="CSR_Editor_TabCivilianGear" text="平民装备" />
+    <string id="CSR_Editor_TabStealthGear" text="隐蔽装备" />
+    <string id="CSR_Editor_TabFamily" text="家族" />
+    <string id="CSR_Editor_NumberPrompt" text="请输入一个介于 {MIN} 和 {MAX} 之间的整数。" />
+    <string id="CSR_Editor_Alive" text="活着" />
+    <string id="CSR_Editor_Dead" text="死了" />
+    <string id="CSR_Editor_Remove" text="移除" />
+    <string id="CSR_Editor_Father" text="父亲" />
+    <string id="CSR_Editor_Mother" text="母亲" />
+    <string id="CSR_Editor_Brother" text="兄弟" />
+    <string id="CSR_Editor_Sister" text="姐妹" />
+    <string id="CSR_Editor_Son" text="儿子" />
+    <string id="CSR_Editor_Daughter" text="女儿" />
+    <string id="CSR_Editor_AddMember" text="添加家庭成员" />
+    <string id="CSR_Editor_AddMember_Value" text="选择关系" />
+    <string id="CSR_Editor_Bulk_AllValue" text="同时设置所有技能" />
+    <string id="CSR_Editor_Bulk_AllAttributes" text="设置所有属性" />
+    <string id="CSR_Editor_Bulk_AllAttributesValue" text="同时设置所有属性" />
+    <string id="CSR_Editor_Bulk_AllFocus" text="为每个技能设置专精点" />
+    <string id="CSR_Editor_Bulk_AllLevels" text="设置所有技能等级" />
+    <string id="CSR_Picker_SearchHint" text="搜索... (; 表示“且”, : 表示“或”)" />
+    <string id="CSR_Picker_Culture" text="文化" />
+    <string id="CSR_Picker_Class" text="类别" />
+    <string id="CSR_Picker_Straps" text="带子" />
+    <string id="CSR_Picker_StrapOnly" text="仅限" />
+    <string id="CSR_Picker_StrapNone" text="无" />
+    <string id="CSR_Picker_All" text="全部" />
+    <string id="CSR_Picker_TierToggle" text="T{TIER}" />
+    <string id="CSR_Picker_None" text="无" />
+    <string id="CSR_Picker_CountedLabel" text="{NAME} ({COUNT})" />
+    <string id="CSR_Picker_SetLabel" text="已选择 {COUNT} 个" />
+    <string id="CSR_Picker_Count" text="显示物品：{SHOWN} 个，总共有 {TOTAL} 个" />
+    <string id="CSR_Picker_FilterLabel" text="{NAME}: {VALUE}" />
+    <string id="CSR_Editor_TabPerks" text="技能特长" />
+    <string id="CSR_Editor_PerksAuto" text="自动" />
+    <string id="CSR_Editor_PerksNone" text="无特长" />
+    <string id="CSR_Editor_PerksChosen" text="已选择 {COUNT} 个" />
+    <string id="CSR_Editor_YourAge" text="您的年龄" />
+    <string id="CSR_Editor_Single" text="未婚" />
+    <string id="CSR_Editor_MarriedInClan" text="已婚，居住在家族领地" />
+    <string id="CSR_Editor_MarriedAway" text="与另一家族联姻" />
+    <string id="CSR_Editor_MarriedShort" text="已婚" />
+    <string id="CSR_Editor_MarriedAwayShort" text="已婚，离开原家族" />
+    <string id="CSR_ModdedItems" text="从修改过的内容中选择" />
+    <string id="CSR_Mode_Vanilla" text="默认开始" />
+    <string id="CSR_Mode_Vanilla_Desc" text="跳过所有本模组新增的内容，开始一个纯净、未被修改的游戏。" />
+    <string id="CSR_Editor_Close" text="关闭" />
+    <string id="CSR_Editor_TabPresets" text="已保存设置" />
+    <string id="CSR_Preset_Save" text="保存当前角色为预设" />
+    <string id="CSR_Preset_Save_Value" text="命名新的预设方案" />
+    <string id="CSR_Preset_Save_Desc" text="为这个预设配置命名。" />
+    <string id="CSR_Preset_Value" text="已保存的配置" />
+    <string id="CSR_Preset_Load" text="加载" />
+    <string id="CSR_Preset_Overwrite" text="用当前角色覆盖此预设" />
+    <string id="CSR_Preset_Loaded" text="已加载预设配置。" />
+    <string id="CSR_Gear_Shield" text="盾牌" />
+    <string id="CSR_Food_Count" text="x{COUNT}" />
+    <string id="CSR_Food_SetAmount" text="设置数量" />
+    <string id="CSR_Food_Add" text="添加食物" />
+    <string id="CSR_Food_Add_Value" text="选择食物" />
+    <string id="CSR_Mounts_Add" text="添加马匹和其他动物" />
+    <string id="CSR_Mounts_Add_Value" text="选择坐骑" />
+    <string id="CSR_MountClass_Pack" text="驮畜" />
+    <string id="CSR_MountClass_War" text="战争坐骑" />
+    <string id="CSR_MountClass_Noble" text="贵族坐骑" />
+    <string id="CSR_MountClass_Plain" text="骏马" />
+    <string id="CSR_Editor_InParty" text="此人会与您一同旅行" />
+    <string id="CSR_Editor_AtHolding" text="留在您的领地" />
+    <string id="CSR_Editor_AtHoldingShort" text="在您的城堡或城镇" />
+    <string id="CSR_Picker_SelectAll" text="选择全部" />
+    <string id="CSR_Editor_Status" text="状态" />
+    <string id="CSR_Editor_Age" text="年龄" />
+    <string id="CSR_Editor_Marriage" text="婚姻" />
+    <string id="CSR_Editor_Placement" text="此人所在地" />
+    <string id="CSR_Editor_Remove_Value" text="退出家族" />
+    <string id="CSR_Editor_PackAnimals" text="驮畜" />
+    <string id="CSR_Editor_CrimeRating" text="犯罪等级" />
+    <string id="CSR_Editor_TabCompanions" text="同伴" />
+    <string id="CSR_Editor_Crown" text="您的王冠" />
+    <string id="CSR_Editor_CrownFound" text="属于你的领地" />
+    <string id="CSR_Editor_Vassals" text="附庸家族" />
+    <string id="CSR_Editor_GrantedLands" text="分封的城堡" />
+    <string id="CSR_Editor_LandsToVassals" text="赠送给附庸" />
+    <string id="CSR_Editor_LandsKept" text="由您保管" />
+    <string id="CSR_Editor_Wars" text="游戏开始时的战争" />
+    <string id="CSR_Editor_Wars_Default" text="初始设置" />
+    <string id="CSR_Editor_Wars_None" text="和平" />
+    <string id="CSR_Editor_Wars_Count" text="{COUNT} 王国" />
+    <string id="CSR_Editor_Policies" text="初始政策" />
+    <string id="CSR_Editor_Policies_Count" text="已颁布 {COUNT} 项" />
+    <string id="CSR_Editor_Workshops" text="工坊" />
+    <string id="CSR_Editor_RealmWars" text="王国战争" />
+    <string id="CSR_Editor_RealmWars_Default" text="当前战争" />
+    <string id="CSR_Editor_ContractPay" text="合同工资" />
+    <string id="CSR_Editor_WantedBy" text="追捕你的王国" />
+    <string id="CSR_Editor_WantedBy_Default" text="仅限选择的王国" />
+    <string id="CSR_Editor_WantedBy_Count" text="已选择的领域：+{COUNT}" />
+    <string id="CSR_Editor_Garrison" text="驻军" />
+    <string id="CSR_Editor_OutlawNoHall" text="完全没有城墙" />
+    <string id="CSR_Editor_OutlawHunted" text="被追捕期间无法拥有封地" />
+    <string id="CSR_Editor_OutlawHallLost_Confirm" text="你是一个被追捕的罪犯。如果你拥有城堡或城镇，国王会发动攻击。因此，你将损失 {HALL}。是否继续？" />
+    <string id="CSR_Editor_OutlawHallLost_Yes" text="放弃城堡或城镇" />
+    <string id="CSR_Editor_OutlawHunted_Desc" text="你是一个被追捕的罪犯。如果你拥有城堡或城镇，国王会发动攻击，所以你不能选择拥有它们。降低你的犯罪等级，才能再次选择。" />
+    <string id="CSR_Editor_OutlawHunted_Ok" text="好的" />
+    <string id="CSR_Editor_RebelAllies" text="同盟反叛家族" />
+    <string id="CSR_Editor_VeryWell" text="好的" />
+    <string id="CSR_Editor_Sea_Raider_Hint" text="简陋的船体和驾驶这些船只的船员，以及一个故事，它从离海岸最近的海域开始。" />
+    <string id="CSR_Editor_Sea_Admiral_Hint" text="一座拥有港口的城堡，港口停靠着船只，还有海军士兵来驾驶它们。这就是您被授予的领地。" />
+    <string id="CSR_Editor_Sea_Venturer_Hint" text="您的族人的商船，组成一支海上商队，正从您故事开始的地方——一个港口小镇——出发。" />
+    <string id="CSR_Editor_Sea_SeatSettled" text="您将获得一座带有港口的城堡，因此您不能选择其他城堡或城镇。如果想重新选择，请关闭“从海上开始”的选项。" />
+    <string id="CSR_Editor_Sea_PortSettled" text="海上商队从港口城镇出发，因此您的初始地点已确定。将“海上”改回“留在陆地上”，即可重新选择。" />
+    <string id="CSR_TradeGoods_Add" text="添加贸易商品" />
+    <string id="CSR_TradeGoods_Add_Value" text="选择贸易商品" />
+    <string id="CSR_Editor_Aging" text="衰老" />
+    <string id="CSR_Editor_AgingSmart" text="自动" />
+    <string id="CSR_Editor_AgingExact" text="精确年龄" />
+    <string id="CSR_Editor_Twin" text="双胞胎" />
+    <string id="CSR_Editor_Triplet" text="三胞胎" />
+    <string id="CSR_Editor_Quadruplet" text="四胞胎" />
+    <string id="CSR_Editor_Quintuplet" text="五胞胎" />
+    <string id="CSR_Editor_Sextuplet" text="六胞胎" />
+    <string id="CSR_Editor_CompanionN" text="同伴：{NUMBER}" />
+    <string id="CSR_Editor_HeroRandom" text="已完全生成" />
+    <string id="CSR_Editor_HeroLevel" text="等级{LEVEL}" />
+    <string id="CSR_Editor_HeroCustomized" text="定制" />
+    <string id="CSR_Editor_HeroBack" text="返回" />
+    <string id="CSR_Editor_HeroRole" text="职责" />
+    <string id="CSR_Editor_HeroSetLevel" text="选择角色等级" />
+    <string id="CSR_Editor_HeroSkillsSet" text="已设置 {COUNT} 项" />
+    <string id="CSR_Hint_HeroAttributes" text="此角色的各项属性点数，剩余未分配的属性点将自动按照默认方式分配。" />
+    <string id="CSR_Hint_HeroTraits" text="此角色的各项性格特质的具体数值。未设置的特质将保留其初始值。" />
+    <string id="CSR_Hint_HeroFocus" text="该角色的每个技能的具体专精点数值；剩余的专精点会自动分配。" />
+    <string id="CSR_Editor_HeroPerksNeedLevels" text="首先设置技能等级" />
+    <string id="CSR_Hint_HeroPerks" text="该角色在每项指定了确切等级的技能中的特长；留为自动的技能按生成结果填充。" />
+    <string id="CSR_Editor_ResetPage" text="重置页面" />
+    <string id="CSR_Editor_ResetPage_Confirm" text="是否将此页面上的所有设置恢复为自动模式？" />
+    <string id="CSR_Editor_HeroReset" text="重置此角色" />
+    <string id="CSR_Editor_HeroReset_Value" text="返回到完全生成状态" />
+    <string id="CSR_Editor_HeroEdit" text="编辑角色" />
+    <string id="CSR_VassalClanName" text="{LEADER} 家族" />
+    <string id="CSR_ModdedItems_Hint" text="包含其他模组添加的物品，这些物品会出现在装备选择界面和生成的装备中。请注意，由于模组的特性，这些物品可能会出现重叠或显示错误的情况。" />
+    <string id="CSR_Contract_Title" text="契约" />
+    <string id="CSR_Contract_Desc" text="在盖章之前，会大声宣读相关条款。你的名字在当时的场合中代表了什么？" />
+    <string id="CSR_Contract_Modest" text="微薄的佣金" />
+    <string id="CSR_Contract_Modest_Desc" text="你要求不多，因此很快就被招募了，几乎没有经过仔细审查。薪水不高，但没有人会过多关注你。" />
+    <string id="CSR_Contract_Fair" text="合理的报酬" />
+    <string id="CSR_Contract_Fair_Desc" text="这些官员提供了王国对你们这种地位的人来说通常提供的待遇，而你们接受了。" />
+    <string id="CSR_Contract_Princely" text="一笔巨款" />
+    <string id="CSR_Contract_Princely_Desc" text="你像个精明的商人一样讨价还价，最终以高于市场价两倍的价格成交。负责支付工资的人会记住你的，而且绝不会是带着好感。" />
+    <string id="CSR_Crime_Title" text="罪行" />
+    <string id="CSR_Crime_Desc" text="每个逃犯的故事都始于他们所做的事情，或者他们被指控所做的事情。你的故事是怎样的？" />
+    <string id="CSR_Crime_Poacher" text="偷猎者的故事" />
+    <string id="CSR_Crime_Poacher_Desc" text="你为了养活自己，进入了领主的森林进行捕猎。这虽然只是一桩小事，代价也微乎其微，但已经让你触犯了法律。" />
+    <string id="CSR_Crime_Brigand" text="强盗的名字" />
+    <string id="CSR_Crime_Brigand_Desc" text="在路边进行未经授权的收费。 商人们会诅咒你的名字，而官员们会保留你的相关记录。" />
+    <string id="CSR_Crime_Scourge" text="道路上的祸害" />
+    <string id="CSR_Crime_Scourge_Desc" text="商队为了避开你，改变了路线。驻守部队加倍了警戒。你头上悬赏的金额足以购买一座农场。" />
+    <string id="CSR_Crime_Infamous" text="所有王国的敌人" />
+    <string id="CSR_Crime_Infamous_Desc" text="你所做的一切，在每个领地都被传颂，每个领地都希望你为此负责。如今，已经没有哪个地方不认识你的面孔。" />
+    <string id="CSR_Fief_Title" text="驻军" />
+    <string id="CSR_Fief_Desc" text="城墙的坚固程度取决于驻守士兵的数量。在你的故事开始时，你的领地有多少士兵驻守？" />
+    <string id="CSR_Fief_AsFound" text="一如既往" />
+    <string id="CSR_Fief_AsFound_Desc" text="驻守部队仍然保持着之前的状态，无论好坏。" />
+    <string id="CSR_Fief_Skeleton" text="寥寥守军" />
+    <string id="CSR_Fief_Skeleton_Desc" text="少数身经百战的老兵巡逻城墙。他们维护成本低廉，但同时也容易引来觊觎者，那些手持梯子的敌人。" />
+    <string id="CSR_Fief_Standing" text="常驻守卫队" />
+    <string id="CSR_Fief_Standing_Desc" text="城墙有足够的人员把守，巡逻班次也安排得当。对于这个规模的据点来说，兵力是相当可观的。" />
+    <string id="CSR_Fief_Host" text="坚固的队伍" />
+    <string id="CSR_Fief_Host_Desc" text="这里部署着大量的长矛，同时，军饷支出也将水涨船高。没有人会轻易对这个地方发动攻击。" />
+    <string id="CSR_Rising_Title" text="反抗运动" />
+    <string id="CSR_Rising_Desc" text="反抗的规模取决于有多少家族敢于加入。 哪些家族与你一同起义？" />
+    <string id="CSR_Rising_Alone" text="我们独自崛起" />
+    <string id="CSR_Rising_Alone_Desc" text="其他家族都不敢承担。你的名字本身就代表着这场叛乱，而只有你将为此负责。" />
+    <string id="CSR_Rising_One" text="已加入一个贵族家族" />
+    <string id="CSR_Rising_One_Desc" text="一个家族伸出了援手，支持你和你的事业。面对整个王国，只有两面旗帜，这力量看似单薄，但总算有所依靠。" />
+    <string id="CSR_Rising_Two" text="两个贵族家族联合" />
+    <string id="CSR_Rising_Two_Desc" text="在你身边，有两个贵族家族崛起，他们各自拥有自己的势力，并且对王室怀有不满。" />
+    <string id="CSR_Rising_League" text="反叛者联盟" />
+    <string id="CSR_Rising_League_Desc" text="四个家族在你的名字下方签了字。 整个王国称之为阴谋，而你认为这是某事物的开端。" />
+    <string id="CSR_Traditions_Title" text="王国传统" />
+    <string id="CSR_Traditions_Desc" text="新的王冠建立在古老的传统之上。您的领地从最初的那一天起，保留了哪些传统？" />
+    <string id="CSR_Traditions_None" text="古老传统" />
+    <string id="CSR_Traditions_None_Desc" text="没有超越习俗的法律；这个领地起步时没有束缚，每一项政策都将面临未来的讨论。" />
+    <string id="CSR_Traditions_Crown" text="铁制王冠" />
+    <string id="CSR_Traditions_Crown_Desc" text="王座掌握着它所应享有的：神圣的尊严、皇家卫队、以及赋予王权的特权与责任。" />
+    <string id="CSR_Traditions_Council" text="贵族委员会" />
+    <string id="CSR_Traditions_Council_Desc" text="贵族大家庭共同承担职责，也分享荣耀：他们拥有一个议会、一个由顾问组成的王室委员会，以及受到法律保护的继承权和私人军队。" />
+    <string id="CSR_Traditions_Commons" text="共同利益" />
+    <string id="CSR_Traditions_Commons_Desc" text="这个王国以人民为根本：拥有公民权，人民选举的代表，陪审团审判制度，以及债务减免。" />
+    <string id="CSR_Traditions_War" text="战火纷飞的王国" />
+    <string id="CSR_Traditions_War_Desc" text="为战争而铸造，管理方式如同军营：拥有将领、军事荣誉、战争税收，以及为退伍军人准备的土地。" />
+    <string id="CSR_SwornHouses_Title" text="忠诚的贵族家族" />
+    <string id="CSR_SwornHouses_Desc" text="没有臣民的王冠，不过是一顶帽子。在您建立王国的初期，哪些家族向您臣服？他们的臣服又让您付出了什么代价？" />
+    <string id="CSR_SwornHouses_None" text="王冠孤立无援" />
+    <string id="CSR_SwornHouses_None_Desc" text="目前还没有任何家族屈服。所有的城堡都掌握在您手中，每一把剑都是您自己购买的。" />
+    <string id="CSR_SwornHouses_Two" text="两个忠诚的贵族家族" />
+    <string id="CSR_SwornHouses_Two_Desc" text="在您的加冕仪式上，两个贵族家族宣誓效忠。虽然他们被授予了城堡，但这些城堡仍然属于王室所有；他们的忠诚取决于您对他们未来更多承诺的兑现。" />
+    <string id="CSR_SwornHouses_Four" text="四大贵族家族，拥有各自的领地" />
+    <string id="CSR_SwornHouses_Four_Desc" text="四个家族跪拜并起身，他们成为了领主：你夺取的城堡将归属于他们，这是他们挥舞旗帜的代价。" />
+    <string id="CSR_SwornHouses_Six" text="六族朝廷" />
+    <string id="CSR_SwornHouses_Six_Desc" text="六大家族宣誓效忠，分封的城堡也随之归他们所有。从第一天起便有了真正的朝廷，只是维系它的是已不再属于你的土地。" />
+    <string id="CSR_FirstWar_Title" text="第一次战争" />
+    <string id="CSR_FirstWar_Desc" text="新王冠需要尽快得到考验。当旗帜升起时，谁将与你对抗？" />
+    <string id="CSR_FirstWar_Founding" text="视建国方式而定" />
+    <string id="CSR_FirstWar_Founding_Desc" text="你的开局故事将决定：一个拓荒者的平静定居可能保持平静，而一个侵占者的行为则可能引发被剥夺者之间的战争。" />
+    <string id="CSR_FirstWar_Peace" text="脆弱的和平" />
+    <string id="CSR_FirstWar_Peace_Desc" text="各方势力都在关注着你，静观其变。目前还没有军队向你进军，每一条边境都如同屏住了一口气。" />
+    <string id="CSR_FirstWar_Against" text="对抗{KINGDOM_NAME}" />
+    <string id="CSR_Trade_Title" text="贸易" />
+    <string id="CSR_Trade_Labor" text="仅凭您的劳动" />
+    <string id="CSR_Trade_Workshop" text="家族手工艺作坊" />
+    <string id="CSR_Trade_Workshop_Desc" text="在附近的一个城镇里，有一家作坊，它的名字与您的家族相同，现在，这间作坊的钥匙已经属于您了。" />
+    <string id="CSR_Trade_Concern" text="兴旺的商号" />
+    <string id="CSR_Trade_Concern_Desc" text="两个作坊，以及良好的声誉。 在你拔剑之前，小镇上的人就已经知道你的名字了。" />
+    <string id="CSR_Ledger_Title" text="账簿" />
+    <string id="CSR_Ledger_Desc" text="你的商队，它的货物是什么？你的马车上装载着什么，这是账簿的第一页记录的内容？" />
+    <string id="CSR_Ledger_Hides" text="兽皮与羊毛" />
+    <string id="CSR_Ledger_Hides_Desc" text="廉价大宗商品：购买便宜，销售稳定，但会增加车辆的负重。适合作为第一次交易的商品。" />
+    <string id="CSR_Ledger_Cloth" text="布料与葡萄酒" />
+    <string id="CSR_Ledger_Cloth_Desc" text="普通商品，但利润可观，是旅行商队赖以生存的基础。" />
+    <string id="CSR_Ledger_Silk" text="丝绸与香料" />
+    <string id="CSR_Ledger_Silk_Desc" text="一笔可观的财富，货物轻便，却让每一个强盗都心生觊觎。" />
+    <string id="CSR_Beasts_Title" text="驮畜" />
+    <string id="CSR_Beasts_Desc" text="马车得靠牲口拉动。您的商队中有多少驮畜？" />
+    <string id="CSR_Beasts_Few" text="几只强壮的骡子" />
+    <string id="CSR_Beasts_Few_Desc" text="四只可靠的动物。足以驮运必需品，但不会拖慢你的速度。" />
+    <string id="CSR_Beasts_Train" text="一支合适的驮畜队伍" />
+    <string id="CSR_Beasts_Train_Desc" text="八匹拉车的牲畜，呈现出一副严肃而繁忙的景象。" />
+    <string id="CSR_Beasts_Caravan" text="移动的商队" />
+    <string id="CSR_Beasts_Caravan_Desc" text="十四头牲畜，以及一团从城墙上就能看见的尘土。您所有的东西都会随您一同移动。" />
+    <string id="CSR_Fleet_Title" text="海上" />
+    <string id="CSR_Fleet_Raider" text="扬帆出海" />
+    <string id="CSR_Fleet_Admiral" text="一座带有港口的城堡" />
+    <string id="CSR_Fleet_Venturer" text="海上商队" />
+    <string id="CSR_Fleet_Ashore" text="留在陆地上" />
+    <string id="CSR_Story_Monarch" text="今天，您将加冕：您的王国，将在世人面前宣告诞生。" />
+    <string id="CSR_Story_Landed" text="今天，你拥有土地，并需要效忠：你是一位领主，拥有需要守护的领地。" />
+    <string id="CSR_Story_Landless" text="今天，你作为一名效忠的附庸，虽然尚未拥有领地，但身负旗帜和一份服役的义务。" />
+    <string id="CSR_Story_Mercenary" text="今天，你的剑受雇于人，而支付你报酬的领地并非你的故乡。" />
+    <string id="CSR_Story_Outlaw" text="今天，你生活在法律之外，而法律也清楚地知道这一点。" />
+    <string id="CSR_Story_Caravan" text="今天，你的命运如同货物一样，随着马车在市场之间流转。" />
+    <string id="CSR_Story_Rebel" text="今天，您的家族公开反叛，身后还有一座夺来的城堡。" />
+    <string id="CSR_Story_Commoner" text="今天，你将从你的名字开始，除此之外一无所有，但即使如此，也足以开启比这更宏大的故事。" />
+    <string id="CSR_Story_Realm" text="你的命运与{REALM}息息相关。" />
+    <string id="CSR_Story_Holding" text="{HOLDING} 归您所有。" />
+    <string id="CSR_Story_NoKin" text="你只能在记忆中保留你的家族，前方的道路只有你自己来走。" />
+    <string id="CSR_Story_KinRiding" text="在故事开始时，有{COUNT}名与你同宗同族的伙伴与你并肩作战。" />
+    <string id="CSR_Story_KinHome" text="您的家人守护着家园，而您则踏上旅程。" />
+    <string id="CSR_Story_Companions" text="{COUNT}名同伴已经与你并肩作战。" />
+    <string id="CSR_Epilogue_Title" text="你至今的故事" />
+    <string id="CSR_Epilogue_Begin" text="你的故事，即将开始" />
+    <string id="CSR_Story_Age" text="你开始冒险时的年龄：{AGE}。" />
+    <string id="CSR_Story_KinRidingOne" text="故事开始时，你的一个亲属会陪伴在你身边。" />
+    <string id="CSR_Story_CompanionOne" text="一位同伴已经与你站在一起。" />
+    <string id="CSR_Beat_Contract" text="你的雇佣合同：{CHOICE}。" />
+    <string id="CSR_Beat_Crime" text="法律铭记的罪行：{CHOICE}。" />
+    <string id="CSR_Beat_Fief" text="你城墙的守卫者：{CHOICE}。" />
+    <string id="CSR_Beat_Rising" text="你的反抗：{CHOICE}。" />
+    <string id="CSR_Beat_Founding" text="你的王国是如何建立的：{CHOICE}。" />
+    <string id="CSR_Beat_Traditions" text="您王国的传统：{CHOICE}。" />
+    <string id="CSR_Beat_SwornHouses" text="在您的加冕典礼上，出席的贵族家族有：{CHOICE}。" />
+    <string id="CSR_Beat_FirstWar" text="你的统治开始：{CHOICE}。" />
+    <string id="CSR_Beat_Trade" text="你如何谋生：{CHOICE}。" />
+    <string id="CSR_Beat_Ledger" text="你马车上的货物：{CHOICE}。" />
+    <string id="CSR_Beat_Beasts" text="你商队中的驮畜：{CHOICE}。" />
+    <string id="CSR_KingdomName_Menu_Title" text="王国名称" />
+    <string id="CSR_KingdomName_Menu_Desc" text="一个王国即将诞生。 宣告者们将宣布什么呢？" />
+    <string id="CSR_KingdomName_Clan" text="您的家族名称" />
+    <string id="CSR_KingdomName_Clan_Desc" text="这个领地将以你的家族的名字命名，正如历代领地所做的那样。" />
+    <string id="CSR_Editor_Bulk_AllTraits" text="设置所有性格特质" />
+    <string id="CSR_Editor_Bulk_AllTraitsValue" text="同时设置所有性格特质" />
+    <string id="CSR_Provisions_Title" text="补给" />
+    <string id="CSR_Provisions_Desc" text="一支军队的行军需要补给。故事开始时，你的马车里装载了什么？" />
+    <string id="CSR_Provisions_Sensible" text="实用储藏室" />
+    <string id="CSR_Provisions_Sensible_Desc" text="根据您的军队规模分配粮食，每十五人配备一头驮畜；后勤官会负责计算。" />
+    <string id="CSR_Provisions_Light" text="轻装出行" />
+    <string id="CSR_Provisions_Light_Desc" text="一袋粮食，且身手敏捷，无所阻碍。" />
+    <string id="CSR_Provisions_Bare_Desc" text="一粒米都没有；最初的市场决定你是否有食物可吃。" />
+    <string id="CSR_Means_Title" text="你携带的物品" />
+    <string id="CSR_Means_Saddlebag" text="只有很少的财产" />
+    <string id="CSR_Means_Modest" text="微薄的钱袋" />
+    <string id="CSR_Means_Fair" text="相当的财富" />
+    <string id="CSR_Arms_Title" text="你的战斗方式" />
+    <string id="CSR_Arms_Desc" text="选择你熟悉使用的装备。剩下的装备由后勤人员提供。" />
+    <string id="CSR_Arms_SwordShield" text="剑盾" />
+    <string id="CSR_Arms_SwordShield_Desc" text="普通士兵的装备：一把剑、一个大型盾牌，以及一根投矛，用于开战。" />
+    <string id="CSR_Arms_Spear" text="长矛" />
+    <string id="CSR_Arms_Spear_Desc" text="跨越盾牌阵线，手持剑和盾，以应对敌人近身攻击。" />
+    <string id="CSR_Arms_TwoHanded" text="双手武器" />
+    <string id="CSR_Arms_TwoHanded_Desc" text="没有盾牌，毫不犹豫：一把精良的剑，以及一些可以投掷的武器，用于冲锋。" />
+    <string id="CSR_Arms_Thrown" text="投掷武器" />
+    <string id="CSR_Arms_Thrown_Desc" text="在双方交战前，先消耗两批投矛，然后使用剑和盾牌。" />
+    <string id="CSR_Arms_Bow" text="弓箭" />
+    <string id="CSR_Arms_Bow_Desc" text="一把弓和两个箭囊，以及一把刀，以备不时之需。" />
+    <string id="CSR_Arms_Crossbow" text="弩" />
+    <string id="CSR_Arms_Crossbow_Desc" text="一把弩和两匣弩矢；装填缓慢，但无视盔甲。" />
+    <string id="CSR_Arms_Lance" text="冲锋" />
+    <string id="CSR_Arms_Lance_Desc" text="首次冲锋时将长矛夹在腋下，之后每次冲锋都使用剑和盾牌。" />
+    <string id="CSR_Arms_Quartermaster" text="让后勤官为您装备" />
+    <string id="CSR_Arms_Quartermaster_Desc" text="由军需官根据您的文化背景和身份，从军需物资中为您挑选装备。" />
+    <string id="CSR_Editor_DoneReturn" text="保存并返回" />
+    <string id="CSR_Hint_DoneReturn" text="保存这些更改，然后返回你之前的菜单。" />
+    <string id="CSR_CaravanClanTierMax" text="家族等级：最高" />
+    <string id="CSR_CaravanClanTierMax_Hint" text="您可以选择的最高家族等级作为游戏开局。如果您逐步选择您的游戏生涯，您的家族等级始终在最低等级和这个最高等级之间。 “开局编辑器”会忽略这个限制。" />
+    <string id="CSR_CommClanTierMax" text="家族等级：最高" />
+    <string id="CSR_CommClanTierMax_Hint" text="您可以选择的最高家族等级作为游戏开局。如果您逐步选择您的游戏生涯，您的家族等级始终在最低等级和这个最高等级之间。 “开局编辑器”会忽略这个限制。" />
+    <string id="CSR_LLVClanTierMax" text="家族等级：最高" />
+    <string id="CSR_LLVClanTierMax_Hint" text="您可以选择的最高家族等级作为游戏开局。如果您逐步选择您的游戏生涯，您的家族等级始终在最低等级和这个最高等级之间。 “开局编辑器”会忽略这个限制。" />
+    <string id="CSR_LVClanTierMax" text="家族等级：最高" />
+    <string id="CSR_LVClanTierMax_Hint" text="您可以选择的最高家族等级作为游戏开局。如果您逐步选择您的游戏生涯，您的家族等级始终在最低等级和这个最高等级之间。 “开局编辑器”会忽略这个限制。" />
+    <string id="CSR_MercClanTierMax" text="家族等级：最高" />
+    <string id="CSR_MercClanTierMax_Hint" text="您可以选择的最高家族等级作为游戏开局。如果您逐步选择您的游戏生涯，您的家族等级始终在最低等级和这个最高等级之间。 “开局编辑器”会忽略这个限制。" />
+    <string id="CSR_MonarchClanTierMax" text="家族等级：最高" />
+    <string id="CSR_MonarchClanTierMax_Hint" text="您可以选择的最高家族等级作为游戏开局。如果您逐步选择您的游戏生涯，您的家族等级始终在最低等级和这个最高等级之间。 “开局编辑器”会忽略这个限制。" />
+    <string id="CSR_OutlawClanTierMax" text="家族等级：最高" />
+    <string id="CSR_OutlawClanTierMax_Hint" text="您可以选择的最高家族等级作为游戏开局。如果您逐步选择您的游戏生涯，您的家族等级始终在最低等级和这个最高等级之间。 “开局编辑器”会忽略这个限制。" />
+    <string id="CSR_RebelClanTierMax" text="家族等级：最高" />
+    <string id="CSR_RebelClanTierMax_Hint" text="您可以选择的最高家族等级作为游戏开局。如果您逐步选择您的游戏生涯，您的家族等级始终在最低等级和这个最高等级之间。 “开局编辑器”会忽略这个限制。" />
+    <string id="CSR_Caravan" text="商队头领" />
+    <string id="CSR_Commoner" text="平民" />
+    <string id="CSR_LandedVassal" text="拥有土地的附庸" />
+    <string id="CSR_LandlessVassal" text="无地封臣" />
+    <string id="CSR_Mercenary" text="雇佣兵" />
+    <string id="CSR_Monarch" text="君主" />
+    <string id="CSR_Outlaw" text="法外狂徒" />
+    <string id="CSR_Rebel" text="叛逆家族" />
+    <string id="CSR_Editor_TabStores" text="食物、动物和商品" />
+    <string id="CSR_Hint_TabStores" text="食物、坐骑和贸易商品已装载到马车上。" />
+    <string id="CSR_StartOption_Cultured" text="文化开局" />
+    <string id="CSR_StartOption_Revamped" text="点数购买开局" />
+    <string id="CSR_StartOption_Revamped_Desc" text="选择一个开局，然后用点数购买金币、士兵、装备等。接受缺陷可获得更多点数。" />
+    <string id="CSR_StartOption_Cultured_Desc" text="回答七个问题，从你出身的家庭到你选择这条道路的原因，以此开始讲述你的人生故事。" />
+    <string id="CSR_StartOption_Editor" text="开局编辑器" />
+    <string id="CSR_Warband_Title" text="与你一同前行的伙伴" />
+    <string id="CSR_Warband_None" text="你独自骑行" />
+    <string id="CSR_Warband_None_Desc" text="你没有任何追随者，只有你自己的决心。" />
+    <string id="CSR_Warband_Few" text="一小队士兵" />
+    <string id="CSR_Warband_Few_Desc" text="足够守住一座营地，但不足以支撑一道防线。" />
+    <string id="CSR_Warband_Company" text="值得这个名字的队伍" />
+    <string id="CSR_Warband_Company_Desc" text="一支能够出征并安全返回的队伍。" />
+    <string id="CSR_Warband_Warband" text="一支战团" />
+    <string id="CSR_Warband_Warband_Desc" text="拥有的追随者数量如此之多，以至于村民们会数着他们经过时的人数。" />
+    <string id="CSR_Warband_Host_Desc" text="你的身份所允许的每一个名额，以及随之而来需要养活的每一张嘴。" />
+    <string id="CSR_StartOption_Editor_Desc" text="直接设置所有细节：属性、技能、特长、特质、装备、补给、家族和同伴。" />
+    <string id="CSR_Editor_ClanName" text="您的家族名称" />
+    <string id="CSR_Editor_TypeAName" text="输入姓名" />
+    <string id="CSR_Editor_YourName" text="您的姓名" />
+    <string id="CSR_Band_High" text="数量较高" />
+    <string id="CSR_Band_Low" text="数量较少" />
+    <string id="CSR_Band_Maximum" text="最高金额" />
+    <string id="CSR_Band_Minimum" text="最低金额" />
+    <string id="CSR_Band_Standard" text="普通数量" />
+    <string id="CSR_Bearing_Finest" text="衣着华丽，远超你的身份" />
+    <string id="CSR_Bearing_Plain" text="衣着比你的身份更朴素" />
+    <string id="CSR_Bearing_Station" text="符合您身份的服装" />
+    <string id="CSR_Editor_Bearing" text="您的装备质量" />
+    <string id="CSR_Editor_BearingTier" text="{BEARING}：等级 {TIER}" />
+    <string id="CSR_Editor_Provisions" text="补给" />
+    <string id="CSR_Editor_Provisions_Animal" text="{COUNT} 匹驮畜" />
+    <string id="CSR_Editor_Provisions_Animals" text="{COUNT} 匹驮畜" />
+    <string id="CSR_Editor_Provisions_Grain" text="{GRAIN} 粮食" />
+    <string id="CSR_Editor_Provisions_Load" text="{GRAIN} 粮食和 {ANIMALS}" />
+    <string id="CSR_Editor_Provisions_Nothing" text="什么都没有" />
+    <string id="CSR_Hint_Bearing" text="自动选择的装备质量如何。它可能比适合您等级的装备低一档，也可能高一档。" />
+    <string id="CSR_Hint_Provisions" text="快速将食物和驮畜添加到下方对应的食物和动物列表中。 您可以在这些列表中修改每种物品的数量。" />
+    <string id="CSR_Beat_Arms" text="你的武器：{CHOICE}。" />
+    <string id="CSR_Beat_Gear" text="你的衣物和盔甲：{CHOICE}。" />
+    <string id="CSR_Beat_Means" text="你出发时的财富：{CHOICE}。" />
+    <string id="CSR_Beat_Provisions" text="你的食物和补给：{CHOICE}。" />
+    <string id="CSR_Beat_Warband" text="你的追随者：{CHOICE}。" />
+    <string id="CSR_Story_Location" text="这条道路从{TOWN_NAME}开始。" />
+    <string id="CSR_Story_LocationFate" text="道路的起点，等你睁开眼睛才能发现。" />
+    <string id="CSR_Effect_Station_Caravan" text="商队领队" />
+    <string id="CSR_Effect_Station_Commoner" text="平民" />
+    <string id="CSR_Effect_Station_Landed" text="拥有土地的贵族" />
+    <string id="CSR_Effect_Station_Landless" text="没有土地的贵族" />
+    <string id="CSR_Effect_Station_Mercenary" text="雇佣兵" />
+    <string id="CSR_Effect_Station_Monarch" text="君主" />
+    <string id="CSR_Effect_Station_Outlaw" text="通缉犯，被法律追捕" />
+    <string id="CSR_Effect_Station_Rebel" text="叛逆家族" />
+    <string id="CSR_Hint_PanLeft" text="将相机向左滑动。" />
+    <string id="CSR_Hint_PanRight" text="向右滑动相机。" />
+    <string id="CSR_ShowMenu_Workshops" text="工坊" />
+    <string id="CSR_ShowMenu_Workshops_Hint" text="在引导开局期间询问此章节。关闭时：不会询问工坊，也不会授予任何工坊。" />
+    <string id="CSR_Panel_Standing_Age" text="年龄：战役开始时为 {AGE} 岁" />
+    <string id="CSR_Panel_Standing_Station" text="类型： {STATION}" />
+    <string id="CSR_Panel_Location_Auto" text="起始地点：你自己文化的一座随机城镇" />
+    <string id="CSR_Panel_Chapter_Realm" text="你故事发生的那个世界" />
+    <string id="CSR_Panel_Chapter_Holding" text="您所控制的城堡或城镇" />
+    <string id="CSR_Panel_Chapter_Location" text="你故事的起点" />
+    <string id="CSR_Panel_Standing_AsksNothing" text="询问：不会询问其他开局所不询问的内容" />
+    <string id="CSR_Panel_Standing_Opens" text="询问： {CHAPTERS}" />
+    <string id="CSR_Panel_Standing_ListTwo" text="{FIRST} 和 {LAST}" />
+    <string id="CSR_Panel_Holding_AutoUnknown" text="城堡或城镇：一座符合你开局和文化背景的城堡或城镇，会在战役开始时为你选择" />
+    <string id="CSR_Panel_Holding_AutoNone" text="城堡或城镇：无，地图上没有适合您初始设定的地点" />
+    <string id="CSR_Panel_Holding_Auto" text="城堡或城镇：你的开局可拥有的 {COUNT} 座之一，会在战役开始时为你选择" />
+    <string id="CSR_Panel_Holding_AutoOne" text="城堡或城镇：这是唯一符合您选择的选项，游戏开始时系统会为您自动选择" />
+    <string id="CSR_Panel_Holding_Begins" text="开始：在它的城门处" />
+    <string id="CSR_Panel_Story_Tutorial" text="任务：教程已经完成，您可以选择其中任何一个任务开始" />
+    <string id="CSR_Panel_Story_BannerOpen" text="任务：关于“龙旗”的调查以及重建你的家族，这些任务都还在进行中，没有任何事情会提前为你完成" />
+    <string id="CSR_Panel_Story_BannerDone" text="任务：龙旗已经组装完成，你的阵营将根据你的文化背景和身份来决定，因此不会有任何任务被遗留" />
+    <string id="CSR_Panel_Story_Family" text="家族：你的队伍中有你的哥哥，而在你开始冒险的城镇附近，还有你的弟弟和妹妹" />
+    <string id="CSR_Panel_Story_WarDone" text="任务：帝国与敌人之间的战争已推进至阴谋揭露阶段" />
+    <string id="CSR_Panel_Story_AllDone" text="任务：最终的战争已经结束，所有的任务都已完成，没有未完成的任务了" />
+    <string id="CSR_Family" text="你的家庭" />
+    <string id="CSR_Family_Artisans" text="城镇工匠" />
+    <string id="CSR_Family_Artisans_Desc" text="你的家族在城市里拥有一家作坊，那里生产各种商品，同时你的家人也曾在镇上的民兵组织中服役。" />
+    <string id="CSR_Family_Desc" text="你出生在什么样的家庭里？" />
+    <string id="CSR_Family_Dockworkers" text="码头工人" />
+    <string id="CSR_Family_Dockworkers_Desc" text="你的家人在码头辛勤劳作，装卸船只，他们逐渐熟悉了潮汐的规律，也学会了与外国水手交流。" />
+    <string id="CSR_Family_Farmers" text="乡村的自由农民" />
+    <string id="CSR_Family_Farmers_Desc" text="你的家族是小农，拥有的土地仅够自给自足。他们是征召兵的中坚力量。" />
+    <string id="CSR_Family_Hunters" text="森林守护者和猎人" />
+    <string id="CSR_Family_Hunters_Desc" text="你的家族靠山吃山，在荒野中狩猎和诱捕动物为生。" />
+    <string id="CSR_Family_Merchants" text="城市商贩" />
+    <string id="CSR_Family_Merchants_Desc" text="你的家族是某个大城市里的商人，他们组织商队，在各地进行商品交易。" />
+    <string id="CSR_Family_Retainers" text="有地家臣" />
+    <string id="CSR_Family_Retainers_Desc" text="你的家族曾为当地领主效力，担任值得信赖的副手，他们骑着马参与战斗，身披盔甲，作为骑兵和长矛手作战。" />
+    <string id="CSR_Family_Seafarers" text="沿海航海者" />
+    <string id="CSR_Family_Seafarers_Desc" text="你的家族世代以捕鱼为生，在这片水域里辛勤劳作，同时也梦想着在广阔的大海中冒险。" />
+    <string id="CSR_Family_Shipwrights" text="船匠" />
+    <string id="CSR_Family_Shipwrights_Desc" text="你的家族为贵族和商人建造船只，你就是在敲打声和松脂味中长大的。" />
+    <string id="CSR_Family_Vagabonds" text="城市游民" />
+    <string id="CSR_Family_Vagabonds_Desc" text="你的家人生活在贫民窟，靠着零工勉强度日，有时也会为一些犯罪团伙工作。" />
+    <string id="CSR_Childhood" text="你的童年" />
+    <string id="CSR_Childhood_Desc" text="你小时候做过什么呢？" />
+    <string id="CSR_Child_Boats" text="在渔船上帮忙" />
+    <string id="CSR_Child_Boats_Desc" text="你从小就在家里的船上帮忙，学习如何拖网和辨认天气。" />
+    <string id="CSR_Child_Build" text="参与建筑工地工作" />
+    <string id="CSR_Child_Build_Desc" text="你参与了建筑项目，学习了起重设备、脚手架的知识，并体验了艰苦的体力劳动。" />
+    <string id="CSR_Child_Docks" text="在码头跑腿" />
+    <string id="CSR_Child_Docks_Desc" text="你每天都在繁忙的港口度过，传递消息，并学习关于船只和贸易的知识。" />
+    <string id="CSR_Child_Gangs" text="与街头帮派为伍" />
+    <string id="CSR_Child_Gangs_Desc" text="你曾与帮派在小巷里混迹，学会了依靠智慧和敏捷的刀法来生存。" />
+    <string id="CSR_Child_Harbor" text="观看港口守卫" />
+    <string id="CSR_Child_Harbor_Desc" text="你花了好几个小时观察着沿海守卫队的巡逻和训练，心中憧憬着海上战斗。" />
+    <string id="CSR_Child_Herbs" text="采集野草药" />
+    <string id="CSR_Child_Herbs_Desc" text="村里的药草师派你上山寻找药用植物，并学习它们的用途。" />
+    <string id="CSR_Child_Herd" text="放羊" />
+    <string id="CSR_Child_Herd_Desc" text="你负责带领村里的牲畜去放牧，驱赶走失的牲畜，并用石头击退捕食者。" />
+    <string id="CSR_Child_Horses" text="照料马匹" />
+    <string id="CSR_Child_Horses_Desc" text="你大部分时间都在马厩里度过，照顾马匹，并且尽可能地骑马。" />
+    <string id="CSR_Child_Hunt" text="狩猎小型动物" />
+    <string id="CSR_Child_Hunt_Desc" text="你跟随一位猎人进入荒野，学习设置陷阱和追踪猎物。" />
+    <string id="CSR_Child_Militia" text="观看民兵训练" />
+    <string id="CSR_Child_Militia_Desc" text="你花了好几个小时观察镇卫队的训练和防御演练。" />
+    <string id="CSR_Child_Repair" text="在村里修东西" />
+    <string id="CSR_Child_Repair_Desc" text="你帮助挖掘水井、修缮屋顶，并修复损坏的工具，从而学习了建筑的基础知识。" />
+    <string id="CSR_Child_Sell" text="在市场上售卖商品" />
+    <string id="CSR_Child_Sell_Desc" text="你带着家里的商品去集市，学会了讨价还价以及与顾客打交道。" />
+    <string id="CSR_Child_Smith" text="在铁匠铺工作" />
+    <string id="CSR_Child_Smith_Desc" text="你成为了当地铁匠的学徒，学习如何加热和锻造金属。" />
+    <string id="CSR_Child_Tutor" text="跟随导师学习" />
+    <string id="CSR_Child_Tutor_Desc" text="你的家人聘请了一位家庭教师，你学习了历史、数学和哲学。" />
+    <string id="CSR_Education" text="你的教育经历" />
+    <string id="CSR_Education_Desc" text="你随着年龄的增长，做了些什么呢？" />
+    <string id="CSR_Edu_Cavalry" text="与骑兵训练" />
+    <string id="CSR_Edu_Cavalry_Desc" text="你学习了骑马作战的技巧，包括骑乘战马以及使用长矛和长枪进行战斗。" />
+    <string id="CSR_Edu_DocksWorker" text="在港口工作" />
+    <string id="CSR_Edu_DocksWorker_Desc" text="你辛勤地在码头工作，装卸货物，维护船只，以此锻炼体魄，并学习了船员的纪律。" />
+    <string id="CSR_Edu_Sailor" text="跟随船长当学徒" />
+    <string id="CSR_Edu_Sailor_Desc" text="你曾在船上学习航海技能，掌握了导航、天气预测和海上战斗的技巧。" />
+    <string id="CSR_Edu_Scholar" text="学术研究" />
+    <string id="CSR_Edu_Scholar_Desc" text="你曾在修道院或学院学习，掌握了工程、医学和哲学等知识。" />
+    <string id="CSR_Edu_Scout" text="探索荒野" />
+    <string id="CSR_Edu_Scout_Desc" text="你花费了数年时间在森林和山脉中游荡，学习如何在荒野中生存。" />
+    <string id="CSR_Edu_Shipwright" text="造船工学实习" />
+    <string id="CSR_Edu_Shipwright_Desc" text="你学习了建造和修理船只的技艺，了解了它们的结构和维护方法。" />
+    <string id="CSR_Edu_Squire" text="曾是侍从" />
+    <string id="CSR_Edu_Squire_Desc" text="你曾侍奉一位骑士，学习了剑和盾的战争技巧。" />
+    <string id="CSR_Edu_Street" text="学会如何在街头生存" />
+    <string id="CSR_Edu_Street_Desc" text="你凭借自己的智慧在城市阴暗的角落里生存下来，并学会了各种犯罪技巧。" />
+    <string id="CSR_Edu_Trader" text="跟随商人当学徒" />
+    <string id="CSR_Edu_Trader_Desc" text="你学习了商人的技艺，跟随商队旅行，并学会了如何谈判。" />
+    <string id="CSR_Youth" text="你的成年早期" />
+    <string id="CSR_Youth_Coastal" text="担任海岸守卫" />
+    <string id="CSR_Youth_Coastal_Desc" text="你保卫了家乡的海岸线，抵御了海盗的袭击，在此过程中，你学习了海军战术和领导技巧。" />
+    <string id="CSR_Youth_Corsair" text="曾在海盗船上当水手" />
+    <string id="CSR_Youth_Corsair_Desc" text="你加入了海盗船队，学习了残酷的海盗和海上袭击的技巧。" />
+    <string id="CSR_Youth_Desc" text="你二十几岁的时候，做了些什么呢？" />
+    <string id="CSR_Youth_Estate" text="管理庄园" />
+    <string id="CSR_Youth_Estate_Desc" text="你负责管理领地和工人，从中学习了行政管理和指挥能力。" />
+    <string id="CSR_Youth_Galley" text="曾参与船只上的沿海袭击" />
+    <string id="CSR_Youth_Galley_Desc" text="你年轻时在袭击船只上度过，学习了如何在海战中战斗，以及如何登上敌方船只。" />
+    <string id="CSR_Youth_Guide" text="在荒野中担任向导" />
+    <string id="CSR_Youth_Guide_Desc" text="你曾率领探险队穿越未开垦的荒野，掌握了生存和导航的技能。" />
+    <string id="CSR_Youth_Merchant" text="曾是商人，四处奔波" />
+    <string id="CSR_Youth_Merchant_Desc" text="你曾与商队同行，在许多地方进行商品买卖。" />
+    <string id="CSR_Youth_Military" text="曾在军队服役" />
+    <string id="CSR_Youth_Military_Desc" text="你加入了军队，在那里你学习了纪律和指挥的艺术。" />
+    <string id="CSR_Youth_Outlaw" text="曾是逃犯" />
+    <string id="CSR_Youth_Outlaw_Desc" text="你一直生活在法律的边缘，靠着掠夺和躲避当局的追捕为生。" />
+    <string id="CSR_Youth_River" text="在河上驾驶贸易船" />
+    <string id="CSR_Youth_River_Desc" text="你曾在河运船上工作，负责运输货物，并学习了水上贸易的知识。" />
+    <string id="CSR_Youth_Scholar" text="追求学术知识" />
+    <string id="CSR_Youth_Scholar_Desc" text="你全身心地投入到学习中，研究了医学、工程学和哲学。" />
+    <string id="CSR_Turning" text="转折点" />
+    <string id="CSR_Turning_Court" text="在宫廷度过一个季节" />
+    <string id="CSR_Turning_Court_Desc" text="一位到访的贵族将你纳入了自己的随从队伍，供你一段时间的效力。你学会了哪些话语能为你打开道路，以及哪些沉默会让你寸步难行。" />
+    <string id="CSR_Turning_Debt" text="一笔债务已还清" />
+    <string id="CSR_Turning_Debt_Desc" text="你的家族负债累累，你为了偿还所有债务，辛勤工作了多年。从那时起，你的账目一直精确无误。" />
+    <string id="CSR_Turning_Desc" text="每个人的生命都有一个转折点：那一天，决定了你将成为什么样的人……" />
+    <string id="CSR_Turning_Duel" text="一场决斗，已尘埃落定" />
+    <string id="CSR_Turning_Duel_Desc" text="一位自负的冠军在众人面前侮辱了你的名声，你用剑回应了他。 即使在寒冷的天气里，伤疤仍然隐隐作痛；而那些欢呼声的回忆，也同样令人难忘。" />
+    <string id="CSR_Turning_Masterwork" text="杰作" />
+    <string id="CSR_Turning_Masterwork_Desc" text="你的一年时光都倾注在了这把剑上，它被反复折叠、打磨、损坏，又重新开始。当它完成时，铁匠叫出了你的名字。" />
+    <string id="CSR_Turning_Raid" text="燃夜" />
+    <string id="CSR_Turning_Raid_Desc" text="夜幕降临，掠夺者袭击了你的家。你站在城墙上，手持一切可以使用的武器，奋力抵抗。黎明时分，你仍然站立着。" />
+    <string id="CSR_Turning_Sickness" text="疾病之年" />
+    <string id="CSR_Turning_Sickness_Desc" text="当瘟疫爆发时，你留了下来。你照顾着病重的人，埋葬着逝者，并尽力保存食物，而其他人却逃离了。" />
+    <string id="CSR_Turning_Smuggle" text="一次走私行动" />
+    <string id="CSR_Turning_Smuggle_Desc" text="在一个绝望的季节里，你走私货物，绕过了关卡。金钱虽然重要，但友谊更珍贵，而你的名字至今仍在某些地方被人们低声谈论。" />
+    <string id="CSR_Turning_Storm" text="暴风雨" />
+    <string id="CSR_Turning_Storm_Desc" text="大海夺走了你的船只和大部分船员，三天后，你又被冲上了岸，紧紧抓住一根木桩。 从那时起，你似乎不再害怕风暴，也不再害怕其他事情。" />
+    <string id="CSR_Turning_Wilds" text="迷失在荒野之中" />
+    <string id="CSR_Turning_Wilds_Desc" text="一次旅程出了差错，你独自在荒野中度过了一个季节。你回来时变得精瘦、沉默寡言，从此在任何道路上都不会迷路。" />
+    <string id="CSR_Reason_Crafting" text="为了磨练自己的技艺。" />
+    <string id="CSR_Reason_Crafting_Desc" text="你决定离开这里，去更广阔的世界磨练你的技艺。" />
+    <string id="CSR_Reason_Desc" text="你开始了自己的冒险生涯..." />
+    <string id="CSR_Reason_ForcedOut" text="你被赶出了家。" />
+    <string id="CSR_Reason_ForcedOut_Desc" text="走投无路之下，你选择了这条道路。" />
+    <string id="CSR_Reason_Helping" text="为了帮助那些需要帮助的人。" />
+    <string id="CSR_Reason_Helping_Desc" text="战争留下了无法忽视的伤痕。" />
+    <string id="CSR_Reason_History" text="为了创造历史。" />
+    <string id="CSR_Reason_History_Desc" text="你渴望在历史记载中留下自己的名字。" />
+    <string id="CSR_Reason_Loss" text="亲人的去世。" />
+    <string id="CSR_Reason_Loss_Desc" text="你离开了，去寻找超越悲伤的意义。" />
+    <string id="CSR_Reason_Money" text="寻找财富。" />
+    <string id="CSR_Reason_Money_Desc" text="繁荣所带来的希望，远胜于原地踏步所能给予的。" />
+    <string id="CSR_Reason_Power" text="为了成为强大的存在。" />
+    <string id="CSR_Reason_Power_Desc" text="你为了追求影响力，不惜一切代价。" />
+    <string id="CSR_Reason_ProveWorth" text="为了证明你的战斗能力。" />
+    <string id="CSR_Reason_ProveWorth_Desc" text="广阔的世界，似乎是对你真正能力的最大考验。" />
+    <string id="CSR_Reason_Revenge" text="为了复仇。" />
+    <string id="CSR_Reason_Revenge_Desc" text="有人对你犯下了极大的不义，你的愤怒让你离开了家。" />
+    <string id="CSR_Reason_Title" text="冒险的理由" />
+    <string id="CSR_Reason_Travel" text="探索世界。" />
+    <string id="CSR_Reason_Travel_Desc" text="远方的呼唤从未离开过你。" />
+    <string id="CSR_Age" text="你的年龄" />
+    <string id="CSR_Age_Adult" text="成年人（30岁）" />
+    <string id="CSR_Age_Adult_Desc" text="你正值壮年。你的初始状态比较平衡，拥有适量的经验值。" />
+    <string id="CSR_Age_Desc" text="你现在几岁了？" />
+    <string id="CSR_Age_Mature" text="成熟 (40岁)" />
+    <string id="CSR_Age_Mature_Desc" text="多年的经验已经磨练了你的技能。你变得更加强大，但时间也越来越不多了。" />
+    <string id="CSR_Age_Veteran" text="老兵 (50岁)" />
+    <string id="CSR_Age_Veteran_Desc" text="一生的经验。技艺精湛，但你正处于职业生涯的暮年。" />
+    <string id="CSR_Age_Young" text="年轻 (20岁)" />
+    <string id="CSR_Age_Young_Desc" text="你还年轻，拥有着无限的未来。 经验较少，但时间更长。" />
+    <string id="CSR_Scenario_Desc" text="选择你的故事开始的社会阶层。" />
+    <string id="CSR_Scenario_Title" text="您的社会地位" />
+    <string id="CSR_Companion_Title" text="选择同伴" />
+    <string id="CSR_Companion_Desc" text="选择你的初始队伍。" />
+    <string id="CSR_Companion_Singular" text="开始时拥有{COUNT}名同伴" />
+    <string id="CSR_Companion_Plural" text="初始拥有{COUNT}名同伴" />
+    <string id="CSR_Household_Title" text="你的家人" />
+    <string id="CSR_Household_Alone" text="独自于世间" />
+    <string id="CSR_Household_Alone_Desc" text="你的父母已经去世，世上再无与你同姓之人。没有任何东西能束缚你。" />
+    <string id="CSR_Companion_Option_Desc" text="与可靠的盟友一同开始你的冒险。" />
+    <string id="CSR_Kingdom_Title" text="选择王国" />
+    <string id="CSR_Kingdom_Desc" text="选择你的故事所关联的势力：你的领主、你的赞助者，或者你的敌人。" />
+    <string id="CSR_Kingdom_Option_Desc" text="将你的命运与{KINGDOM_NAME}紧密相连。" />
+    <string id="CSR_Settlement_Desc" text="选择您想要开始的领地。" />
+    <string id="CSR_Holding_Select" text="将{SETTLEMENT}据为己有。" />
+    <string id="CSR_Settlement_Auto_Desc" text="自动为您选择一个适合您身份和文化背景的领地。" />
+    <string id="CSR_Location_Title" text="起始地点" />
+    <string id="CSR_Location_Desc" text="选择你的冒险起点。" />
+    <string id="CSR_Location_Town_Desc" text="您的冒险之旅将从{TOWN_NAME}开始。" />
+    <string id="CSR_Location_Auto_Desc" text="我们会为您选择一个合适的起始地点。" />
+    <string id="CSR_Gear_SlotDesc" text="选择武器栏{SLOT}的武器类型，然后可以选择具体的武器。再次点击武器类型，会重新随机选择。" />
+    <string id="CSR_Gear_PickExact" text="选择精确的物品" />
+    <string id="CSR_Gear_PickExact_Desc" text="打开武器列表，然后选择一个符合条件的特定武器。" />
+    <string id="CSR_Gear_PickClassFirst" text="首先选择武器类型，然后选择具体的武器。" />
+    <string id="CSR_Gear_NoItems" text="该类型武器没有符合条件的物品。" />
+    <string id="CSR_Gear_Picker_Title" text="军械库" />
+    <string id="CSR_GearMenu_Desc" text="后勤官已经为您准备好了装备。您可以保留全部，也可以选择其中的任何一件。" />
+    <string id="CSR_Gear_KeepQuartermaster" text="保留自动选择的装备" />
+    <string id="CSR_Gear_KeepQuartermaster_Desc" text="你所穿戴的衣物都反映了你的文化背景和社会地位，并且会随着你的地位变化而改变。 {NOW}" />
+    <string id="CSR_Gear_Civilian" text="选择你的城镇服装" />
+    <string id="CSR_Gear_Civilian_Desc" text="你穿着的服装，在那些穿戴盔甲会显得不合时宜，或者会暴露你身份的地方。 {NOW}" />
+    <string id="CSR_Gear_Stealth" text="选择你的隐蔽装备" />
+    <string id="CSR_Gear_Stealth_Desc" text="这是你用来隐藏行踪，让人无法察觉你的存在时所穿的装备。 {NOW}" />
+    <string id="CSR_Gear_ResetDone" text="您之前选择的所有装备都被重置。后勤官将为您重新选择装备。" />
+    <string id="CSR_CustomRenown" text="选择您想要的声望值" />
+    <string id="CSR_Stats_Title" text="你的生活塑造了你" />
+    <string id="CSR_Stats_Desc" text="你所做的每一个选择都已经塑造了你的角色。你可以保留这些选择，也可以完全修改它们。" />
+    <string id="CSR_Stats_Keep" text="让过往经历决定" />
+    <string id="CSR_Stats_Keep_Desc" text="你的童年、教育经历以及人生转折点将决定你的属性、专长和性格。 {NOW}" />
+    <string id="CSR_Stats_Cleared" text="您对属性和技能所做的修改已被撤销。" />
+    <string id="CSR_Stats_Attributes" text="设置你的属性" />
+    <string id="CSR_Stats_Attributes_Desc" text="活力、控制力、耐力、狡猾、社交能力和智力，您可以分别提升，也可以全部提升。 {NOW}" />
+    <string id="CSR_Stats_Focus" text="选择你的专长" />
+    <string id="CSR_Stats_Focus_Desc" text="你的注意力将集中在各项技能上，并在游戏允许的数值范围内进行提升。 {NOW}" />
+    <string id="CSR_Stats_Traits" text="设定你的性格" />
+    <string id="CSR_Stats_Traits_Desc" text="仁慈、勇敢、荣誉、慷慨以及精明，每一种品质都有其适用的范围。 {NOW}" />
+    <string id="CSR_RealmWars_Title" text="王国战争" />
+    <string id="CSR_RealmWars_Desc" text="您效忠的王国内部也存在着冲突。在您加入的那一天，王国正在与谁交战？" />
+    <string id="CSR_RealmWars_Current" text="它已经参与的战争" />
+    <string id="CSR_RealmWars_Current_Desc" text="历史就此定格：王国将保留这个时代经历的所有战争。" />
+    <string id="CSR_RealmWars_Peace" text="难得的和平" />
+    <string id="CSR_RealmWars_Peace_Desc" text="通过条约和疲惫，这个王国与所有邻国都保持和平。虽然这种和平不会长久，但现在它仍然存在。" />
+    <string id="CSR_RealmWars_Against" text="与{KINGDOM_NAME}的战争" />
+    <string id="CSR_RealmWars_Against_Desc" text="除了持续不断的争端之外，这个王国已经与{KINGDOM_NAME}展开了战争。你来到的是一个战营，而不是宫廷。" />
+    <string id="CSR_FirstWar_Against_Desc" text="{KINGDOM_NAME} 将您的王冠视为侮辱，将您的领土视为战利品。您的统治伊始，便面临着第一次战争。" />
+    <string id="CSR_Trade_Desc" text="平民百姓依靠自己的双手积累财富。在故事开始时，你拥有什么？" />
+    <string id="CSR_Trade_Labor_Desc" text="你没有任何财产，没有账簿，也没有任何债务。你将拥有的所有东西，都还在未来。" />
+    <string id="CSR_Ledger_Empty" text="一辆空车" />
+    <string id="CSR_Ledger_Empty_Desc" text="你将从拥有一定资源和抱负开始。第一批货物将使用你自己的资金在第一个市场购买。" />
+    <string id="CSR_Story_Family" text="你的家人：{FAMILY}。" />
+    <string id="CSR_Story_Childhood" text="你的童年：{CHILDHOOD}。" />
+    <string id="CSR_Story_Education" text="你的教育程度：{EDUCATION}。" />
+    <string id="CSR_Story_Youth" text="你的青春：{YOUTH}." />
+    <string id="CSR_Story_Turning" text="你人生的转折点：{TURNING}。" />
+    <string id="CSR_Story_Reason" text="你踏上旅程的原因是： {REASON}" />
+    <string id="CSR_Epilogue_Begin_Desc" text="你的故事已经展开。接下来，你需要选择你的旗帜和你的家族名称。" />
+    <string id="CSR_Beat_RealmWars" text="你所在的王国经历的战争：{CHOICE}." />
+    <string id="CSR_Heirloom_Sword" text="你随身携带着家族世代相传的旧剑。" />
+    <string id="CSR_Heirloom_Bow" text="你随身携带着家族世代相传的弓箭。" />
+    <string id="CSR_Heirloom_Mace" text="你将获得一件来自家族作坊的钉头锤。" />
+    <string id="CSR_Heirloom_Knives" text="你将获得一套投掷刀。" />
+    <string id="CSR_Heirloom_Jewelry" text="一件家族的珠宝会陪伴你。" />
+    <string id="CSR_Heirloom_Mule" text="你的家族有一头骡子，它会和你一起冒险。" />
+    <string id="CSR_Heirloom_Axe" text="你携带一把专为在船上战斗而设计的斧头。" />
+    <string id="CSR_Relation_Lords" text="您所在文化圈的领主们了解您的家族。" />
+    <string id="CSR_Relation_Merchants" text="镇上的商人了解你的家族。" />
+    <string id="CSR_Relation_Gangs" text="某些帮派头目记得你。" />
+    <string id="CSR_Relation_Headmen" text="村长了解你的家庭情况。" />
+    <string id="CSR_Gear_Shield_Desc" text="一个用于另一只手的盾牌。" />
+    <string id="CSR_Gear_SlotNone" text="无 (空位)" />
+    <string id="CSR_Gear_SlotNone_Desc" text="保持此项为空。" />
+    <string id="CSR_Provisions_Bare" text="空空如也的储藏室" />
+    <string id="CSR_Means_Desc" text="每条道路的起点，取决于你所拥有的财富，以及谁在你身边支持你。" />
+    <string id="CSR_Means_Saddlebag_Desc" text="你带着能携带的物品离开了，身后一无所有。 {FACTS}" />
+    <string id="CSR_Means_Modest_Desc" text="足够维持生计，并且找到一些愿意跟随你的伙伴。 {FACTS}" />
+    <string id="CSR_Means_Fair_Desc" text="一个已经广为人知的名字，以及利用这个名字进行贸易的途径。 {FACTS}" />
+    <string id="CSR_Means_WarChest" text="一笔战争资金和一支队伍" />
+    <string id="CSR_Means_WarChest_Desc" text="足够多的银币，可以支付一支队伍的费用，并且这笔费用可以被这支队伍合理使用。 {FACTS}" />
+    <string id="CSR_Means_GreatHouse" text="显赫家族的财富" />
+    <string id="CSR_Means_GreatHouse_Desc" text="财富、地位和足够的武器，让地位较低的领主们在与你交谈时更加谨慎。 {FACTS}" />
+    <string id="CSR_Means_Exact" text="自行计算" />
+    <string id="CSR_Means_Exact_Desc" text="设置您的金币、影响力、军队规模、声望和等级。 {FACTS}" />
+    <string id="CSR_Means_Facts" text="{GOLD} 丹纳尔，{WARBAND}，家族等级：{TIER}。" />
+    <string id="CSR_Means_FactsInfluence" text="{FACTS} {INFLUENCE} 影响力。" />
+    <string id="CSR_Means_Now" text="当前：拥有 {GOLD} 丹纳尔，{WARBAND}，家族等级 {TIER}。" />
+    <string id="CSR_Means_WarbandOne" text="{COUNT}名士兵" />
+    <string id="CSR_Means_WarbandMany" text="{COUNT}名士兵" />
+    <string id="CSR_Means_Set" text="现在，{LABEL} 变为 {VALUE}。" />
+    <string id="CSR_Arms_BySlot" text="自行选择每件武器" />
+    <string id="CSR_Arms_BySlot_Desc" text="依次打开四个武器栏位，并为每个栏位选择武器类型或具体的物品。" />
+    <string id="CSR_Gear_Battle" text="选择你的盔甲和坐骑" />
+    <string id="CSR_Gear_Battle_Desc" text="一次性获得所有战斗装备：头盔、胸甲、靴子、手套、斗篷、马匹、马匹盔甲和旗帜。 {NOW}" />
+    <string id="CSR_Gear_NowAuto" text="没有任何东西是手动选择的，所以这就是你已经拥有的。" />
+    <string id="CSR_Gear_NowMany" text="选择此选项将移除您之前选择的{COUNT}件物品。" />
+    <string id="CSR_Gear_NowOne" text="选择此选项将移除您之前选择的{COUNT}件物品。" />
+    <string id="CSR_Gear_SlotsAuto" text="目前，所有位置都由后勤官负责。" />
+    <string id="CSR_Gear_SlotsMany" text="您选择的{COUNT}件装备。" />
+    <string id="CSR_Gear_SlotsOne" text="您选择的{COUNT}件装备。" />
+    <string id="CSR_Household_Custom" text="自行设定家人" />
+    <string id="CSR_Household_Custom_Desc" text="您可以自定义所有亲属信息：数量、年龄、是否在世、是否已婚。 {NOW}" />
+    <string id="CSR_Household_Desc" text="故事开始时，谁与你同姓？" />
+    <string id="CSR_Household_Full" text="大家庭" />
+    <string id="CSR_Household_Full_Desc" text="一位配偶、一个儿子和一个女儿，以及一群疼爱他们的祖父母。你现在所做的一切，都是为了他人。" />
+    <string id="CSR_Household_Hearth" text="伴侣与家园" />
+    <string id="CSR_Household_Hearth_Desc" text="你结婚后不久就离开了家。你的父母已经去世，你和你的伴侣是这个家里唯一的依靠。" />
+    <string id="CSR_Household_KinMany" text="还有{COUNT}位其他在世的亲属" />
+    <string id="CSR_Household_KinOne" text="{COUNT} 位其他在世的亲属" />
+    <string id="CSR_Household_NowAlone" text="现在：没有已知的亲属。" />
+    <string id="CSR_Household_NowBoth" text="现在：你的父母和{KIN}。" />
+    <string id="CSR_Household_NowKin" text="当前：{KIN}." />
+    <string id="CSR_Household_NowParents" text="现在：只有你的父母，没有其他人。" />
+    <string id="CSR_Household_Parents" text="您的父母还活着" />
+    <string id="CSR_Household_Parents_Desc" text="您的母亲和父亲还活着，他们与您的家族同在。 还有一条道路为您敞开。" />
+    <string id="CSR_Household_Wide" text="广大的家族" />
+    <string id="CSR_Household_Wide_Desc" text="父母、配偶、两个孩子，以及与你同行的兄弟和姐妹。热闹的大厅与长长的餐桌。" />
+    <string id="CSR_Provisions_Load" text="自行装载马车" />
+    <string id="CSR_Provisions_Load_Desc" text="选择具体的食物种类和牲畜，以及每种食物和牲畜的数量。在这里添加的任何内容都会替换掉之前的计划。 {NOW}" />
+    <string id="CSR_Provisions_NowMany" text="当前：已加载{COUNT}个精确堆叠。" />
+    <string id="CSR_Provisions_NowOne" text="当前：已加载{COUNT}个精确堆叠。" />
+    <string id="CSR_Provisions_NowPlan" text="没有加载任何具体信息，所以上述方案仍然有效。" />
+    <string id="CSR_Stats_NoneSet" text="尚未手动设置任何属性。" />
+    <string id="CSR_Stats_NowClean" text="没有任何设置会被覆盖，所以您现在看到的就是最终结果。" />
+    <string id="CSR_Stats_NowOverridden" text="选择此选项会清除您手动设置的{COUNT}个数值。" />
+    <string id="CSR_Stats_NowOverriddenMany" text="选择此选项将清除您手动设置的{COUNT}个数值。" />
+    <string id="CSR_Stats_SetMany" text="{COUNT}，由您选择。" />
+    <string id="CSR_Stats_SetOne" text="已手动设置 {COUNT} 项。" />
+    <string id="CSR_Scope_Attributes" text="您的属性" />
+    <string id="CSR_Scope_BattleGear" text="你的盔甲和坐骑" />
+    <string id="CSR_Scope_Civilian" text="你的城镇服装" />
+    <string id="CSR_Scope_Focus" text="您的技能专长" />
+    <string id="CSR_Scope_Household" text="你的家人" />
+    <string id="CSR_Scope_Provisions" text="装载马车" />
+    <string id="CSR_Scope_Stealth" text="你的隐蔽装扮" />
+    <string id="CSR_Scope_Traits" text="您的性格特点" />
+    <string id="CSR_Warband_Desc" text="谁在你身后支持你？ {NOW}" />
+    <string id="CSR_Warband_Now" text="当前：{WARBAND}，最多可达{CEILING}。" />
+    <string id="CSR_Warband_Host" text="能养多少带多少" />
+    <string id="CSR_Warband_Exact" text="自行统计数量" />
+    <string id="CSR_Warband_Exact_Desc" text="自行设置数值。 {NOW}" />
+    <string id="CSR_Career_Desc" text="你希望从哪个职业开始？" />
+    <string id="CSR_Career_Title" text="你的使命" />
+    <string id="CSR_Editor_Career" text="职业" />
+    <string id="CSR_Editor_CareerBoard" text="职业面板" />
+    <string id="CSR_Editor_CareerBoardDesc" text="您的初始等级决定了在达到第一级后，您可以选择的技能数量为：{ALLOWED} 个。" />
+    <string id="CSR_Editor_CareerChoice" text="{GROUP}: {CHOICE}" />
+    <string id="CSR_Editor_CareerNone" text="无职业" />
+    <string id="CSR_Editor_CareerNoneOffered" text="在这个家族等级下，该文化没有可供选择的职业" />
+    <string id="CSR_Editor_CareerRank" text="初始等级" />
+    <string id="CSR_Editor_CareerTaken" text="已做出{COUNT}个选择（总共{ALLOWED}个）" />
+    <string id="CSR_Editor_TabCareer" text="职业" />
+    <string id="CSR_Hint_Career" text="你选择的职业，以及它所对应的初始等级。" />
+    <string id="CSR_Hint_CareerBoard" text="在职业面板上做出选择，选择范围取决于你的等级。" />
+    <string id="CSR_Hint_CareerNoneOffered" text="在“路径与领域”选项卡中，提升家族等级或更改文化，即可解锁职业。" />
+    <string id="CSR_Hint_CareerRank" text="这个职业开始时的等级；该等级随职业一同获得。" />
+    <string id="CSR_Hint_TabCareer" text="您选择的职业以及该职业对应的技能和特长。" />
+    <string id="CSR_Panel_Career" text="职业：{CAREER}，从你开始游戏的那一天起" />
+    <string id="CSR_Panel_CareerRank" text="等级：{RANK}，这是三个等级中的第一个" />
+    <string id="CSR_Panel_CareerRoot" text="职业选择： {PICK}" />
+    <string id="CSR_Kit_Background" text="{KIND} 的背景故事" />
+    <string id="CSR_Kit_Career" text="{KIND} 套件" />
+    <string id="CSR_Editor_NamedCompanions" text="指定同伴" />
+    <string id="CSR_Editor_NamedCompanionsCount" text="已选择 {COUNT} 个" />
+    <string id="CSR_Editor_NamedCompanionsDesc" text="与您一同走过人生的伙伴。" />
+    <string id="CSR_Hint_NamedCompanions" text="游戏中，这些具有特定背景故事的角色，以及他们在世界中的相关地点，都可以加入您的家族。" />
+    <string id="CSR_UpdateNoticeSetting" text="更新通知" />
+    <string id="CSR_DoublePerkSelection" text="双重特长选择" />
+    <string id="CSR_DoublePerkSelection_Hint" text="默认关闭：一个特长与其备选特长互斥。开启后，开局编辑器允许同时选择成对的两个特长，“自动”也会同时选择两个。仅在其他模组允许同一角色同时持有两个特长时开启。" />
+    <string id="CSR_UpdateNoticeSetting_Hint" text="游戏开始时，会向 alkeari.com 查询 Cultured Start Reloaded 的最新版本，并在有新版本发布时显示提示信息。 此功能不会发送任何关于您或您的游戏的信息。" />
+    <string id="CSR_UpdateNotice" text="Cultured Start Reloaded {NEWER} 版本已发布。您当前正在使用 {CURRENT} 版本。" />
+    <string id="CSR_Editor_YoungerBrotherAge" text="弟弟的年龄" />
+    <string id="CSR_Editor_YoungerSisterAge" text="妹妹的年龄" />
+    <string id="CSR_Inspect_Ammo" text="弹药：{VALUE}." />
+    <string id="CSR_Inspect_Armor" text="护甲：头部：{HEAD}，身体：{BODY}，手臂：{ARMS}，腿部：{LEGS}。材质：{MATERIAL}。" />
+    <string id="CSR_Inspect_DataValue" text="容量：{VALUE}." />
+    <string id="CSR_Inspect_HarnessBonus" text="骑乘加成：速度：{SPEED}，机动性：{MANEUVER}，冲锋：{CHARGE}。" />
+    <string id="CSR_Inspect_Missile" text="箭矢伤害：{DAMAGE} {TYPE}，箭矢速度：{SPEED}，拉弦速度：{DRAW}，准确度：{ACCURACY}。" />
+    <string id="CSR_Inspect_Mount" text="坐骑：速度：{SPEED}，灵活性：{MANEUVER}，冲锋力：{CHARGE}，耐久度：{HP}。" />
+    <string id="CSR_Inspect_Requires" text="需要：{SKILL} {LEVEL} 级。" />
+    <string id="CSR_Inspect_ShieldHp" text="生命值：{VALUE}." />
+    <string id="CSR_Inspect_Swing" text="挥击力：{DAMAGE} {TYPE}，速度：{SPEED}。" />
+    <string id="CSR_Inspect_Thrust" text="刺击力：{DAMAGE} {TYPE}，速度：{SPEED}。" />
+    <string id="CSR_Inspect_Usage" text="{CLASS}: 长度 {LENGTH}，操控性 {HANDLING}。" />
+    <string id="CSR_Inspect_WeaponArmor" text="护甲 {ARMOR}." />
+    <string id="CSR_Editor_Aunt" text="姨妈" />
+    <string id="CSR_Editor_BrotherInLaw" text="姻兄弟" />
+    <string id="CSR_Editor_Cousin" text="表亲" />
+    <string id="CSR_Editor_Nephew" text="侄子" />
+    <string id="CSR_Editor_Niece" text="侄女" />
+    <string id="CSR_Editor_SisterInLaw" text="嫂子" />
+    <string id="CSR_Editor_Uncle" text="叔叔" />
+    <string id="CSR_Inspect_Properties" text="属性：{LIST}。" />
+    <string id="CSR_Inspect_ShieldSpeed" text="速度：{SPEED}。" />
+    <string id="CSR_PointBuy_BloodFeud" text="血仇（+{POINTS} 点）" />
+    <string id="CSR_PointBuy_BloodFeud_Hint" text="敌对王国的一个家族与你为敌。你与其族长的关系降低 50。点击以接受或放弃。" />
+    <string id="CSR_PointBuy_Buy" text="花费点数" />
+    <string id="CSR_PointBuy_Companions" text="同伴：+{AMOUNT}，花费 {COST} 点" />
+    <string id="CSR_PointBuy_Drawbacks" text="接受缺陷" />
+    <string id="CSR_PointBuy_Gear" text="装备等级：+{AMOUNT}，花费 {COST} 点" />
+    <string id="CSR_PointBuy_Gold" text="金币：+{AMOUNT}，花费 {COST} 点" />
+    <string id="CSR_PointBuy_Influence" text="影响力：+{AMOUNT}，花费 {COST} 点" />
+    <string id="CSR_PointBuy_Left" text="剩余点数：{LEFT}" />
+    <string id="CSR_PointBuy_LeftMany" text="还有 {COUNT} 点可花费。" />
+    <string id="CSR_PointBuy_LeftOne" text="还有 {COUNT} 点可花费。" />
+    <string id="CSR_PointBuy_MenuDesc" text="你的开局保持原样。你可以花费点数增添内容，或接受缺陷来获得更多点数。" />
+    <string id="CSR_PointBuy_MenuTitle" text="你的点数" />
+    <string id="CSR_PointBuy_NotTaken" text="未接受" />
+    <string id="CSR_PointBuy_Open" text="花费你的点数" />
+    <string id="CSR_PointBuy_OpenDesc" text="{LEFT}" />
+    <string id="CSR_PointBuy_Tab" text="点数" />
+    <string id="CSR_PointBuy_TabHint" text="在你的开局之上花费点数，或接受缺陷来获得更多点数。" />
+    <string id="CSR_PointBuy_Taken" text="已接受" />
+    <string id="CSR_PointBuy_Title" text="点数购买开局" />
+    <string id="CSR_PointBuy_Troops" text="士兵：+{AMOUNT}，花费 {COST} 点" />
+    <string id="CSR_PointBuy_Wanted" text="通缉（+{POINTS} 点）" />
+    <string id="CSR_PointBuy_Wanted_Hint" text="敌对王国正在寻找你。你在那里的“罪恶值”初始为30。点击以选择或移除这个劣势。" />
+    <string id="CSR_PointBuy_Workshops" text="工坊：+{AMOUNT}，花费 {COST} 点" />
+    <string id="CSR_PointBuy_WornGear" text="破旧装备（+{POINTS} 点）" />
+    <string id="CSR_PointBuy_WornGear_Hint" text="你的装备比原本低一级。点击以接受或放弃。" />
+    <string id="CSR_PointBuy_Debt" text="债务（+{POINTS} 点）" />
+    <string id="CSR_PointBuy_Debt_Hint" text="你的家族欠下 {AMOUNT} 金币，在三十天内从你的钱袋中还清。点击以接受或放弃。" />
+    <string id="CSR_PointBuy_Land" text="领地：一座城堡（{COST} 点）" />
+    <string id="CSR_PointBuy_DebtLine" text="初始债务" />
+    <string id="CSR_PointBuy_AttributesLeft" text="剩余属性点：{LEFT}" />
+    <string id="CSR_PointBuy_FocusLeft" text="剩余专精点：{LEFT}" />
+    <string id="CSR_PointBuy_LevelsLeft" text="剩余技能等级：{LEFT}" />
+    <string id="CSR_AgeAdjust_Now" text="您的年龄目前是：{AGE}" />
+    <string id="CSR_AgeAdjust_Older1" text="又长大一岁" />
+    <string id="CSR_AgeAdjust_Older10" text="增长10年" />
+    <string id="CSR_AgeAdjust_Older5" text="增长5年" />
+    <string id="CSR_AgeAdjust_Older_Desc" text="你的人生阅历更加丰富，也学到了更多东西。" />
+    <string id="CSR_AgeAdjust_Title" text="您的岁月" />
+    <string id="CSR_AgeAdjust_Younger1" text="让自己看起来年轻一岁" />
+    <string id="CSR_AgeAdjust_Younger10" text="让自己看起来年轻10岁" />
+    <string id="CSR_AgeAdjust_Younger5" text="让自己看起来年轻5岁" />
+    <string id="CSR_AgeAdjust_Younger_Desc" text="你经历的岁月更少，而且在这些岁月里学到的东西也更少。" />
+    <string id="CSR_Arms_Trained" text="你的双手已经知道的" />
+    <string id="CSR_Arms_Trained_Desc" text="{REASON}" />
+    <string id="CSR_Arms_Why_Blade" text="剑和盾：这是每个人都会教给你的第一件事，也是最可靠的防御方式。" />
+    <string id="CSR_Arms_Why_Bow" text="你开始练习拉弓，是在你还没有足够的力量完全拉开弓弦的时候。" />
+    <string id="CSR_Arms_Why_Crossbow" text="你就像镇上的人一样，学会了使用绞盘和蹬脚。" />
+    <string id="CSR_Arms_Why_Great" text="你从未学会过在任何情况下进行防御，而且你也不想学。" />
+    <string id="CSR_Arms_Why_Lance" text="你从小就骑过马，你所了解的一切都基于你认为自己一直身处马背之上。" />
+    <string id="CSR_Arms_Why_Spear" text="你曾经学到的所有知识，都始于一个杆和一个位于其末端的尖端。" />
+    <string id="CSR_Arms_Why_Thrown" text="你一辈子都在把东西扔向那些需要被敲打的东西。" />
+    <string id="CSR_Beasts_Caravan_Shut" text="一个移动的商队：没有人跟你进行过如此大量的贸易，以至于需要十四头牲畜来运输货物。" />
+    <string id="CSR_Beasts_Desc_Plain" text="您的商队最初配备了多少驮畜？" />
+    <string id="CSR_Beasts_Few_Shut" text="几只强壮的骡子：你承诺的货物数量远远超过这四只动物能够运出的量。" />
+    <string id="CSR_ClanName_Desc" text="你的工作被称为什么，以及在你之后，人们会如何评价它。" />
+    <string id="CSR_ClanName_Option_Desc" text="以您家乡的风格命名的房屋名称。" />
+    <string id="CSR_ClanName_Own" text="自行命名您的房屋" />
+    <string id="CSR_ClanName_Own_Desc" text="自行设置。" />
+    <string id="CSR_ClanName_Title" text="您家的名字" />
+    <string id="CSR_Companion_Alone" text="你什么也没告诉任何人" />
+    <string id="CSR_Companion_Alone_Desc" text="你在黎明前就离开了，甚至没有告别。现在你所创造的一切，都是从零开始的。" />
+    <string id="CSR_Companion_Desc_Revamped" text="你开始骑车时，谁会和你一起骑？" />
+    <string id="CSR_Companion_Few" text="一些旧的债务到期了" />
+    <string id="CSR_Companion_Few_Desc" text="你追回了应得的款项，而且足够多的款项以现金的形式收到了。" />
+    <string id="CSR_Companion_Full" text="所有参与调查的人" />
+    <string id="CSR_Companion_Full_Desc" text="你积极宣传，并且没有拒绝任何报名者。你能够容纳的每一个座位都已被人预订。" />
+    <string id="CSR_Companion_Life" text="那些构成了你一生的事物" />
+    <string id="CSR_Companion_Life_Desc" text="{REASON}" />
+    <string id="CSR_Companion_One" text="没有人会掉队" />
+    <string id="CSR_Companion_One_Desc" text="你原本打算独自前往。有人已经在路边等候，他们带着自己的马，而且无法劝说。" />
+    <string id="CSR_Companion_Title_Revamped" text="你和谁一起来的？" />
+    <string id="CSR_Companion_Why_Commerce" text="你多年来一直按时向他们支付费用，所以当你不再需要他们的服务时，他们就停止了服务，但他们仍然期望得到报酬。" />
+    <string id="CSR_Companion_Why_Craft" text="在行业内，口碑很重要。那些前来的人，曾经与你共事，并且信任你的专业能力。" />
+    <string id="CSR_Companion_Why_Following" text="你从未遇到过让别人跟随你的困难，那天早上也一样。" />
+    <string id="CSR_Companion_Why_Martial" text="你与这些人并肩工作，但他们之中没有一个人问过你要去哪里。" />
+    <string id="CSR_Companion_Why_Sea" text="你们一起工作。一个经历过风雨的团队，不容易轻易分崩离析。" />
+    <string id="CSR_Companion_Why_Standing" text="您的房子周围一直都有人出入。他们来这里，是因为这是他们一直以来的习惯。" />
+    <string id="CSR_Companion_Why_Wilds" text="你一生中大部分时间都过着独居的生活。 只有极少数人会主动拜访你，他们必须坚持才行。" />
+    <string id="CSR_Contract_Desc_Plain" text="你签订的合同是按照什么薪资标准签订的？" />
+    <string id="CSR_Contract_Modest_Shut" text="对于那些不太熟悉的人来说，如果直接向人索要食物残羹剩饭，可能会被认为是在耍花招，并且会被仔细调查。" />
+    <string id="CSR_Contract_Princely_Shut" text="以高价进行讨价还价：坐在那张桌子旁的人可能都没听说过你，而且那些工作人员通常不会和陌生人讨价还价。" />
+    <string id="CSR_Crime_Brigand_Shut" text="强盗的名字：要么你身上没有任何值得他们觊觎的东西，要么你身上隐藏着远比他们想象的更多价值。" />
+    <string id="CSR_Crime_Desc_Plain" text="是什么罪行让你成为了通缉犯，无论你是否犯了罪，或者是否被指控犯了罪？" />
+    <string id="CSR_Crime_Infamous_Shut" text="敌对于所有王权：你既没有为任何一个国家做出足够的贡献，也没有为任何一个国家遭受足够的损失，以至于所有国家都希望得到你的帮助。" />
+    <string id="CSR_Crime_Poacher_Shut" text="一个偷猎者的故事：有太多人与你一同行动，以至于没有人会相信你最坏的行为是猎杀鹿。" />
+    <string id="CSR_Crime_Scourge_Shut" text="道路上的祸害：你们从来没有能力，也没有胆量完全封闭一条道路，而法官们也清楚这一点。" />
+    <string id="CSR_Effect_Age" text="年龄：+{AMOUNT}" />
+    <string id="CSR_Effect_AgeAt" text="年龄：活动开始时，年龄为{AMOUNT}岁" />
+    <string id="CSR_Effect_AllyBand" text="盟友：{TARGET}，{COUNT}人，他们将作为你的队伍中的同伴" />
+    <string id="CSR_Effect_AllyFriend" text="同伴：{TARGET}，你的队伍中的一位伙伴，也是你的朋友" />
+    <string id="CSR_Effect_AllyJoins" text="同伴：{TARGET}，你的队伍中的一位成员" />
+    <string id="CSR_Effect_AllyKin" text="家庭：{TARGET}，你家族中仍然在世的亲属" />
+    <string id="CSR_Effect_And" text="{FIRST} 和 {LAST}" />
+    <string id="CSR_Effect_AnyOf" text="{TARGET}，市场上售卖的 {COUNT} 种之一" />
+    <string id="CSR_Effect_Carry" text="物品：{TARGET}，已在您的背包中" />
+    <string id="CSR_Effect_ClosesStart" text="结束：从{TARGET}开始" />
+    <string id="CSR_Effect_ClosesStarts" text="封闭：{TARGET}开局" />
+    <string id="CSR_Effect_Debt" text="黄金：战役开始时 -{AMOUNT} 丹纳尔" />
+    <string id="CSR_Effect_Family" text="家庭：{TARGET}" />
+    <string id="CSR_Effect_GateNamed" text="已关闭：{TARGET}" />
+    <string id="CSR_Effect_Gold" text="黄金：+{AMOUNT} 丹纳尔" />
+    <string id="CSR_Effect_Honed" text="技能：你的最佳技能会提升到最高水平，其他技能则会略微降低" />
+    <string id="CSR_Effect_Kept" text="装备：{TARGET}，若优于你的初始装备则穿戴，否则放入行囊" />
+    <string id="CSR_Effect_KeptEach" text="装备：{TARGET}，如果该装备的属性值高于你的初始装备，则装备该装备；否则，将其放入你的背包中" />
+    <string id="CSR_Effect_Picked" text="{TARGET}，从最接近 {TIER} 阶的物品中随机抽取" />
+    <string id="CSR_Effect_Relation" text="关系：与最多 {COUNT} 名{TARGET}的关系 {AMOUNT}" />
+    <string id="CSR_Effect_Times" text="{TARGET} x{AMOUNT}" />
+    <string id="CSR_Effect_Title" text="标题：{TARGET}，写在你的百科词条页面上" />
+    <string id="CSR_Effect_TraitExact" text="特性：{TARGET} {AMOUNT} (生命值，范围：{MIN} 到 {MAX})" />
+    <string id="CSR_Effect_TraitLess" text="特性：{TARGET}减少 {AMOUNT}" />
+    <string id="CSR_Effect_TraitPlain" text="特性：增加 {AMOUNT}，共 {TARGET} 个" />
+    <string id="CSR_Effect_Trait_Calculating" text="计算" />
+    <string id="CSR_Effect_Trait_Generosity" text="慷慨的；大方的" />
+    <string id="CSR_Effect_Trait_Honor" text="值得尊敬的；光荣的" />
+    <string id="CSR_Effect_Trait_Mercy" text="仁慈的；宽厚的" />
+    <string id="CSR_Effect_Trait_Valor" text="英勇的；勇敢的" />
+    <string id="CSR_Epilogue_Begin_Desc_Revamped" text="你的故事已经展开。接下来，你需要设计你的标志。" />
+    <string id="CSR_Fief_Desc_Plain" text="你开始游戏时，你的据点防御力量如何？" />
+    <string id="CSR_FirstWar_Desc_Plain" text="在你开始游戏时，有哪些国家与你的新领土处于战争状态？" />
+    <string id="CSR_FirstWar_Kin" text="那些称你为篡位者的人" />
+    <string id="CSR_FirstWar_Kin_Desc" text="你们的人民，他们效忠于一个更古老的王朝，对他们来说，第二个王朝并非一个领土，而是一场带有旗帜的叛乱。" />
+    <string id="CSR_FirstWar_Land" text="渴望统治一方土地的王冠" />
+    <string id="CSR_FirstWar_Land_Desc" text="没有任何不满，没有提出任何诉求，也没有受到任何侮辱。只有一片沃土，等待着你们新的旗帜，以及有人更愿意守护它。" />
+    <string id="CSR_FirstWar_Neighbor" text="隔壁的皇冠酒店" />
+    <string id="CSR_FirstWar_Neighbor_Desc" text="他们离得足够近，以至于他们的使者会在关于您建立新政权的传闻传到他们宫廷之前，就已经抵达您的门前。" />
+    <string id="CSR_FirstWar_Strongest" text="最坚固的王冠" />
+    <string id="CSR_FirstWar_Strongest_Desc" text="地图上最强大的势力看到了您的旗帜，并决定在问题还处于小范围时就解决它。" />
+    <string id="CSR_FirstWar_Unseated" text="你推翻的王权" />
+    <string id="CSR_FirstWar_Unseated_Desc" text="你插旗的那间大厅，早上的时候其实是属于别人的，而那位主人现在还活着，可以亲自来说明这一点。" />
+    <string id="CSR_Fleet_Admiral_Desc" text="你所拥有的这片土地，坐落在水边，拥有一个港口，而停泊在港口内的船只，都听从着那位坐在那里的人的命令。" />
+    <string id="CSR_Fleet_Ashore_Desc" text="你已经见证了水对那些信任它的人造成的两次伤害。无论你将来会成为什么样的人，你都会以一种坚定的姿态去实现它。" />
+    <string id="CSR_Fleet_Desc" text="您是选择从海上开始，还是从陆地上开始？" />
+    <string id="CSR_Fleet_Raider_Desc" text="道路受到监控，而海岸线则没有。你可以从海边获取资源，尤其是一些船只的船底较浅，可以直接靠岸，而这些地方通常没有道路。" />
+    <string id="CSR_Fleet_Venturer_Desc" text="马车是那些从未计算过车轴成本的人使用的。您的货物将通过水路运输，从一个以码头为主要产业的城镇运出。" />
+    <string id="CSR_Gate_ClosedHeader" text="如果在这里选择不同的生活，你会发现生活是多么的不同" />
+    <string id="CSR_GearMenu_Desc_Revamped" text="这些商店会根据您的文化背景和社会地位为您提供服装。唯一的问题是，您希望在服装上体现出多少您的社会地位。" />
+    <string id="CSR_Gear_Finest" text="你所拥有的一切，都背在身上" />
+    <string id="CSR_Gear_Finest_Desc" text="你把钱都花在了马具和马匹上。现在保险箱里空空如也，而且所有人都清楚，根本没必要把钱花光。" />
+    <string id="CSR_Gear_Finest_Shut" text="你身上背着的所有东西：你拥有的东西从来都不足以让你觉得值得付出。" />
+    <string id="CSR_Gear_Life" text="无论你的人生如何塑造你" />
+    <string id="CSR_Gear_Life_Desc" text="{REASON}" />
+    <string id="CSR_Gear_Plain" text="简洁耐用" />
+    <string id="CSR_Gear_Plain_Desc" text="你身上没有任何东西值得为了它而毁坏一个尸体。它让你在重要的地方活了下来。" />
+    <string id="CSR_Gear_Plain_Shut" text="朴实而耐用：你的名字在那些地方被提及，而身着那样（的服装）本身就是一种冒犯。" />
+    <string id="CSR_Gear_Station" text="根据您的需求" />
+    <string id="CSR_Gear_Station_Desc" text="您这种身份的人，应该穿着得体，但也不宜过于张扬。" />
+    <string id="CSR_Gear_Why_Finest" text="你成长的地方，贫穷本身就是一种失败，而这种观念从未从你心中消失。" />
+    <string id="CSR_Gear_Why_Plain" text="你的人生中，从未有过任何事情会因为你看起来富有而得到回报，相反，很多时候，它反而会给你带来麻烦。" />
+    <string id="CSR_Gear_Why_Station" text="你通常会按照你所处阶层的人们那样穿着，而对此并不怎么在意。" />
+    <string id="CSR_HeroLore_AllyOpen_Apprentice" text="一个学徒，无处可去" />
+    <string id="CSR_HeroLore_AllyOpen_Carried" text="被抬下场的那个" />
+    <string id="CSR_HeroLore_AllyOpen_Paid" text="那些被雇来的人" />
+    <string id="CSR_HeroLore_AllyOpen_Spoke" text="那些在需要付出代价时，仍然敢于发声的人" />
+    <string id="CSR_HeroLore_AllyOpen_Unwanted" text="那个没有人愿意和他/她坐在一起的人" />
+    <string id="CSR_HeroLore_Ally_Apprentice" text="一个学徒，他别无选择，只能待在这里" />
+    <string id="CSR_HeroLore_Ally_Carried" text="被带离球场的那个" />
+    <string id="CSR_HeroLore_Ally_Paid" text="那些被支付酬金来的人" />
+    <string id="CSR_HeroLore_Ally_Spoke" text="那些在需要付出代价时仍然敢于发声的人" />
+    <string id="CSR_HeroLore_Ally_Unwanted" text="那个没有人愿意和他/她坐在一起的人" />
+    <string id="CSR_HeroLore_Called" text="{POSSESSIVE_CAP}名号为{TITLES}。" />
+    <string id="CSR_HeroLore_Carries" text="{SUBJECT} 仍然拥有 {ITEMS}。" />
+    <string id="CSR_HeroLore_Followed" text="{SUBJECT}与{ALLIES}一同离开了。" />
+    <string id="CSR_HeroLore_Ground" text="{POSSESSIVE_CAP}的故事与{PLACES}紧密相连。" />
+    <string id="CSR_HeroLore_HerCap" text="她的" />
+    <string id="CSR_HeroLore_Him" text="他" />
+    <string id="CSR_HeroLore_HisCap" text="他的" />
+    <string id="CSR_HeroLore_House_BothBuried" text="父母双亡，在您的家谱中" />
+    <string id="CSR_HeroLore_House_BothLiving" text="父母健在，并且都在你的家族中" />
+    <string id="CSR_HeroLore_House_Brother" text="一个兄弟，已经长大，并且属于你的家族" />
+    <string id="CSR_HeroLore_House_FatherBuried" text="你的父亲已经去世，这体现在你的家谱中" />
+    <string id="CSR_HeroLore_House_ForebearsBuried" text="你父亲的父母已经去世，他们在你的家谱中" />
+    <string id="CSR_HeroLore_House_MotherBuried" text="你的母亲已经去世，这体现在你的家谱中" />
+    <string id="CSR_HeroLore_House_Sister" text="一个姐妹，已经长大，并且属于你的家族" />
+    <string id="CSR_HeroLore_House_Spouse" text="配偶，与您结婚，并且属于您的家族" />
+    <string id="CSR_HeroLore_Item_Axe" text="一把双手使用的斧头" />
+    <string id="CSR_HeroLore_Item_BoardingAxe" text="登船斧" />
+    <string id="CSR_HeroLore_Item_Bow" text="一把弓箭" />
+    <string id="CSR_HeroLore_Item_FamilySword" text="家族的宝剑" />
+    <string id="CSR_HeroLore_Item_Goods" text="可供销售的商品" />
+    <string id="CSR_HeroLore_Item_Horse" text="一匹骑马用的马" />
+    <string id="CSR_HeroLore_Item_Lance" text="长矛" />
+    <string id="CSR_HeroLore_Item_Mail" text="一件用金属片制成的锁子甲" />
+    <string id="CSR_HeroLore_Item_Mule" text="驮畜" />
+    <string id="CSR_HeroLore_Item_Purse" text="钱包" />
+    <string id="CSR_HeroLore_Item_Spear" text="长矛" />
+    <string id="CSR_HeroLore_Item_Sword" text="一把剑" />
+    <string id="CSR_HeroLore_Item_Tack" text="马鞍和马具" />
+    <string id="CSR_HeroLore_Item_Tools" text="一套工具，以及大量的原材料" />
+    <string id="CSR_HeroLore_Item_WarHorse" text="老将/老兵" />
+    <string id="CSR_HeroLore_Owes" text="{SUBJECT} 欠了 {DEBT} 丹纳尔，这笔钱将会被追讨。" />
+    <string id="CSR_HeroLore_Place_Castle" text="这座城堡守护着这片土地" />
+    <string id="CSR_HeroLore_Place_Country" text="所有这些区域之间的开阔地带" />
+    <string id="CSR_HeroLore_Place_Granted" text="一种通过授予而非继承获得的权益" />
+    <string id="CSR_HeroLore_Place_Hideout" text="一个隐蔽的地方，根本不在地图上" />
+    <string id="CSR_HeroLore_Place_Measured" text="{TARGET}（{AMOUNT}）" />
+    <string id="CSR_HeroLore_Place_Seat" text="家族的家产；家族的传统产业" />
+    <string id="CSR_HeroLore_Place_Town" text="那个城镇就在它附近的道路旁" />
+    <string id="CSR_HeroLore_Place_Village" text="他们成长的地方，那个村庄" />
+    <string id="CSR_HeroLore_Place_Water" text="开阔水域" />
+    <string id="CSR_HeroLore_Place_Woodland" text="那个村庄上方的森林" />
+    <string id="CSR_HeroLore_Place_Workshop" text="一个带有工作台的作坊" />
+    <string id="CSR_HeroLore_ThoughtBadly" text="{ENMITY}没有忘记{OBJECT}。" />
+    <string id="CSR_HeroLore_ThoughtOfBoth" text="{GOODWILL}对{OBJECT}评价良好，而{ENMITY}则不然。" />
+    <string id="CSR_HeroLore_ThoughtWell" text="{GOODWILL}对{OBJECT}评价良好。" />
+    <string id="CSR_HeroLore_Title_Asked" text="一个连贵族都无法回答的问题" />
+    <string id="CSR_HeroLore_Title_House" text="房屋前立着一块牌子，上面写着房屋的名称" />
+    <string id="CSR_HeroLore_Title_Oathbreaker" text="一个被宣誓但又被违背的誓言" />
+    <string id="CSR_HeroLore_Title_Old" text="这个词“老”，说得太早了" />
+    <string id="CSR_HeroLore_Title_Place" text="它来自的那个地方的名字" />
+    <string id="CSR_HeroLore_Title_Sworn" text="对一个大家族的宣誓" />
+    <string id="CSR_HeroLore_Title_Trade" text="一场交易，决定了一个家庭的命运" />
+    <string id="CSR_HeroLore_Title_Wanted" text="一个价格" />
+    <string id="CSR_HeroLore_Title_Writ" text="一份从未被撤销的法律文书" />
+    <string id="CSR_HeroLore_Water_Life" text="在上面度过一生" />
+    <string id="CSR_HeroLore_Water_Passage" text="一段文字" />
+    <string id="CSR_HeroLore_Water_Voyage" text="一次航行" />
+    <string id="CSR_HeroLore_Who_Gangs" text="帮派中的重要人物" />
+    <string id="CSR_HeroLore_Who_Headmen" text="村长" />
+    <string id="CSR_HeroLore_Who_Lords" text="领主们" />
+    <string id="CSR_HeroLore_Who_Merchants" text="城镇的商人" />
+    <string id="CSR_Holding_Castle" text="一座城堡及其驻军" />
+    <string id="CSR_Holding_Castle_Desc" text="城墙、城门以及驻守的军队，他们无论是否有战争，都会按时吃饭。 你的故事最终留给你的，是一个城堡。" />
+    <string id="CSR_Holding_Fathers" text="你们祖先的故地" />
+    <string id="CSR_Holding_Fathers_Desc" text="你们自己的同胞，你们自己的语言，以及一个大厅，上面已经挂着你们的名字，时间之久远，以至于没有人能够证明具体是多久。" />
+    <string id="CSR_Holding_OutlawAnywhere" text="法律未及之处" />
+    <string id="CSR_Holding_OutlawAnywhere_Desc" text="任何仍然存在的墙壁，即使没有收到任何通知，也是由某人从地图上选定的，而这个人可能从未去过那里。" />
+    <string id="CSR_Holding_OutlawFar" text="一个他们无法企及的殿堂" />
+    <string id="CSR_Holding_OutlawFar_Desc" text="在不受任何约束、也无需向任何人妥协的氛围中，这片区域展现出独特的魅力。它的优势在于其与世隔绝的距离。" />
+    <string id="CSR_Holding_OutlawKin" text="你自己的围墙" />
+    <string id="CSR_Holding_OutlawKin_Desc" text="你的语言回荡在墙壁上，你的同胞聚集在院子里。无论法律如何定义你，在这里，你仍然属于他们。" />
+    <string id="CSR_Holding_OutlawNone" text="只有道路" />
+    <string id="CSR_Holding_OutlawNone_Desc" text="没有围墙，没有大门，也无需收取租金。你拥有什么，就只能带走什么。" />
+    <string id="CSR_Holding_OutlawRuin" text="无人驻守的废墟" />
+    <string id="CSR_Holding_OutlawRuin_Desc" text="这个堡垒太破旧，不值得进行围攻，也太荒凉，不值得安排一名管理者。 已经有多年没有人来清点这里的石头了。" />
+    <string id="CSR_Holding_OutlawSeat" text="你从未离开过的座位" />
+    <string id="CSR_Holding_OutlawSeat_Desc" text="你们的家曾经是座大厅，但在传达传票之前，你们仍然生活在那里。授予你们头衔的王室知道通往你们家的大门在哪里。" />
+    <string id="CSR_Holding_Prize" text="触手可及的最高奖项" />
+    <string id="CSR_Holding_Prize_Desc" text="粮仓充足，街道繁华，而且有很多人对你抱有各种看法。" />
+    <string id="CSR_Holding_Quiet" text="一个无人问津的会堂" />
+    <string id="CSR_Holding_Quiet_Desc" text="墙壁很薄，天花板也薄，而且没有人会关注你如何使用它。" />
+    <string id="CSR_Holding_Roll" text="一个你从未去过的地方" />
+    <string id="CSR_Holding_Roll_Line" text="在某个你从未去过的地方，这个地方是被某个人从地图上选出来的，而这个人自己也从未去过那里。" />
+    <string id="CSR_Holding_Taken" text="摘自《来自其他族群的人们》" />
+    <string id="CSR_Holding_Taken_Desc" text="它们在上一代人手中，现在仍然如此，而且他们也没有忘记。你也没有忘记。" />
+    <string id="CSR_Holding_Town" text="一个城镇及其市场" />
+    <string id="CSR_Holding_Town_Desc" text="这里有商铺、市场，以及比你能够记住的更多的人。你的故事最终会让你感受到一个城镇的氛围。" />
+    <string id="CSR_House_AskHearth" text="他们想知道现在是否有人在等待您的消息，以及这些人中是否有您的亲属。" />
+    <string id="CSR_House_AskKin" text="他们想知道，除了你们，还有谁在那个屋里，以及当大家一起吃饭时，总共有多少人。" />
+    <string id="CSR_House_AskParents" text="有人问起你小时候住的房子，以及是否还住着当初的主人。" />
+    <string id="CSR_House_Both" text="{FIRST} 和 {SECOND}" />
+    <string id="CSR_House_BrotherMany" text="{COUNT} 个兄弟" />
+    <string id="CSR_House_BrotherOne" text="{COUNT} 个兄弟" />
+    <string id="CSR_House_DaughterMany" text="{COUNT} 个女儿" />
+    <string id="CSR_House_DaughterOne" text="{COUNT} 个女儿" />
+    <string id="CSR_House_HearthDaughters" text="没有儿子" />
+    <string id="CSR_House_HearthDaughters_Prose" text="你只有女儿，没有儿子，而且任何曾经在你面前说“这很可惜”的人，都只说过一次。" />
+    <string id="CSR_House_HearthHouseful" text="一大家子" />
+    <string id="CSR_House_HearthHouseful_Prose" text="数量比你预期的还要多，而且屋里的声音比以前的街道还要吵闹。" />
+    <string id="CSR_House_HearthNone" text="没有属于自己的家" />
+    <string id="CSR_House_HearthNone_Prose" text="你从未结婚，也没有人等着你的消息，所以你接下来要做什么，完全可以自己决定，无需征求任何人的意见。" />
+    <string id="CSR_House_HearthOneDaughter" text="她们之中，有一个是女儿" />
+    <string id="CSR_House_HearthOneDaughter_Prose" text="她是那个桌子上唯一的女孩，而她的兄弟们很快就明白，比她年长并不意味着什么。" />
+    <string id="CSR_House_HearthOneSon" text="他们之中，有一个是儿子" />
+    <string id="CSR_House_HearthOneSon_Prose" text="他是家里的唯一一个男孩，而他可以思考的事情，早在他在学会走路之前就已经被决定好了。" />
+    <string id="CSR_House_HearthPair" text="一个儿子和一个女儿" />
+    <string id="CSR_House_HearthPair_Prose" text="他们是一对，年龄相仿，从小一起长大，而且他们之间从未让步过。" />
+    <string id="CSR_House_HearthSons" text="没有女儿" />
+    <string id="CSR_House_HearthSons_Prose" text="你只有儿子，没有女儿，而且每个儿子都已经被告知了他名字的含义。" />
+    <string id="CSR_House_HearthSpouse" text="已婚，但没有孩子" />
+    <string id="CSR_House_HearthSpouse_Prose" text="你们在命运将你们分开之前结婚了，从那时起，就一直是你们两个人在一起，这正是你们都想要的。" />
+    <string id="CSR_House_KinBrothers" text="没有姐妹" />
+    <string id="CSR_House_KinBrothers_Prose" text="那是一栋男孩子住的房子，每周发生的事情都由当周声音最大的人决定。" />
+    <string id="CSR_House_KinNone" text="独生子女" />
+    <string id="CSR_House_KinNone_Prose" text="在那屋檐下，只有你一个孩子，而且你从未被迫分享任何你不想分享的东西。" />
+    <string id="CSR_House_KinOneBrother" text="他们之中，有一个是兄弟" />
+    <string id="CSR_House_KinOneBrother_Prose" text="他是那个屋檐下唯一一个这样的存在，这使得他有时非常谨慎，有时又让人难以忍受，具体取决于那一年。" />
+    <string id="CSR_House_KinOneSister" text="她们之中，有一个是姐妹" />
+    <string id="CSR_House_KinOneSister_Prose" text="她从出生那天起就处于弱势地位，但她从未表现出自己是弱势一方的样子。" />
+    <string id="CSR_House_KinSisters" text="没有兄弟" />
+    <string id="CSR_House_KinSisters_Prose" text="那是一栋女生的宿舍，在那里，你很快就会明白，“正确”和“被听到”是两件不同的事情。" />
+    <string id="CSR_House_KinTable" text="一张长桌" />
+    <string id="CSR_House_KinTable_Prose" text="你们的人数很多，所以吃饭需要分批进行，而且在屋子里，没有人会独自一人。" />
+    <string id="CSR_House_Life" text="你的人生留下了什么" />
+    <string id="CSR_House_Life_Prose" text="你只需如实地描述事情的经过，其余的部分就保持原样。" />
+    <string id="CSR_House_Now" text="家庭：这个房子总共有{PARENTS}个房间，{KIN}个卧室，{HEARTH}个卫生间" />
+    <string id="CSR_House_NowHearth" text="以及一位配偶，共计{CHILDREN}人" />
+    <string id="CSR_House_NowHearthNone" text="而且你还没有自己的房子" />
+    <string id="CSR_House_NowHearthSpouse" text="并且已婚，但目前还没有孩子" />
+    <string id="CSR_House_NowKin" text="{KIN} 在你身边长大" />
+    <string id="CSR_House_NowKinNone" text="没有兄弟姐妹" />
+    <string id="CSR_House_NowParentsBoth" text="您的母亲和父亲都还活着" />
+    <string id="CSR_House_NowParentsFather" text="你的父亲还活着，而你的母亲已经去世" />
+    <string id="CSR_House_NowParentsMother" text="你的母亲还活着，而你的父亲已经去世" />
+    <string id="CSR_House_NowParentsNeither" text="你们的父母都去世了" />
+    <string id="CSR_House_NowRidersMany" text="兵力：总计减少{COUNT}人，具体减少数量取决于其他人员的统计结果" />
+    <string id="CSR_House_NowRidersNone" text="士兵：没有士兵会和你一起行动" />
+    <string id="CSR_House_NowRidersOne" text="兵力：总兵力减少1人，具体数量将在统计完整个建筑后确定" />
+    <string id="CSR_House_ParentsBoth" text="父母双方均在世" />
+    <string id="CSR_House_ParentsBoth_Prose" text="它们很老了，而且还在你小时候住的房子里。那里有一扇门，无论你过去做了什么，它都会向你敞开。" />
+    <string id="CSR_House_ParentsFather" text="一位丧妻的父亲" />
+    <string id="CSR_House_ParentsFather_Prose" text="他现在独自住在那个房子里已经比他与她一起住的时间更长了，而且自从她去世的那天起，他一件都没动过她留下的东西。" />
+    <string id="CSR_House_ParentsMother" text="一位丧夫的母亲" />
+    <string id="CSR_House_ParentsMother_Prose" text="你父亲先去世了，之后她独自一人承担了那栋房子的所有责任，并且她管理得比你父亲更好。" />
+    <string id="CSR_House_ParentsNeither" text="两座坟墓" />
+    <string id="CSR_House_ParentsNeither_Prose" text="你们把他们两个都埋了，现在那个房子里已经没有人可以传达消息了。" />
+    <string id="CSR_House_SisterMany" text="{COUNT} 个姐妹" />
+    <string id="CSR_House_SisterOne" text="{COUNT} 个姐妹" />
+    <string id="CSR_House_SonMany" text="{COUNT} 个儿子" />
+    <string id="CSR_House_SonOne" text="{COUNT} 个儿子" />
+    <string id="CSR_Household_HearthTitle" text="你建造的家" />
+    <string id="CSR_Household_KinTitle" text="陪伴在你身边" />
+    <string id="CSR_Household_ParentsTitle" text="你来自的家" />
+    <string id="CSR_Key" text="英语" />
+    <string id="CSR_KingdomName_Heralds_Desc" text="正如那些宣扬者所说，这个名字将会如同印在蜡封上的印章一样，永远定格在这个领土上。" />
+    <string id="CSR_KingdomName_Menu_Desc_Plain" text="你的领域叫什么名字？" />
+    <string id="CSR_Kingdom_Desc_Revamped" text="你的故事与哪个势力有关：是你的领主、你的赞助者，还是你的敌人？" />
+    <string id="CSR_Kingdom_Own" text="你自己的同胞" />
+    <string id="CSR_Kingdom_Own_Desc" text="你能够流利地说他们的语言，而且了解他们的领主期望什么。这比听起来更有价值。" />
+    <string id="CSR_Kingdom_Roll" text="只要你愿意" />
+    <string id="CSR_Kingdom_Roll_Line" text="问问周围的人，然后选择你听到的下一个名字。" />
+    <string id="CSR_Kingdom_Strangers" text="陌生人的世界" />
+    <string id="CSR_Kingdom_Strangers_Desc" text="没有人会了解你的家人，以及他们做过的事情。这就是重点。" />
+    <string id="CSR_Kingdom_Strong" text="这是该领域中最出色的标语" />
+    <string id="CSR_Kingdom_Strong_Desc" text="如果你要成为某人的伴侣，那就成为一个让对方感到自豪的伴侣。" />
+    <string id="CSR_Kingdom_Title_Revamped" text="你所受约束的领域" />
+    <string id="CSR_Kingdom_WarsMany" text="同时与 {COUNT} 个王国交战" />
+    <string id="CSR_Kingdom_WarsNone" text="没有" />
+    <string id="CSR_Kingdom_WarsTwo" text="{ENEMY} 和 {OTHER}" />
+    <string id="CSR_Kingdom_Weak" text="最需要你的人" />
+    <string id="CSR_Kingdom_Weak_Desc" text="身处困境的人通常不会过多追问你的出身。" />
+    <string id="CSR_Ledger_Cloth_Shut" text="布匹和葡萄酒：你一生中，没有任何商人会信任你，让你运送那些可以从中获利而被盗窃的货物。" />
+    <string id="CSR_Ledger_Desc_Plain" text="你最初启动时，你的货车上装载了什么货物？" />
+    <string id="CSR_Ledger_Empty_Desc_Revamped" text="您没有指定任何货物，所以您的代理商会根据当天市场的供应情况，将货物装上马车。" />
+    <string id="CSR_Ledger_Empty_Revamped" text="无论市场上有什么" />
+    <string id="CSR_Ledger_Empty_Shut" text="将货物运输的决定权交给他人：你已经长时间从事货物运输工作，不应该为了运送你没有选择的货物而离开一个城镇。" />
+    <string id="CSR_Ledger_Hides_Shut" text="皮革和羊毛：要么没有人愿意赊欠你一捆，要么你的信用价值远远超过数量。" />
+    <string id="CSR_Ledger_None" text="什么都没有" />
+    <string id="CSR_Ledger_None_Desc" text="您签署的文件表明，您这次没有携带任何货物。车厢从大门驶出时是空的，您需要携带的任何物品都将在路上购买。" />
+    <string id="CSR_Ledger_Silk_Shut" text="丝绸和香料：一笔巨额的优质商品交易，需要一个响亮的品牌来背书，而你的品牌尚未建立。" />
+    <string id="CSR_Location_Auto_Desc_Revamped" text="当你睁开眼睛时，你就会知道自己身在何处。" />
+    <string id="CSR_Location_Desc_Revamped" text="你通常从什么地方开始呢？" />
+    <string id="CSR_Location_Far" text="尽可能远离你的同胞" />
+    <string id="CSR_Location_Far_Desc" text="陌生的语言，陌生的食物，而且没有任何一个人知道你父亲的名字。" />
+    <string id="CSR_Location_Great" text="你听说过的最大的城镇" />
+    <string id="CSR_Location_Great_Desc" text="人群熙熙攘攘，人们互相交换着零钱，这里的一切都非常热闹，即使再多一个陌生人，也不会有什么改变。" />
+    <string id="CSR_Location_Home" text="靠近你成长的地方" />
+    <string id="CSR_Location_Home_Desc" text="你们自己的同胞，那些你隐约记得的街道，以及所有在你们一家来到这里之前就认识你们的人。" />
+    <string id="CSR_Location_Quiet" text="某个微不足道的地方" />
+    <string id="CSR_Location_Quiet_Desc" text="这是一个中午就关门的市场，里面的人也不值得你花时间去了解。这里是一个可以让人彻底被遗忘的地方。" />
+    <string id="CSR_Location_Roll" text="某个你从未听说过的地方" />
+    <string id="CSR_Location_Roll_Line" text="你可能闭着眼睛，随便在地图上选了一个地方。" />
+    <string id="CSR_Location_Title_Revamped" text="道路的起点" />
+    <string id="CSR_Means_Fair_Desc_Revamped" text="这个名字，附近的城镇已经耳熟能详，并且已经掌握了利用这个名气的途径。" />
+    <string id="CSR_Means_Fair_Shut" text="情况可能有两种：要么这些城镇从未听说过你，要么他们对你的了解远不止这些。" />
+    <string id="CSR_Means_GreatHouse_Revamped" text="豪宅的象征" />
+    <string id="CSR_Means_GreatHouse_Shut" text="豪门之道的精髓：没有家族的庇护，你所拥有的一切，都是自己挣来的。" />
+    <string id="CSR_Means_GreatHouse_Standing" text="您的财富和地位足以让地位低于您的领主们在与您交谈时更加谨慎。" />
+    <string id="CSR_Means_Modest_Coin" text="积攒足够的钱来维持生计，同时努力找到自己的方向，并且争取一个让人们无需查阅就能记住的名字。" />
+    <string id="CSR_Means_Modest_Shut" text="一个朴素的钱包：你现在携带的，已经远远超出了“朴素”的范畴，而且那些数过你钱包的人也清楚这一点。" />
+    <string id="CSR_Means_Purse" text="每条道路的起点，取决于你口袋里有什么，以及你的名字代表的价值。" />
+    <string id="CSR_Means_Saddlebag_Desc_Revamped" text="你带着你能携带的所有东西离开了，身后什么都没有留下。" />
+    <string id="CSR_Means_Saddlebag_Shut" text="只带一个马鞍包离开：你的生活不可能让你背负如此沉重的负担。" />
+    <string id="CSR_Means_Strongroom" text="一个储备金，和一个封闭的房间" />
+    <string id="CSR_Means_Strongroom_Silver" text="这里储存了大量的白银，为了安全起见，它被锁在门后。" />
+    <string id="CSR_Means_WarChest_Shut" text="一笔巨款：你一生中从未见过如此多的银子集中在一个地方。" />
+    <string id="CSR_Mode_Revamped" text="文化开局，全新优化（实验版）" />
+    <string id="CSR_Mode_Revamped_Desc" text="讲述你的故事，一步一个脚印；你的经历塑造了你的起点。" />
+    <string id="CSR_Name_Desc" text="这个名字可能是出生时就有的，也可能是你后来自己选择的。无论如何，这都是人们会使用的名字。" />
+    <string id="CSR_Name_Option_Desc" text="一个你们一直以来都使用的名字。" />
+    <string id="CSR_Name_Own" text="输入您的姓名" />
+    <string id="CSR_Name_Own_Desc" text="自行设置。" />
+    <string id="CSR_Name_Title" text="人们如何称呼你" />
+    <string id="CSR_Panel_AgainHall" text="重新选择：提供不同的展厅供您选择" />
+    <string id="CSR_Panel_AgainRealm" text="重新选择：将为您呈现一个不同的领域" />
+    <string id="CSR_Panel_AgainTown" text="重新选择：会提供一个不同的城镇供您选择" />
+    <string id="CSR_Panel_AgeAdjust_AgeMoved" text="年龄：战役开始时由 {FROM} 岁变为 {TO} 岁" />
+    <string id="CSR_Panel_AgeAdjust_Level" text="等级：{FROM} 到 {TO}" />
+    <string id="CSR_Panel_Arms_Auto" text="装备：所有武器插槽（数量为{SLOTS}），将在第{TIER}等级时由后勤官根据您的文化背景进行配置" />
+    <string id="CSR_Panel_Arms_Carried" text="装备：{WEAPONS}，每次从你所属文化中最接近第{TIER}等级的装备中随机抽取" />
+    <string id="CSR_Panel_Arms_Read" text="原因：你的人生读来像是{SET}" />
+    <string id="CSR_Panel_Arms_Rest" text="装备：{SLOTS}，由后勤部门补充" />
+    <string id="CSR_Panel_Arms_RestMany" text="{COUNT} 武器栏位" />
+    <string id="CSR_Panel_Arms_RestOne" text="{COUNT} 个武器栏位" />
+    <string id="CSR_Panel_Beasts_Many" text="物品：{COUNT} 驮畜，在您开始活动时，这些驮畜会加入您的队伍" />
+    <string id="CSR_Panel_Beasts_One" text="物品：{COUNT} 驮兽，在活动开始时，它会加入你的队伍" />
+    <string id="CSR_Panel_Chapter_Beasts" text="那些驮着它的动物" />
+    <string id="CSR_Panel_Chapter_Contract" text="您的合同条款" />
+    <string id="CSR_Panel_Chapter_Crime" text="他们想让你承担的罪行" />
+    <string id="CSR_Panel_Chapter_Fief" text="那个大厅是如何运作的" />
+    <string id="CSR_Panel_Chapter_FirstWar" text="你的第一次战争" />
+    <string id="CSR_Panel_Chapter_Founding" text="你的领地是如何建立起来的" />
+    <string id="CSR_Panel_Chapter_KingdomName" text="你的领地所使用的名称" />
+    <string id="CSR_Panel_Chapter_Ledger" text="您的房车里装载了什么" />
+    <string id="CSR_Panel_Chapter_Rising" text="你的崛起是如何开始的" />
+    <string id="CSR_Panel_Chapter_SwornHouses" text="那些向您效忠的房屋" />
+    <string id="CSR_Panel_Chapter_Trade" text="您拥有的车间" />
+    <string id="CSR_Panel_Chapter_Traditions" text="您所在地区的传统" />
+    <string id="CSR_Panel_ClanName_Offered" text="名称：{NAME}，以您家的方式，体现您民族的特色" />
+    <string id="CSR_Panel_ClanName_Typed" text="名称：{NAME}，您输入的房屋名称" />
+    <string id="CSR_Panel_ClanName_Untyped" text="名称：{NAME}，您的家，根据您的文化进行绘制，直到您输入其他内容" />
+    <string id="CSR_Panel_ClanName_Whatever" text="名称：您可以随意输入，您的房屋会完全按照您输入的名称来命名" />
+    <string id="CSR_Panel_Companion_CostMany" text="兵力：{COUNT}，你的队伍可以携带的兵力数量，每占一个座位减少一个" />
+    <string id="CSR_Panel_Companion_CostOne" text="士兵：你的队伍可以携带的士兵数量减少一个，因为同伴会占用一个名额" />
+    <string id="CSR_Panel_Companion_Many" text="{COUNT} 名同伴" />
+    <string id="CSR_Panel_Companion_NamedMany" text="盟友：另有 {COUNT} 人，是你的人生中已经提到过的人，无论你在此作何选择，他们都会随行" />
+    <string id="CSR_Panel_Companion_NamedOne" text="盟友：{COUNT} 此外，还有你生命中已经存在的人，他们会根据你在这里的回答来做出选择" />
+    <string id="CSR_Panel_Companion_NoOne" text="盟友：在战役开始时，没有同伴。你的氏族可以占据的席位数量为：{CEILING}个" />
+    <string id="CSR_Panel_Companion_NoneCalled" text="盟友：没有人，您所联系的人中，只有{CEILING}个可以成为您家族的成员" />
+    <string id="CSR_Panel_Companion_One" text="{COUNT} 名同伴" />
+    <string id="CSR_Panel_Companion_Riding" text="盟友：{COMPANIONS}。当活动开始时，你的氏族可以占据的席位数量为{CEILING}" />
+    <string id="CSR_Panel_Companion_Who" text="类型：探索您自身文化的“旅行者”，他们对您来说已经不陌生" />
+    <string id="CSR_Panel_Contract_Fixed" text="原因：合同中已经明确写定了这个利率，无论文员可能提供的利率是多少" />
+    <string id="CSR_Panel_Contract_Going" text="原因：这是您公司规模所对应的合理价格，并且在活动开始时还会再次询问" />
+    <string id="CSR_Panel_Contract_Pay" text="黄金：每获得1点影响力，可获得{PAY}个丹纳尔。 (适用于{REALM})" />
+    <string id="CSR_Panel_Contract_PayNoRealm" text="黄金：每当你为所效力的王国获得一点影响力，你将获得{PAY}个丹纳尔" />
+    <string id="CSR_Panel_Crime_Everywhere" text="犯罪：{RATING}，其他领域也如此：{REALMS}" />
+    <string id="CSR_Panel_Crime_HallOpen" text="霍尔：在下一章节中，您仍然可以以相同的价格购买" />
+    <string id="CSR_Panel_Crime_HallShut" text="大厅：在这个等级没有，因为一个领域会影响你所在的区域，已经被占领的区域会被放弃" />
+    <string id="CSR_Panel_Crime_Rating" text="犯罪：活动开始时，犯罪率会达到{RATING}，随后变为{REALM}" />
+    <string id="CSR_Panel_Crime_RatingNoRealm" text="犯罪：{RATING}，与那个将你视为犯罪对象的领域" />
+    <string id="CSR_Panel_Fief_AsFound" text="兵力：{HOLDING}目前驻守的 {COUNT} 人，不增募也不遣散" />
+    <string id="CSR_Panel_Fief_AsFoundAuto" text="军队：无论你已经获得了多少领地，这些领地都已经驻扎了军队，无需额外增兵，也无需裁减兵力" />
+    <string id="CSR_Panel_Fief_Fill" text="类型：公司文化认同度是衡量标准，认同度不足者将被淘汰，超过该标准的则继续留用" />
+    <string id="CSR_Panel_Fief_Garrison" text="兵力：{HOLDING}的守军 {COUNT} 人，上限为 {LIMIT} 人" />
+    <string id="CSR_Panel_Fief_GarrisonAuto" text="兵力：您控制的据点 garrison 中有 {COUNT} 士兵，该据点最多可以容纳 {LIMIT} 士兵" />
+    <string id="CSR_Panel_Fleet_AdmiralAfloat" text="开局：漂浮在{SEAT}外海" />
+    <string id="CSR_Panel_Fleet_AdmiralCrew" text="兵力：{CREW} 名海军陆战队员在船上，这是这些船只离港所需的最少人数" />
+    <string id="CSR_Panel_Fleet_AdmiralPort" text="大厅：{SEAT}，一个带有独立端口的座位，它决定了您被分配的席位" />
+    <string id="CSR_Panel_Fleet_AdmiralSeat" text="大厅：{SEAT}，一座拥有独立港口的城堡，它决定了您所获得的领地范围" />
+    <string id="CSR_Panel_Fleet_AdmiralShips" text="船只：{LIST}，停靠在码头" />
+    <string id="CSR_Panel_Fleet_Ashore" text="船只：无。你的故事从陆地上开始" />
+    <string id="CSR_Panel_Fleet_AshoreWhere" text="问题是：在后面的章节中，你会从哪里开始讲述故事？如果那次洪水从未发生，故事会是怎样展开的？" />
+    <string id="CSR_Panel_Fleet_Cargo" text="船只：海上时你的队伍载重 +{CARGO}，陆地上无效" />
+    <string id="CSR_Panel_Fleet_Counted" text="{CREWLINE}，在计算总成本时，应将购买的物品的费用计入其中，而不是将其单独列出" />
+    <string id="CSR_Panel_Fleet_Hull" text="{COUNT} x {HULL}" />
+    <string id="CSR_Panel_Fleet_RaiderAfloat" text="开始：漂浮在海面上，具体位置在离你故事开始的地方最近的海岸附近" />
+    <string id="CSR_Panel_Fleet_RaiderCrew" text="士兵：{CREW}名水兵在船上，这是这些船只出港所需的最低人数" />
+    <string id="CSR_Panel_Fleet_RaiderShips" text="船只：{LIST}，在活动开始时赠送给您，船身足够浅，可以在没有深水区域的岸边靠岸" />
+    <string id="CSR_Panel_Fleet_VenturerAfloat" text="开局：漂浮在港口城镇{TOWN}外海" />
+    <string id="CSR_Panel_Fleet_VenturerClosed" text="结尾：这一章节探讨了你从何处开始" />
+    <string id="CSR_Panel_Fleet_VenturerCrew" text="兵力：{CREW} 名商队自己的护卫在船上，这是这些船只离港所需的最少人数" />
+    <string id="CSR_Panel_Fleet_VenturerOwnParty" text="军队：他们会跟随您的队伍，您无需在地图上寻找单独的商队，避免迷路" />
+    <string id="CSR_Panel_Fleet_VenturerShips" text="船只：{LIST}，你们的人民的商队船队有多少艘？" />
+    <string id="CSR_Panel_Founding_Claimant" text="战争：{REALM}，从您宣布建立王国的那一天开始，因为您的首都已被占领" />
+    <string id="CSR_Panel_Founding_ClaimantMore" text="战争：每次战争中，你所建立的城堡会从其他势力那里被夺取，以此为基础" />
+    <string id="CSR_Panel_Founding_ClaimantUnnamed" text="战争：您的首都所在的领地。从您的王国正式建立的那一天起（具体是哪个领地，取决于您的首都所在的领地）" />
+    <string id="CSR_Panel_Founding_Settler" text="战争：无。您的王国宣布与地图上所有其他国家都保持和平" />
+    <string id="CSR_Panel_Gear_Reach" text="装备：这个等级决定了你的盔甲、坐骑、普通服装，以及后勤部门为你提供的所有武器" />
+    <string id="CSR_Panel_Gear_Read" text="原因：你的人生读来像是{BEARING}" />
+    <string id="CSR_Panel_Gear_Tier" text="装备：等级为 {TIER}，可在商店购买" />
+    <string id="CSR_Panel_Gear_TierSpan" text="装备：等级为 {TIER}，允许使用 {MIN} 到 {MAX} 之间的装备" />
+    <string id="CSR_Panel_Holding_Capital" text="大厅：{HALL}，当活动开始时，它将成为您新领地的首都，归您所有" />
+    <string id="CSR_Panel_Holding_Castle" text="类型：城堡，带有城墙和驻军，需要提供食物" />
+    <string id="CSR_Panel_Holding_Fief" text="大厅：{HALL}，在活动开始时归您所有，由您的领主控制" />
+    <string id="CSR_Panel_Holding_Held" text="大厅：{HALL}，在活动开始时归您所有" />
+    <string id="CSR_Panel_Holding_None" text="大厅：没有，因此没有墙壁，也没有需要供养的驻军，也不需要收取租金" />
+    <string id="CSR_Panel_Holding_NoneAnswers" text="大厅：无，因为地图上没有任何地方符合这个描述" />
+    <string id="CSR_Panel_Holding_NoneChoice" text="相反，可以选择任何较低的房间，但选择其中一个房间就意味着放弃这个房间" />
+    <string id="CSR_Panel_Holding_NoneHunted" text="原因：在您选择的犯罪等级下，任何您所处的场所都可能遭到袭击" />
+    <string id="CSR_Panel_Holding_NotOffered" text="大厅：目前我们没有提供这种类型的服务，您可以先尝试其他方式" />
+    <string id="CSR_Panel_Holding_OtherRealm" text="持有者：{REALM}，该持有者会将它转让给你" />
+    <string id="CSR_Panel_Holding_Outlaw" text="大厅：{HALL}，在活动开始时，这个大厅将归您所有，这是您从未离开过的大厅" />
+    <string id="CSR_Panel_Holding_OwnRealm" text="由以下实体控制：{REALM}，即您的故事已经与之关联的领域" />
+    <string id="CSR_Panel_Holding_People" text="人数：{CULTURE}" />
+    <string id="CSR_Panel_Holding_Rebel" text="大厅：{HALL}，在活动开始时归您所有，但目前处于公开反对状态" />
+    <string id="CSR_Panel_Holding_Town" text="类型：城镇，拥有市场和民兵组织" />
+    <string id="CSR_Panel_House_ChildrenStay" text="家庭：您的孩子还未达到可以独自骑行的年龄，请务必在家中照看" />
+    <string id="CSR_Panel_House_Hearth" text="家庭：一位配偶，以及你们二人所生的{CHILDREN}" />
+    <string id="CSR_Panel_House_HearthNone" text="家庭状况：未婚，没有子女" />
+    <string id="CSR_Panel_House_HearthSpouse" text="家庭：配偶，与您结婚，并且属于您的家族" />
+    <string id="CSR_Panel_House_Kin" text="家庭：{KIN}，已成年，属于你的家族" />
+    <string id="CSR_Panel_House_KinNone" text="家庭：没有兄弟姐妹" />
+    <string id="CSR_Panel_House_Life" text="原因：这样做会将问题重新引导到你所描述的生活中" />
+    <string id="CSR_Panel_House_ParentsBoth" text="家庭：您的父亲和母亲都健在，并且都属于您的家族" />
+    <string id="CSR_Panel_House_ParentsFather" text="家庭：你的父亲还活着，属于你的家族；你的母亲已经去世，被记录在你的家谱中" />
+    <string id="CSR_Panel_House_ParentsMother" text="家庭：您的母亲还活着，属于您的家族；您的父亲已去世，记录在您的家谱中" />
+    <string id="CSR_Panel_House_ParentsNeither" text="家庭：您的父母都已去世，并且都在您的家谱中" />
+    <string id="CSR_Panel_House_SeatMany" text="部队：你的队伍最多可以携带的士兵数量为{COUNT}人，其中有{COUNT}人会和你一同骑行" />
+    <string id="CSR_Panel_House_SeatOne" text="士兵：你的队伍可以携带的士兵数量减少1人，因为其中1人会与你一同行进" />
+    <string id="CSR_Panel_Ledger_Cargo" text="物品：{CARGO}，并且游戏开始时不会额外添加任何初始物品" />
+    <string id="CSR_Panel_Ledger_Empty" text="物品：{COUNT} 堆的贸易商品，随机从市场上可提供的商品中抽取，数量取决于您选择的资金额度" />
+    <string id="CSR_Panel_Ledger_None" text="物品：你的马车里没有任何东西，而且游戏开始时，你不会获得任何初始物资来填充它们" />
+    <string id="CSR_Panel_Ledger_Stack" text="{COUNT} x {ITEM}" />
+    <string id="CSR_Panel_Location_Free" text="起点：在{TOWN}的城门处，这里没有王冠" />
+    <string id="CSR_Panel_Location_Kin" text="人们：你自己的" />
+    <string id="CSR_Panel_Location_NoneAnswers" text="起点：无，因为地图上没有一个城镇符合描述" />
+    <string id="CSR_Panel_Location_Strangers" text="人员：{CULTURE}，不是你的" />
+    <string id="CSR_Panel_Location_Town" text="起点：在{TOWN}的城门处，由{REALM}负责" />
+    <string id="CSR_Panel_Means_Companion" text="{COUNT} 名同伴" />
+    <string id="CSR_Panel_Means_Companions" text="{COUNT} 名同伴" />
+    <string id="CSR_Panel_Means_Gold" text="黄金：战役开始时获得 +{GOLD} 丹纳尔" />
+    <string id="CSR_Panel_Means_Influence" text="影响力：活动开始时，影响力增加 +{INFLUENCE}" />
+    <string id="CSR_Panel_Means_Room" text="家族：该等级提供{TROOPS}个和{COMPANIONS}个房间" />
+    <string id="CSR_Panel_Means_Soldier" text="{COUNT} 名士兵" />
+    <string id="CSR_Panel_Means_Soldiers" text="{COUNT} 名士兵" />
+    <string id="CSR_Panel_Means_Store" text="物品：{COUNT} {RESOURCE}，位于您家中的储藏空间内" />
+    <string id="CSR_Panel_Means_StoreNone" text="项目：完全没有{RESOURCE}，而这个等级没有任何相关内容" />
+    <string id="CSR_Panel_Means_Tier" text="家族：等级为{TIER}，允许选择范围为{MIN}到{MAX}" />
+    <string id="CSR_Panel_Name_Offered" text="名称：{NAME}，请使用您自己文化中的常见名称" />
+    <string id="CSR_Panel_Name_Typed" text="名称：{NAME}，您输入的名称" />
+    <string id="CSR_Panel_Name_Untyped" text="名称：{NAME}，将此名称用于您的文化，直到您输入另一个名称为止" />
+    <string id="CSR_Panel_Name_Whatever" text="名称：您可以输入任何内容，并且活动会完全按照您输入的内容使用" />
+    <string id="CSR_Panel_Provisions_Animal" text="物品：{COUNT}，一种可以携带物品的动物，位于你的队伍中" />
+    <string id="CSR_Panel_Provisions_Animals" text="物品：{COUNT} 驮畜，在您的队伍中" />
+    <string id="CSR_Panel_Provisions_Bare" text="物品：没有任何食物，所以参加聚会的人要么在第一个到达的市场上吃饭，要么就只能挨饿" />
+    <string id="CSR_Panel_Provisions_Grain" text="物品：{GRAIN} 单位的谷物，已装载在您的马车上" />
+    <string id="CSR_Panel_Provisions_Muster" text="原因：最初设置的规模为{MUSTER}，但在达到派对人数上限后，你的队伍规模会被调整" />
+    <string id="CSR_Panel_Realm_Bound" text="领域：{REALM}" />
+    <string id="CSR_Panel_Realm_Clan" text="名称：你的氏族名称，这是创世的最后一章会向你询问的内容" />
+    <string id="CSR_Panel_Realm_ClanNamed" text="名称：{CLAN}，以及你的氏族和你的王国" />
+    <string id="CSR_Panel_Realm_Custom" text="名称：您可以输入任何内容，您的王国名称将完全按照您输入的内容来确定" />
+    <string id="CSR_Panel_Realm_HallAny" text="接下来的大厅：{COUNT} 个，你选择的任何大厅都将被放弃" />
+    <string id="CSR_Panel_Realm_HallOwn" text="接下来，您将进入：{COUNT}，即这个世界的入口，并且您之前选择的任何其他区域都将被放弃" />
+    <string id="CSR_Panel_Realm_HallsAny" text="接下来，您将进入编号为 {COUNT} 的大厅，并且您之前选择的任何其他大厅都将被放弃" />
+    <string id="CSR_Panel_Realm_HallsOwn" text="接下来，所有大厅都将变为：{COUNT}，即全部空置，并且您之前选择的任何大厅都将被放弃" />
+    <string id="CSR_Panel_Realm_Landless" text="领地：{REALM}，您已宣誓效忠于此领地，但自身没有土地" />
+    <string id="CSR_Panel_Realm_Mercenary" text="领域：{REALM}，您的公司与该领域存在合同关系" />
+    <string id="CSR_Panel_Realm_Name" text="名称：{NAME}，您的王国名称，将在活动开始时显示" />
+    <string id="CSR_Panel_Realm_NoHalls" text="接下来：没有其他可选的房间，您之前选择的房间也将被取消" />
+    <string id="CSR_Panel_Realm_None" text="名称：无，因为您的使者这里没有可以提供的" />
+    <string id="CSR_Panel_Realm_NoneAnswers" text="区域：地图上没有对应答案" />
+    <string id="CSR_Panel_Realm_Outlaw" text="领域：{REALM}，这个领域曾经判决你为非法，并持有你的授权文件" />
+    <string id="CSR_Panel_Realm_Rebel" text="领地：{REALM}，该领地公开反抗其统治，并拥有自己的城堡" />
+    <string id="CSR_Panel_Realm_Title" text="标题：{TITLE}，而你就是它的{RULER}" />
+    <string id="CSR_Panel_Realm_Vassal" text="领域：{REALM}，你效忠于它，而你的领地是该领域的一部分" />
+    <string id="CSR_Panel_Realm_WarsTheirs" text="战争：{ENEMIES}" />
+    <string id="CSR_Panel_Realm_WarsUnread" text="战争：无论面对什么，从活动开始的那一天起，你就是其中的一份子" />
+    <string id="CSR_Panel_Realm_WarsYours" text="战争：{ENEMIES}，从活动开始那天起，你将参与其中" />
+    <string id="CSR_Panel_Rising_Alone" text="盟友：没有人会与你一同兴起，你的氏族就是整个叛乱的象征" />
+    <string id="CSR_Panel_Rising_Houses" text="盟友：{HOUSES}，与{REALM}处于战争状态" />
+    <string id="CSR_Panel_Rising_HousesNoRealm" text="盟友：{HOUSES}，与您反抗的势力处于战争状态" />
+    <string id="CSR_Panel_Rising_Many" text="{COUNT} 贵族家族，每个家族都是一个完整的氏族，拥有自己的领主和派系" />
+    <string id="CSR_Panel_Rising_One" text="{COUNT} 贵族家族，一个完整的家族，拥有自己的领主和派系" />
+    <string id="CSR_Panel_Standing_Instead" text="原因：您的答案也接近这个开端，选择它会将{STATION}排除在外" />
+    <string id="CSR_Panel_Standing_List" text="{FIRST}和{LAST}" />
+    <string id="CSR_Panel_Sworn_Crown" text="没有领地可供分配，因此您在建立国家时占领的城堡将由您直接控制，而房屋则会建在您的首都" />
+    <string id="CSR_Panel_Sworn_Houses" text="盟友：{HOUSES}，在您创立之初就与您结盟" />
+    <string id="CSR_Panel_Sworn_Lands" text="大厅：每个低头致敬的房屋都拥有属于自己的城堡，这城堡承载着您的创立之初的愿景，并代代相传" />
+    <string id="CSR_Panel_Sworn_Many" text="{COUNT} 贵族家族，每个家族都是一个完整的氏族，拥有自己的领主和派系" />
+    <string id="CSR_Panel_Sworn_None" text="盟友：没有任何领地会效忠于你，因此王国的所有领地都将掌握在你手中，并且驻扎在其中的每一名士兵都由你支付工资" />
+    <string id="CSR_Panel_Sworn_One" text="{COUNT} 贵族家族，一个完整的家族，拥有自己的领主和派系" />
+    <string id="CSR_Panel_Trade_Cap" text="家族：{TIER} 级可同时持有 {MAX} 间作坊" />
+    <string id="CSR_Panel_Trade_CapOne" text="家族：{TIER} 级可同时持有 {MAX} 间作坊" />
+    <string id="CSR_Panel_Trade_Many" text="{COUNT} 在活动开始时" />
+    <string id="CSR_Panel_Trade_None" text="工作坊：活动开始时，无需支付任何费用，并且无需支付任何租金" />
+    <string id="CSR_Panel_Trade_One" text="{COUNT} 在活动开始时" />
+    <string id="CSR_Panel_Trade_Own" text="工作坊：{SHOPS}，它会扩展到您起始位置附近的城镇" />
+    <string id="CSR_Panel_Traditions_Laws" text="法律：{POLICIES}，自您的领地建立之日起生效" />
+    <string id="CSR_Panel_Traditions_None" text="法律：在成立之初，没有任何法律生效，而且所有政策都需要通过投票才能实施" />
+    <string id="CSR_Panel_War_Claimant" text="战争：每次征服都会夺取领土，从你建立国家的那一天起，作为一位声索者" />
+    <string id="CSR_Panel_War_NoneAnswers" text="战争：无，因为地图上没有符合该条件的区域" />
+    <string id="CSR_Panel_War_One" text="战争：{KINGDOM}，与其他所有势力保持和平" />
+    <string id="CSR_Panel_War_Peace" text="战争：无，无论你的领地最初是如何获得的" />
+    <string id="CSR_Panel_War_Settler" text="战争：无。因为你是作为拓荒者建立的，而且没有任何王国对你宣战" />
+    <string id="CSR_Panel_War_WhyKin" text="原因：其人民是{CULTURE}，与你相同" />
+    <string id="CSR_Panel_War_WhyLand" text="原因：其人民是{CULTURE}，与你不同" />
+    <string id="CSR_Panel_War_WhyNextDoor" text="原因：{HALL} 是离 {SEAT} 最近的持有资产" />
+    <string id="CSR_Panel_War_WhyStrongest" text="原因：地图上没有任何一个领地拥有超过{COUNT}个封地" />
+    <string id="CSR_Panel_War_WhyUnseated" text="原因：你的建国使{HALL}脱离其掌控" />
+    <string id="CSR_Panel_Warband_Bandits" text="类型：属于您文化中的强盗和掠夺者，而不是任何王国的士兵" />
+    <string id="CSR_Panel_Warband_Guards" text="类型：您文化中的商队护卫队" />
+    <string id="CSR_Panel_Warband_Levies" text="类型：招募你文化背景的人才，以及你的地位所带来的晋升机会" />
+    <string id="CSR_Panel_Warband_Many" text="{COUNT} 名士兵" />
+    <string id="CSR_Panel_Warband_Men" text="兵力：{WARBAND}，即在战役开始时，你的家族可以填补的{CEILING}个席位中所能使用的兵力" />
+    <string id="CSR_Panel_Warband_NoOne" text="部队：战役开始时，没有可用的部队" />
+    <string id="CSR_Panel_Warband_One" text="{COUNT} 名士兵" />
+    <string id="CSR_Panel_Warband_Read" text="原因：你的人生读来像是{RUNG}" />
+    <string id="CSR_Panel_YoungerBrother_Child" text="家庭：你的弟弟还是个孩子" />
+    <string id="CSR_Panel_YoungerBrother_Grown" text="家庭：你的弟弟是{AGE}，一旦被你救出，他就会加入你的家族" />
+    <string id="CSR_Panel_YoungerSister_Child" text="家庭：你的妹妹还是个孩子" />
+    <string id="CSR_Panel_YoungerSister_Grown" text="家庭：你的妹妹是{AGE}，一旦被你救出，她就会加入你的家族" />
+    <string id="CSR_Panel_YoungerSister_Grown_WarSails" text="家族：你的妹妹是{AGE}，当“战争之帆”的故事结束时，她会加入你的家族" />
+    <string id="CSR_Portrait_Age_Adult" text="你已经成长，经历了几年艰苦的岁月。" />
+    <string id="CSR_Portrait_Age_Mature" text="你已经度过了最初的冲劲期，正处于最佳的判断和决策阶段。" />
+    <string id="CSR_Portrait_Age_Veteran" text="您已经年事已高，从事这份工作，而且您已经见识了太多事情。" />
+    <string id="CSR_Portrait_Age_Young" text="你还年轻，你的人生中还有很长一段路要走。" />
+    <string id="CSR_Portrait_Hinge_Faint" text="你的生活基本上就像它开始时那样，一如既往。" />
+    <string id="CSR_Portrait_Hinge_Present" text="有些事情发生，让你仍然以它为基准来衡量时间。" />
+    <string id="CSR_Portrait_Hinge_Strong" text="你的生活被彻底改变，而之后发生的事情与之前的生活几乎没有关系。" />
+    <string id="CSR_Portrait_Inclination_Faint" text="你内心深处没有什么特别强烈的情感，一切都比较平淡。" />
+    <string id="CSR_Portrait_Inclination_Present" text="你有着独特的兴趣或特长，而了解你的人都能说出它。" />
+    <string id="CSR_Portrait_Inclination_Strong" text="你始终如一，每个人都能看出来。" />
+    <string id="CSR_Portrait_Intent_Faint" text="你选择离开，是因为留在那里更糟糕，而不是因为你想要什么。" />
+    <string id="CSR_Portrait_Intent_Present" text="你想要些什么，但你可能需要先想清楚再表达你的需求。" />
+    <string id="CSR_Portrait_Intent_Strong" text="你清楚地知道你这次出门是为了做什么。" />
+    <string id="CSR_Portrait_Mastery_Faint" text="你尝试过很多事情，但却没有哪一项真正掌握。" />
+    <string id="CSR_Portrait_Mastery_Present" text="总有一些工作，你比周围的大多数人都做得更好。" />
+    <string id="CSR_Portrait_Mastery_Strong" text="你有一个特别擅长的领域，几乎没有人能比你做得更好，你对此心知肚明。" />
+    <string id="CSR_Portrait_Origins_Faint" text="你似乎是从无中而来，没有人能准确地描述你的来历。" />
+    <string id="CSR_Portrait_Origins_Present" text="你们的人只在他们自己所在的街道上为人所知，除此之外就无人知晓。" />
+    <string id="CSR_Portrait_Origins_Strong" text="你出生时，你的名字就为你打开了许多机会，甚至在你开口说话之前。" />
+    <string id="CSR_Portrait_Schooling_Faint" text="没有人曾经认真地坐下来，教你任何东西。" />
+    <string id="CSR_Portrait_Schooling_Present" text="你接受了足够的培训，足以胜任工作，剩下的部分需要你自己去学习和摸索。" />
+    <string id="CSR_Portrait_Schooling_Strong" text="你受到了良好的教育，是由一位期望你在这方面表现出色的人来教导你的。" />
+    <string id="CSR_Portrait_Seasoning_Faint" text="你的人生才刚刚开始。" />
+    <string id="CSR_Portrait_Seasoning_Present" text="你已经经历了很多，拥有许多值得讲述的故事。" />
+    <string id="CSR_Portrait_Seasoning_Strong" text="你已经经历了很多人生，这从你的脸上能看出来。" />
+    <string id="CSR_Portrait_Station_CaravanMaster" text="您从运输途中的货物开始，并且您所有的财产都随着这些货物一起移动。" />
+    <string id="CSR_Portrait_Station_Commoner" text="你一无所有，既没有土地，也没有领主，更没有旗帜。现在你所取得的一切，都将由你亲手创造。" />
+    <string id="CSR_Portrait_Station_LandedVassal" text="你最初以誓言效忠于一位国王，并拥有以你名义管理的土地。" />
+    <string id="CSR_Portrait_Station_LandlessVassal" text="你最初效忠于一位国王，除了你的服务，你一无所有。" />
+    <string id="CSR_Portrait_Station_Mercenary" text="你最初拥有一把雇佣用的剑，并且没有必须保留的旗帜。" />
+    <string id="CSR_Portrait_Station_Monarch" text="你首先需要建立自己的“王国”，即拥有自己的权威和追随者。" />
+    <string id="CSR_Portrait_Station_Outlaw" text="你一开始就处于法律之外，并且被那些没有忘记你的人追捕。" />
+    <string id="CSR_Portrait_Station_RebelClan" text="你一开始就公开反抗，并且使用了没有人允许你使用的旗帜。" />
+    <string id="CSR_Provisions_Bare_Revamped" text="空空如也的储藏室" />
+    <string id="CSR_Provisions_Desc_Plain" text="你们的马车在出发时会携带哪些食物？" />
+    <string id="CSR_RealmName_Option" text="{REALM}" />
+    <string id="CSR_Rising_Alone_Shut" text="独自崛起：你身边聚集了太多杰出的人物，以至于他们不可能都选择留在原地。" />
+    <string id="CSR_Rising_Desc_Plain" text="哪些家族加入了您的反抗？" />
+    <string id="CSR_Rising_League_Shut" text="一群反叛者：四个家族拒绝签署一份他们从未听说过的协议。" />
+    <string id="CSR_Rising_One_Shut" text="要么你完全没有欠任何房产的，要么你欠的房产数量远远超过一个。" />
+    <string id="CSR_Rising_Two_Shut" text="两家为誓：你的生命如此珍贵，总有两家愿意为了你牺牲。" />
+    <string id="CSR_Scene_ABenchAndATrade_Prose" text="这个家庭依靠一个作坊和一个手工艺品来维持生计。在真正掌握这些技能之前很久，人们就能分辨出好作品和坏作品。" />
+    <string id="CSR_Scene_ABenchAndATrade_Title" text="一个工作坊和一个交易" />
+    <string id="CSR_Scene_AHorseAndAHarness_Prose" text="你把所有的钱都花在一匹好马和它的装备上。每个人都说这花的太多了，一匹马就值这么多钱。他们是对的，但你还会再这么做。" />
+    <string id="CSR_Scene_AHorseAndAHarness_Title" text="一匹马" />
+    <string id="CSR_Scene_ANamePeopleKnew_Prose" text="这里一贫如洗，这种情况已经持续了两代人。您的祖父母已经去世，但山谷里的人仍然尊敬他们的名字，后来您才知道，为了维护这份尊敬，他们付出了多少。" />
+    <string id="CSR_Scene_ANamePeopleKnew_Title" text="备受尊敬的品牌/机构" />
+    <string id="CSR_Scene_ARoadAndNoRoof_Prose" text="你的家庭没有房子，只有一辆马车和一条贸易路线。你的父母在你很小的时候就去世了，被埋葬在路边，而商队的其他成员抚养你长大。" />
+    <string id="CSR_Scene_ARoadAndNoRoof_Title" text="没有家，只有道路" />
+    <string id="CSR_Scene_AWagonAndALoad_Prose" text="你把所有的钱都花在了商品和牲畜上，结果那天晚上你身无分文。到了这个季节的末尾，你又重新赚回了钱。" />
+    <string id="CSR_Scene_AWagonAndALoad_Title" text="贸易商品" />
+    <string id="CSR_Scene_AWritAndAName_Prose" text="你用它来制作一份正式文件，以及盖章，这些都是文件生效的关键。它能打开通往机遇的大门，而武器无法做到这一点。" />
+    <string id="CSR_Scene_AWritAndAName_Title" text="官方文件" />
+    <string id="CSR_Scene_ArmsAndMail_Prose" text="你购买了高质量的武器和盔甲，而不是大量廉价的装备。你从未需要更换过任何一件。" />
+    <string id="CSR_Scene_ArmsAndMail_Title" text="武器和盔甲" />
+    <string id="CSR_Scene_ArmsOverTheDoor_Prose" text="墙上摆放着武器，在你小时候，这些武器曾被使用过两次。你家里的任何人都不可能为了食物而出售这些武器。" />
+    <string id="CSR_Scene_ArmsOverTheDoor_Title" text="门上的武器" />
+    <string id="CSR_Scene_ClosedHeader" text="这个时刻曾经可能为你带来什么，而现在已经无法再给你：" />
+    <string id="CSR_Scene_Closed_NobodyTaughtYou" text="您的家人找到了一些资金，用于支付您的培训费用，所以有人确实教导过您。" />
+    <string id="CSR_Scene_Closed_TheCrewThatAskedNoNames" text="一个不询问姓名的人员队伍，不会选择那些在整个城镇里都广为人知的人。" />
+    <string id="CSR_Scene_Closed_TheNameOfAHouse" text="没有哪个大家族会愿意将自己的名字放在你前面。" />
+    <string id="CSR_Scene_Closed_TheStewardWhoTookYouIn" text="管家首先在村里打听过你，而且没有人会收养一个被自己家人放弃的孩子。" />
+    <string id="CSR_Scene_Closed_TookItAndKeptItLeftAWall" text="没有人会向一个背叛了团队的人提出这样的条件。" />
+    <string id="CSR_Scene_Closed_TookItAndKeptItWrittenDown" text="没有人会向一个家庭提出这样的条件，尤其是在这个家庭已经因为某些负面原因被记录在案的情况下。" />
+    <string id="CSR_Scene_Closed_YouCouldRideAtAMan" text="没有人能独自学会这些，而且你也没有一匹马可以用来学习。" />
+    <string id="CSR_Scene_Closed_YouCouldRideAtAManWithAnAnimal" text="没有人能独自学会这些，而且拥有一匹马从来都不是你缺失的部分。" />
+    <string id="CSR_Scene_Closed_YouTookItUpward" text="在那个会场里，没有人会听你的，原因就在他们的记录里。" />
+    <string id="CSR_Scene_DebtsInOtherPeoplesBooks_Prose" text="你们一家欠了三个人钱，而且这笔债务早在你出生之前就已经存在。 究竟谁先收到付款，很大程度上决定了每一年会发生什么。" />
+    <string id="CSR_Scene_DebtsInOtherPeoplesBooks_Title" text="债务" />
+    <string id="CSR_Scene_HeCameRoundTheOutsideMounted_Prose" text="他们说，你从侧翼发起的那次冲锋结束了战斗，这确实是事实。这个故事传开了，对你很有好处。" />
+    <string id="CSR_Scene_HeCameRoundTheOutsideMounted_Title" text="我的电池耗尽了" />
+    <string id="CSR_Scene_HeDoesNotStop_Prose" text="他们说，在其他人停止前进的时候，你一直在坚持不懈地努力。你可能并没有意识到自己在做这些。" />
+    <string id="CSR_Scene_HeDoesNotStop_Title" text="我没有停止" />
+    <string id="CSR_Scene_HeFoughtWithWhatWasOnTheBench_Prose" text="他们嘲笑你用能找到的最重的工具去搏斗，直到其中两人承认了这件事的后果。" />
+    <string id="CSR_Scene_HeFoughtWithWhatWasOnTheBench_Title" text="我用工具与人搏斗" />
+    <string id="CSR_Scene_HeHadEarnedSomethingAndNotThis_Prose" text="他虽然没有犯那个罪，但犯了其他罪行，而你却说他犯了两者。你还借钱资助他的家人度过了两个寒冬。" />
+    <string id="CSR_Scene_HeHadEarnedSomethingAndNotThis_Title" text="部分原因在于死者本人" />
+    <string id="CSR_Scene_HeHeldThePassage_Prose" text="他们谈论了你站在门口的时间，以及你身后是谁。 从那以后，没有人再对你说过更精彩的话了。" />
+    <string id="CSR_Scene_HeHeldThePassage_Title" text="没有人能突破我的防守" />
+    <string id="CSR_Scene_HeWasAFoolAndYouTookThePortablePart_Prose" text="你拒绝了他的提议，并要求他提供一些你可以带走的东西。他虽然有些不悦，但还是同意了。你随后在季节变换之前离开了那个地区。" />
+    <string id="CSR_Scene_HeWasAFoolAndYouTookThePortablePart_Title" text="他真是个傻瓜，所以我选择了更小一点的" />
+    <string id="CSR_Scene_HeWasBuyingCheap_Prose" text="你接受了他的提议，拿走了他给的东西，然后还是按照你自己的意愿去做。他发现了这件事，现在他以自己的方式讲述这个故事。" />
+    <string id="CSR_Scene_HeWasBuyingCheap_Title" text="他利用我，所以我采取了行动，背叛了他" />
+    <string id="CSR_Scene_HeWasHonestAndYouSaidThePartHeHadNot_Prose" text="你直接说了出来，表达了他想要的回报，然后感谢了他，并拒绝了。他仍然会讲起这个故事，而且不是以批评你的方式。" />
+    <string id="CSR_Scene_HeWasHonestAndYouSaidThePartHeHadNot_Title" text="他很坦诚，所以我当面拒绝了他" />
+    <string id="CSR_Scene_HeWasNotInTheYard_Prose" text="你在战斗中一直忙于将受伤的人转移到安全的地方，但那些行为并不被计入战斗的功绩。正是因为你，一些人还活着。" />
+    <string id="CSR_Scene_HeWasNotInTheYard_Title" text="什么都没有。我当时正在抬着受伤的人" />
+    <string id="CSR_Scene_HeWasNothingToYou_Prose" text="你喝完了饮料，然后走出了房间，没有回答他。他再也没有提起这件事，你也没有再回到那个小镇。" />
+    <string id="CSR_Scene_HeWasNothingToYou_Title" text="他什么都没说，我没有理他" />
+    <string id="CSR_Scene_HeWasSmallerThanHeThought_Prose" text="你告诉了他你真正想要的东西，而这远远超出了他所能提供的。他先是笑了，然后停止了笑，并让你重复一遍。" />
+    <string id="CSR_Scene_HeWasSmallerThanHeThought_Title" text="他提供的实在太少了" />
+    <string id="CSR_Scene_HeWasUpWhereItWasSafe_Prose" text="他们说得对，你确实在很高的地方。但他们错了，他们低估了你在那个位置上所能做的事情。你从未纠正过他们。" />
+    <string id="CSR_Scene_HeWasUpWhereItWasSafe_Title" text="我待在了一个安全的地方" />
+    <string id="CSR_Scene_ItWasYouAndTheyWereNot_Prose" text="你被指责了许多你没有做过的事情，到了九岁，你已经不再争辩。你学会了在做决定的时候尽量保持低调。" />
+    <string id="CSR_Scene_ItWasYouAndTheyWereNot_Title" text="我，以及我没有做到" />
+    <string id="CSR_Scene_ItWasYouAndTheyWereRight_Prose" text="是你，他们说得没错。你两次让这个家庭损失了原本就很少的钱。" />
+    <string id="CSR_Scene_ItWasYouAndTheyWereRight_Title" text="我，以及我应该为此付出代价" />
+    <string id="CSR_Scene_LandAndNoCoin_Prose" text="你的家人拥有自己的土地，但一贫如洗。你们吃的是自己种植的食物，穿的是自己制作的衣物。" />
+    <string id="CSR_Scene_LandAndNoCoin_Title" text="土地有，但没钱" />
+    <string id="CSR_Scene_MenWhoWouldCome_Prose" text="你提前支付了整个赛季的工资，他们就跟随你了。你仍然欠某人一个赛季的工资，而且他们还没有忘记。" />
+    <string id="CSR_Scene_MenWhoWouldCome_Title" text="跟随我的男人" />
+    <string id="CSR_Scene_NoNameAtAll_Prose" text="他们描述了你的外套以及你走过的道路，然后放弃了。目前还没有人知道你的名字。" />
+    <string id="CSR_Scene_NoNameAtAll_Title" text="目前还没有" />
+    <string id="CSR_Scene_NobodyTaughtYou_Prose" text="没有人帮助你，人们都说你最终会一事无成。你独自学习，一点一点地进步，没有人来纠正你。" />
+    <string id="CSR_Scene_NobodyTaughtYou_Title" text="没有人。我都是自己学的" />
+    <string id="CSR_Scene_NobodyWasThatIsHowItWorks_Prose" text="你认为这就是世界的运作方式。你当时就离开了，并且从那以后很少在一个地方停留太久。" />
+    <string id="CSR_Scene_NobodyWasThatIsHowItWorks_Title" text="没有人，所以我离开了这个地方" />
+    <string id="CSR_Scene_NothingYourHandsWereFull_Prose" text="你的姐姐跑回了屋里，而你却把她背了出来，而不是其他东西。全家人失去了所有财产，但你从未后悔过。" />
+    <string id="CSR_Scene_NothingYourHandsWereFull_Title" text="我的姐姐" />
+    <string id="CSR_Scene_OneThingUntilItWasRight_Prose" text="你每天都练习你最擅长的技能，直到你比教你的人做得更好。其他方面却变得越来越差。" />
+    <string id="CSR_Scene_OneThingUntilItWasRight_Title" text="练习了我最擅长的技能" />
+    <string id="CSR_Scene_TheBenchChest_Prose" text="你打开了工具箱。其他东西都可以重新购买，但好的工具就不能再轻易得到。" />
+    <string id="CSR_Scene_TheBenchChest_Title" text="工具箱" />
+    <string id="CSR_Scene_TheBoxOfPapers_Prose" text="你知道钱藏在哪里。你把钱和记录着欠款情况的文件一起保存了下来，而这些文件比钱本身更有价值。" />
+    <string id="CSR_Scene_TheBoxOfPapers_Title" text="金钱与记录" />
+    <string id="CSR_Scene_TheCaravanMaster_Prose" text="人们说他只是为了食物而利用你。实际上，他带你参观了四个城镇，并教你了解这些城镇之间物价的差异。" />
+    <string id="CSR_Scene_TheCaravanMaster_Title" text="一位商队领队，人们不应该怀疑他" />
+    <string id="CSR_Scene_TheCraftsman_Prose" text="人们说他让你工作时间过长，报酬却太少。 确实如此，但他同时也确保你的工作质量过关，才会让你认为它完成了。" />
+    <string id="CSR_Scene_TheCraftsman_Title" text="他是一位工匠，人们误以为他利用了我" />
+    <string id="CSR_Scene_TheCrewThatAskedNoNames_Prose" text="一个从未透露姓名的人选择了你加入他的团队，但他从未告诉你这份工作的内容。所有警告过你的人都是对的，但他们并没有提供给你更好的选择。" />
+    <string id="CSR_Scene_TheCrewThatAskedNoNames_Title" text="一个陌生人，带着一群人，人们提醒我的话是对的" />
+    <string id="CSR_Scene_TheCrowdWasInTheWrong_Prose" text="你责怪所有目睹了事件却袖手旁观的人，包括你自己。你记得当时在场的人。" />
+    <string id="CSR_Scene_TheCrowdWasInTheWrong_Title" text="所有观看的人，包括我自己" />
+    <string id="CSR_Scene_TheHalterAndWhatWasOnIt_Prose" text="你放开了那些动物，然后牵出了那匹不肯离开的马。你仍然把马的缰绳系在你的马鞍上。" />
+    <string id="CSR_Scene_TheHalterAndWhatWasOnIt_Title" text="马" />
+    <string id="CSR_Scene_TheManWhoTaughtYou_Prompt" text="你小时候是哪个老师教导你的？而且，人们对他的评价是正确的吗？" />
+    <string id="CSR_Scene_TheManWhoTaughtYou_Title" text="是谁培训了你？" />
+    <string id="CSR_Scene_TheNameOfAHouse_Prose" text="他们会先念出某个大家族的姓氏，然后再念你的姓氏，而且没有人会觉得这很奇怪。" />
+    <string id="CSR_Scene_TheNameOfAHouse_Title" text="以显赫家族之名" />
+    <string id="CSR_Scene_TheNameOfAPlace_Prose" text="他们会根据你来自的那个山谷来称呼你，尽管他们之中没有人去过那里。" />
+    <string id="CSR_Scene_TheNameOfAPlace_Title" text="我的家乡" />
+    <string id="CSR_Scene_TheNameOfATrade_Prose" text="他们会根据你的工作来称呼你，而不是你的姓氏。没有人知道你出生在哪里。" />
+    <string id="CSR_Scene_TheNameOfATrade_Title" text="由我的作品" />
+    <string id="CSR_Scene_TheNameTheyUse_Prompt" text="今天，当陌生人谈论你时，他们会怎么称呼你呢？" />
+    <string id="CSR_Scene_TheNameTheyUse_Title" text="人们如何称呼你" />
+    <string id="CSR_Scene_TheNameWithAPriceOnIt_Prose" text="有人对你下了悬赏，而且悬赏金额已经提高。其中两人想对你采取行动，但第三人劝阻了他们。" />
+    <string id="CSR_Scene_TheNameWithAPriceOnIt_Title" text="按照悬赏金额来算" />
+    <string id="CSR_Scene_TheOldOne_Prose" text="他们是出于好意说的，而且他们说的是对的。你的父母都已经去世，而你仍然没有觉得自己老了。" />
+    <string id="CSR_Scene_TheOldOne_Prose_Living" text="他们是出于好意说的，而且他们说的是对的。你的父母还都活着，而你却比他们先变白了头发。" />
+    <string id="CSR_Scene_TheOldOne_Title" text="旧的" />
+    <string id="CSR_Scene_TheOneAlwaysInTheWrong_Prompt" text="在您小时候，您的家人中总会有人被责怪，是哪一位？他们是否真的应该被责怪呢？" />
+    <string id="CSR_Scene_TheOneAlwaysInTheWrong_Prompt_Road" text="在抚养你长大的旅行者中，是谁总是受到责备，他们是否真的应该受到责备呢？" />
+    <string id="CSR_Scene_TheOneAlwaysInTheWrong_Title" text="谁受到了责备？" />
+    <string id="CSR_Scene_ThePurse_Prompt" text="你曾经拥有过最多的钱，买了什么东西，而你现在还保留着？" />
+    <string id="CSR_Scene_ThePurse_Title" text="你的第一笔财富" />
+    <string id="CSR_Scene_TheSeat_Prompt" text="当一个有权势的人为了你的忠诚而向你提供有价值的东西时，你对他的看法是怎样的？你当时做了什么？" />
+    <string id="CSR_Scene_TheSeat_Title" text="优惠活动" />
+    <string id="CSR_Scene_TheSergeant_Prose" text="人们说他会让你丧命。但他仍然对你进行了严格的训练，而且你和他一起训练的大部分新兵都已经去世。而你还活着。" />
+    <string id="CSR_Scene_TheSergeant_Title" text="一名中士，而且人们的担忧是正确的，他确实很危险" />
+    <string id="CSR_Scene_TheSilentOneWasTheWorstOfThem_Prose" text="你当着他所依赖的人的面说，他的沉默比任何判决都更糟糕。 从那以后，你再也没有和他说过话。" />
+    <string id="CSR_Scene_TheSilentOneWasTheWorstOfThem_Title" text="那个沉默不语的男人，我当众让他难堪" />
+    <string id="CSR_Scene_TheStewardWhoTookYouIn_Prose" text="一位管家在城镇广场上发现了你，把你带进了一个大家庭。人们说，他为你做了你一生中最重要的事情，而且他们说得没错。" />
+    <string id="CSR_Scene_TheStewardWhoTookYouIn_Title" text="他是一位出色的家庭管理者，人们说得没错，他确实帮助了我" />
+    <string id="CSR_Scene_TheStoreBurned_Prompt" text="当火灾烧毁了您家仓库时，您保存了什么东西，并且至今还保留着？" />
+    <string id="CSR_Scene_TheStoreBurned_Prompt_Road" text="当火灾烧毁了你们商队使用的仓库时，你们保存了什么东西，并且至今还保留着？" />
+    <string id="CSR_Scene_TheStoreBurned_Title" text="火灾" />
+    <string id="CSR_Scene_TheStoresOffTheBackWall_Prose" text="你只保存了冬季的食物，其他什么也没留下，那天晚上，人们嘲笑你。那些食物养活了四个家庭，直到春天。" />
+    <string id="CSR_Scene_TheStoresOffTheBackWall_Title" text="冬季食物" />
+    <string id="CSR_Scene_TheSwordOffTheHooks_Prose" text="你拿起挂在门上的那把剑。这是你家人拥有的最古老的物件，而且从未有人提议出售它。" />
+    <string id="CSR_Scene_TheSwordOffTheHooks_Title" text="家族之剑" />
+    <string id="CSR_Scene_TheVerdict_Prompt" text="当您认识的人被冤枉处决，而一个有权势的人却保持沉默时，您会责怪谁？您会采取什么行动？" />
+    <string id="CSR_Scene_TheVerdict_Title" text="处决" />
+    <string id="CSR_Scene_TheWinterBetween_Prompt" text="在那些没有工作、没有战争、也没有任何事情可做的时候，你都做了些什么呢？" />
+    <string id="CSR_Scene_TheWinterBetween_Title" text="您的免费季节活动" />
+    <string id="CSR_Scene_TheySaidItHadComeInWithYou_Prose" text="他们说，在你来之前，这个小镇更安静，并且指责你为其他人造成的麻烦负责。你和人群一起离开了，什么也没说。" />
+    <string id="CSR_Scene_TheySaidItHadComeInWithYou_Title" text="我带来了麻烦" />
+    <string id="CSR_Scene_TheySaidNothingAboutYou_Prose" text="你一直在等待听到自己的名字，但他们却在谈论另一个人。你走进屋里，什么也没说。" />
+    <string id="CSR_Scene_TheySaidNothingAboutYou_Title" text="什么都没有。他们并没有谈论我" />
+    <string id="CSR_Scene_TheySaidSomebodyThereOwedYou_Prose" text="一位水手讲述了三年前冬天的一个夜晚，你帮助了他。那天晚上他遇到了你，并且一直陪伴在你身边。港口的管理人员还记得他当时为你辩护。" />
+    <string id="CSR_Scene_TheySaidSomebodyThereOwedYou_Title" text="有人欠我钱" />
+    <string id="CSR_Scene_TheySaidTheFrontHadChanged_Prose" text="他们说，在您到来之前，港口比较平静，并且将其他水手造成的麻烦归咎于您。您遵守规定，和其他人一起登上了船。" />
+    <string id="CSR_Scene_TheySaidTheFrontHadChanged_Title" text="我带来了麻烦" />
+    <string id="CSR_Scene_TheySaidYouCameCheap_Prose" text="他们给你的工作报了一个价格，这个价格低于你认为自己应得的。那个陌生人没有讨价还价就直接支付了，这让你更加难受。" />
+    <string id="CSR_Scene_TheySaidYouCameCheap_Title" text="我以低廉的价格被获得" />
+    <string id="CSR_Scene_TheySaidYouHadComeAshore_Prose" text="他们说你已经很多年前就停止了航行，并且给出了错误的理由。你没有纠正，因为你更在意你最终带回岸上的东西。" />
+    <string id="CSR_Scene_TheySaidYouHadComeAshore_Title" text="我已经离开了大海" />
+    <string id="CSR_Scene_TheySaidYouNeverForgotAnything_Prose" text="他们列出了你仍然心怀的三种不满，而且他们对这三点都说对了。" />
+    <string id="CSR_Scene_TheySaidYouNeverForgotAnything_Title" text="我曾记仇" />
+    <string id="CSR_Scene_TheySaidYouPricedEverything_Prose" text="他们说，你可以走在船舱里，通过观察就能知道货物的价值，而不需要掀开货物盖布查看。没有人对此提出异议。" />
+    <string id="CSR_Scene_TheySaidYouPricedEverything_Title" text="我可以为任何货物定价" />
+    <string id="CSR_Scene_TheySaidYouShouldBeTaught_Prose" text="他们同意你应该接受培训，虽然这比他们家庭的经济能力还要高。他们最终还是找到了这笔钱，而且你从未问过他们是怎么做到的。" />
+    <string id="CSR_Scene_TheySaidYouShouldBeTaught_Title" text="我被送走，是为了学习" />
+    <string id="CSR_Scene_TheySaidYouWentOutAnyway_Prose" text="那一年，他们命名了两趟风险极高的航行，并详细记录了船上货物的情况。你从未询问过货物的具体内容，而且你得到了丰厚的报酬，以确保你不会询问。" />
+    <string id="CSR_Scene_TheySaidYouWentOutAnyway_Title" text="我独自出海，在其他人都不愿冒险的时候" />
+    <string id="CSR_Scene_TheySaidYouWereAlreadySpokenFor_Prose" text="他们告诉他，已经有人在保护你，是一个很有权势的人。虽然这并不真实，但你却表现得好像是真的。" />
+    <string id="CSR_Scene_TheySaidYouWereAlreadySpokenFor_Title" text="我实际上已经有了一位赞助人" />
+    <string id="CSR_Scene_TheySaidYouWereNotToBePushed_Prose" text="他们警告过他关于你，并编造了一个从未发生过的故事。你允许这个故事流传，因为这可以阻止人们打扰你。" />
+    <string id="CSR_Scene_TheySaidYouWereNotToBePushed_Title" text="我曾一度非常危险" />
+    <string id="CSR_Scene_TheySaidYouWereOwed_Prose" text="有人站出来，讲述了你那个冬天为他们所做的事情。他们那天晚上找到了你，并且一直陪伴在你身边。" />
+    <string id="CSR_Scene_TheySaidYouWereOwed_Title" text="有人欠我" />
+    <string id="CSR_Scene_TheySaidYouWereSoft_Prose" text="其中一个人支持你，另一个人不支持你，结果不支持你的人赢了争论。 自那以后，你一直在试图证明他们是错的。" />
+    <string id="CSR_Scene_TheySaidYouWereSoft_Title" text="我太过于软弱了" />
+    <string id="CSR_Scene_TheySaidYouWereTheOneTheySent_Prose" text="他们列出了你为小镇处理过的各项工作，但当他们即将说完时，一个陌生人阻止了他们。" />
+    <string id="CSR_Scene_TheySaidYouWereTheOneTheySent_Title" text="我完成了许多事情" />
+    <string id="CSR_Scene_TheySaidYouWereWorthKeeping_Prose" text="他们列出了你的每一次航行，以及你每次从旅途中带回的东西，船长在听了一半就听不下去了。你从未在航行中放弃过。" />
+    <string id="CSR_Scene_TheySaidYouWereWorthKeeping_Title" text="我值得被雇佣" />
+    <string id="CSR_Scene_TheySaidYouWereYourFathersSon_Prose" text="他们既是出于赞赏，也是出于警告。 长期以来，山谷里的人们也对你这样评价。" />
+    <string id="CSR_Scene_TheySaidYouWereYourFathersSon_Title" text="我发现我竟然和我的父亲非常相似" />
+    <string id="CSR_Scene_TheySaidYouWouldNotStay_Prose" text="他们并没有生气。他们说你会离开，仿佛这件事情已经确定下来，而你意识到他们说的是对的。" />
+    <string id="CSR_Scene_TheySaidYouWouldNotStay_Title" text="我不会留下" />
+    <string id="CSR_Scene_TookItAndKeptIt_Prose" text="你接受了，宣誓效忠，并且从未违背过你的誓言。这堵绝了所有其他道路，而你从未后悔过。" />
+    <string id="CSR_Scene_TookItAndKeptIt_Title" text="他为人诚实，所以我向他发誓，并且信守了承诺" />
+    <string id="CSR_Scene_WhatTheHouseHad_Prompt" text="小时候，你的家庭里有什么东西？" />
+    <string id="CSR_Scene_WhatTheHouseHad_Title" text="您家庭的经济状况" />
+    <string id="CSR_Scene_WhatThePortSaid_Prompt" text="在您在港口寻找工作期间，当船长询问关于您的信息时，其他水手们是怎么说的呢？" />
+    <string id="CSR_Scene_WhatThePortSaid_Title" text="您在港口的影响力/声誉" />
+    <string id="CSR_Scene_WhatTheTownSaid_Prompt" text="在您在镇上找工作期间，当陌生人询问关于您的信息时，其他工人们是怎么说的？" />
+    <string id="CSR_Scene_WhatTheTownSaid_Title" text="您在当地的声誉" />
+    <string id="CSR_Scene_WhatTheYardSaid_Prompt" text="在你们经历的第一次真正激烈的冲突之后，与你并肩作战的人们对你说了些什么？" />
+    <string id="CSR_Scene_WhatTheYardSaid_Title" text="你第一次真正的冲突" />
+    <string id="CSR_Scene_WhatTheyCalledYouThen_Prompt" text="小时候，你有没有无意中听到家人对你的一些评价？" />
+    <string id="CSR_Scene_WhatTheyCalledYouThen_Title" text="你的家人对你的评价" />
+    <string id="CSR_Scene_WhatYouCouldDo_Prompt" text="等你长大了，你有什么是比周围的人做得更好的？" />
+    <string id="CSR_Scene_WhatYouCouldDo_Title" text="你的最佳技能" />
+    <string id="CSR_Scene_WhateverWorkCame_Prose" text="你接手了所有出现的职位，但这些工作之间没有任何关联。你通常能很好地开始一份工作，但很少能完美地完成它。" />
+    <string id="CSR_Scene_WhateverWorkCame_Title" text="接受任何提供的机会" />
+    <string id="CSR_Scene_YouCouldGetIntoAShutRoom_Prose" text="你学会了如何开锁、如何攀爬围墙，以及何时换岗，然后你明白了人们愿意为此付出多少钱。你从未缺少工作机会。" />
+    <string id="CSR_Scene_YouCouldGetIntoAShutRoom_Title" text="进入被锁住的区域" />
+    <string id="CSR_Scene_YouCouldHoldADoorway_Prose" text="你可能会在已经不适合撤退的情况下，长时间坚守一个狭窄的阵地，而其他士兵也会与你一同坚守。" />
+    <string id="CSR_Scene_YouCouldHoldADoorway_Title" text="保持线路畅通" />
+    <string id="CSR_Scene_YouCouldKeepAHurtManAlive_Prose" text="有人因为有人受了重伤而来找您。您保持冷静，并且您救治过的许多人至今仍然活着。" />
+    <string id="CSR_Scene_YouCouldKeepAHurtManAlive_Title" text="救治伤员" />
+    <string id="CSR_Scene_YouCouldPriceALoad_Prose" text="你可以观察一辆马车上的货物，就能知道这些货物在两个城镇之外的售价。 后来，商人们开始请你帮忙评估他们的货物。" />
+    <string id="CSR_Scene_YouCouldPriceALoad_Title" text="评估商品价值" />
+    <string id="CSR_Scene_YouCouldRideAtAMan_Prose" text="你可以毫不犹豫地直接冲向敌人。人们都在谈论这件事，这是你引以为豪的一件事。" />
+    <string id="CSR_Scene_YouCouldRideAtAMan_Title" text="骑马冲锋" />
+    <string id="CSR_Scene_YouCouldShoot_Prose" text="你总是能命中目标，而且你无法解释其中的原因。这让你在那些原本一无所有的地方找到了工作。" />
+    <string id="CSR_Scene_YouCouldShoot_Title" text="拍摄" />
+    <string id="CSR_Scene_YouDrankThem_Prose" text="你浪费了其中的一些，结果不仅一无所获，反而欠下了那些你最不想欠债的人的钱。" />
+    <string id="CSR_Scene_YouDrankThem_Title" text="浪费了他们" />
+    <string id="CSR_Scene_YouHealed_Prose" text="一场疾病持续了一年多，有一段时间，情况看起来似乎你无法康复。但你最终还是慢慢地恢复了。" />
+    <string id="CSR_Scene_YouHealed_Title" text="康复于疾病" />
+    <string id="CSR_Scene_YouMarriedThatWinter_Prose" text="你是在某个特定的时期，通过两家人的安排结为夫妻。你的配偶仍在等待你的消息。" />
+    <string id="CSR_Scene_YouMarriedThatWinter_Title" text="结婚了" />
+    <string id="CSR_Scene_YouSentItHome_Prose" text="你留下了足够的食物，剩下的都寄给了你的父母，他们仍然住在你长大的那所房子里。他们从未动用过这些钱。" />
+    <string id="CSR_Scene_YouSentItHome_Prose_Both" text="你留下了足够的食物，并将剩余的食物送给了抚养你长大的那些人，在你父母去世后。他们从未动用过这些东西。" />
+    <string id="CSR_Scene_YouSentItHome_Prose_Father" text="你留下了足够的食物，剩下的都寄给了你的母亲。自从你父亲去世后，她就一直独自生活。她从未动用过这些钱。" />
+    <string id="CSR_Scene_YouSentItHome_Prose_Mother" text="你留下了足够的食物，剩下的都寄给了你的父亲，自从你母亲去世后，他就一直独自生活。他从未动用过这些钱。" />
+    <string id="CSR_Scene_YouSentItHome_Title" text="什么都没有。我把它寄回去了" />
+    <string id="CSR_Scene_YouTaughtIt_Prose" text="你向一个比你年轻的人传授了你所知道的知识，并且发现了很多你从未用语言表达过的事情。那些东西仍然在你心中。" />
+    <string id="CSR_Scene_YouTaughtIt_Title" text="教导了更年轻的人" />
+    <string id="CSR_Scene_YouTookItUpward_Prose" text="你将案件上报给法官的上级，然后再上报给他们的上级。这个过程耗费了你将近一年的时间和大部分的积蓄，虽然最终有所帮助，但已经太迟了，于事无补。" />
+    <string id="CSR_Scene_YouTookItUpward_Title" text="我向他的上级投诉了那位法官" />
+    <string id="CSR_Scene_YouWalked_Prose" text="你四处游历，没有明确的目的地，然后在天气转冷时返回。你对这四个城镇之间的土地了解得比任何快递员都更深入。" />
+    <string id="CSR_Scene_YouWalked_Title" text="旅行过" />
+    <string id="CSR_Scene_YouWereInTheWrongForStandingThere_Prose" text="你奋力穿过人群，最终将他制服，但已经晚了，距离事件发生已经过去了几个小时。 之后很长一段时间，你都不再受欢迎。" />
+    <string id="CSR_Scene_YouWereInTheWrongForStandingThere_Title" text="我自己做的，所以我把他的尸体处理掉了" />
+    <string id="CSR_Scene_YouWinteredAtAnotherMansFire_Prose" text="每到冬天，领主的府邸都会敞开大门欢迎客人。没有人会明确告诉你需要回报什么，但这份邀请仍然有效。" />
+    <string id="CSR_Scene_YouWinteredAtAnotherMansFire_Title" text="与一位贵族同住" />
+    <string id="CSR_Scene_YourAuntAndSheWasNot_Prose" text="每个人都责怪你的阿姨，而你却是唯一一个在她之后陪伴在她身边的。她教你一些其他家庭成员都不知道的知识。" />
+    <string id="CSR_Scene_YourAuntAndSheWasNot_Prose_Road" text="每个人都责怪你所称的“阿姨”，而你却是唯一一个在她之后陪伴在她身边的。她教你一些其他人都不懂的知识。" />
+    <string id="CSR_Scene_YourAuntAndSheWasNot_Title" text="我的阿姨，她没有... (后续内容缺失，无法完整翻译)" />
+    <string id="CSR_Scene_YourBrotherAndHeWas_Prose" text="你的兄弟拿走了他想要的东西，而家人都允许了。只有你坚持记录下来。" />
+    <string id="CSR_Scene_YourBrotherAndHeWas_Title" text="我的兄弟，他罪有应得" />
+    <string id="CSR_Scene_YourFatherAndHeWas_Prose" text="你父亲做出了错误的决定，失去了他父母留给他的大部分财产。现在，他已经去世了，他的父母也已经去世了。" />
+    <string id="CSR_Scene_YourFatherAndHeWas_Title" text="我的父亲，他值得拥有这一切" />
+    <string id="CSR_Scene_YourMotherAndSheWasNot_Prose" text="你的母亲做出了一个艰难的决定，这是其他人不会做的，而且这个决定是正确的。她已经去世很多年了，但人们仍然指责她，而你仍然为她辩护。" />
+    <string id="CSR_Scene_YourMotherAndSheWasNot_Title" text="我的母亲，她没有... (后续内容缺失，无法完整翻译)" />
+    <string id="CSR_Settlement_Auto_Desc_Revamped" text="找到一个适合您所在机构和您文化背景的地方。您到达那里后就会知道具体位置。" />
+    <string id="CSR_Settlement_Desc_Revamped" text="您在开始时通常会选择哪种类型的游戏模式？" />
+    <string id="CSR_Standing_Earned" text="您的回答获得了以下结果：" />
+    <string id="CSR_Standing_Option" text="这就是你的真实面貌" />
+    <string id="CSR_Standing_Option_Desc" text="接下来，会根据你的回答，向相关的人提出问题。" />
+    <string id="CSR_Standing_RuledOut" text="您在设置中已经关闭了该选项，所以您没有权利使用它。在您未关闭的选项中，您的答案最接近这个选项，这就是您应该选择的起点：" />
+    <string id="CSR_Standing_Title" text="您的地位" />
+    <string id="CSR_Standing_Unwritten" text="你还没有讲述过你生命中的任何部分，因此你所经历的一切都没有让你获得任何地位。请选择你故事的起点。" />
+    <string id="CSR_StartOption_Experimental" text="文化开局，全新优化（实验版）" />
+    <string id="CSR_StartOption_Experimental_Desc" text="通过一次又一次的选择，塑造你的角色，从你最初生活的环境到现在人们对你的称呼，然后开始你所构想的人生。" />
+    <string id="CSR_Story_LifeAsTold" text="这就是你所讲述的人生" />
+    <string id="CSR_Story_LifeBeat" text="  {BEAT}" />
+    <string id="CSR_SwornHouses_Desc_Plain" text="哪些家族在您建立时向您宣誓效忠，而他们的誓言又让您付出了什么代价？" />
+    <string id="CSR_SwornHouses_Four_Shut" text="四座房屋赠送土地：你的生命中，从未出现过四座愿意跪拜的房屋。" />
+    <string id="CSR_SwornHouses_None_Shut" text="皇冠孤零零地矗立着：已经有太多房屋欠下了你的恩情，它们假装自己没有受到你的庇护。" />
+    <string id="CSR_SwornHouses_Six_Shut" text="一个六人组成的法庭：这种规模的法庭通常围绕着某个重要人物而存在，而你的名字目前还未达到这个程度。" />
+    <string id="CSR_SwornHouses_Two_Shut" text="有两种情况：要么没有任何家族知道你的名字，要么说，实际上有超过两个家族知道你的名字。" />
+    <string id="CSR_Trade_Labor_Deed" text="没有任何东西以你的名字登记，而且你也没有支付任何租金。你未来将要拥有的所有东西，都还在前方。" />
+    <string id="CSR_Trade_Property" text="您开始时拥有哪些资产？" />
+    <string id="CSR_Traditions_Commons_Shut" text="公共利益：你从未真正属于人民，而且没有人会忘记你来自哪个家族。" />
+    <string id="CSR_Traditions_Council_Shut" text="一个由贵族组成的委员会：你可能找不到足够多受你恩惠的杰出人物，以填补委员会的席位。" />
+    <string id="CSR_Traditions_Crown_Shut" text="一顶铁冠：你的人生经历中，没有人会听从你的指示，除非你重复两次。" />
+    <string id="CSR_Traditions_Desc_Plain" text="您的新领地将从哪些传统开始？" />
+    <string id="CSR_Traditions_War_Shut" text="你还没有在军队中服役足够的时间，无法像管理一个营那样管理一个类似机构。" />
+    <string id="CSR_Warband_Company_Shut" text="一家公司：你可能从未见过足够多的人一起站立，以至于能抬起一个物体，或者你见过的人数远远超过了这一点。" />
+    <string id="CSR_Warband_Desc_Revamped" text="除了你的同伴之外，还有哪些部队会和你一起行动？" />
+    <string id="CSR_Warband_Few_Shut" text="很少有人跟随你：要么没有人跟随，要么跟随的人会远远超过一小部分。" />
+    <string id="CSR_Warband_Host_Revamped" text="尽可能多地喂养它们" />
+    <string id="CSR_Warband_Host_Shut" text="无论你走到哪里，都能找到支持你的人：你所做的一切，从未能团结如此多的人在同一旗帜下。" />
+    <string id="CSR_Warband_Life" text="无论你的人生亏欠了你多少" />
+    <string id="CSR_Warband_Life_Desc" text="{REASON}" />
+    <string id="CSR_Warband_None_Shut" text="独自骑行：太多男人欠你一个冬天，让你能够离开他们。" />
+    <string id="CSR_Warband_Warband_Shut" text="一支军队：在您一生的任何时候，可能都不会有如此多的长矛聚集在一个地方。" />
+    <string id="CSR_Warband_Why_Following" text="那些欠你钱，或者欠那些欠你钱的人，并且被告知去哪里的人。" />
+    <string id="CSR_Warband_Why_Martial" text="你们并肩作战的士兵，宁愿追随你们，也不愿去寻找新的领队。" />
+    <string id="CSR_YoungerSiblings_Both" text="两者都是种植的" />
+    <string id="CSR_YoungerSiblings_Both_Desc" text="他们都已经长大了。" />
+    <string id="CSR_YoungerSiblings_Brother" text="你的兄弟已经长大了" />
+    <string id="CSR_YoungerSiblings_Brother_Desc" text="你的哥哥已经长大了，而你的妹妹仍然是个孩子。" />
+    <string id="CSR_YoungerSiblings_Children" text="两者都还是孩子" />
+    <string id="CSR_YoungerSiblings_Children_Desc" text="他们还只是孩子，年纪太小，需要你的照顾。" />
+    <string id="CSR_YoungerSiblings_Desc" text="在你开始的时候，你的弟弟和妹妹还都是孩子吗？" />
+    <string id="CSR_YoungerSiblings_Sister" text="你的姐姐已经长大了" />
+    <string id="CSR_YoungerSiblings_Sister_Desc" text="你的姐姐已经长大了，而你的弟弟还只是个孩子。" />
+    <string id="CSR_YoungerSiblings_Title" text="你的弟弟和妹妹" />
+    <string id="CSR_Panel_Location_Auto_Life" text="开始：你的人生把你带到了这样的地方，一个属于你的人民的村庄，在那里生活在户外；或者是一个属于你的人民的城镇，但那里的人们似乎什么也不说" />
+    <string id="CSR_ShowMenu_Fleet" text="水" />
+    <string id="CSR_ShowMenu_Fleet_Hint" text="在“文化开局重制”版本中，选择此选项。 禁用：水源不可使用，你没有任何船只，你的故事将从陆地上开始。" />
+    <string id="CSR_ShowMenu_HouseholdHearth" text="配偶和子女" />
+    <string id="CSR_ShowMenu_HouseholdHearth_Hint" text="在“文化开局重制”模式下，选择此选项时，你的配偶和子女不会被纳入游戏，你将以单身状态开始游戏。" />
+    <string id="CSR_ShowMenu_HouseholdParents" text="父母" />
+    <string id="CSR_ShowMenu_HouseholdParents_Hint" text="在“文化开局重制”版本中，启用此选项。关闭状态：你的个人经历将决定你的哪位父母还活着。如果所有三个家庭背景选项都处于关闭状态，那么你的父母都将像原版游戏一样，全部去世。" />
+    <string id="CSR_Mode_Story" text="故事开始" />
+    <string id="CSR_Mode_Story_Desc" text="首先选择你的出身，然后讲述你的人生经历。每个选项都会显示它所带来的影响，在您选择之前。" />
+    <string id="CSR_StartOption_Story" text="故事开始" />
+    <string id="CSR_StartOption_Story_Desc" text="首先选择你的出身，然后讲述你的人生经历。每个选项都会显示它所带来的影响，在您选择之前。" />
+    <string id="CSR_Story_Attribute" text="+{AMOUNT} {NAME}" />
+    <string id="CSR_Story_Focus" text="+{AMOUNT} 集中于{NAME}" />
+    <string id="CSR_Story_Gold" text="+{AMOUNT} 丹纳尔 (货币单位)" />
+    <string id="CSR_Story_Relation" text="+{AMOUNT} 与您所在领地的统治者的关系" />
+    <string id="CSR_Story_Skill" text="+{AMOUNT} {NAME}的技能" />
+    <string id="CSR_Story_Trait" text="+{AMOUNT} {NAME}" />
+    <string id="CSR_Story_TraitDown" text="{AMOUNT} {NAME}" />
+    <string id="CSR_Story_Troops" text="+{AMOUNT} 士兵数量" />
+    <string id="CSR_StoryA_age_court" text="在朝廷供职" />
+    <string id="CSR_StoryA_age_tourney" text="参加了各种比赛" />
+    <string id="CSR_StoryA_age_trade" text="进行了一笔交易" />
+    <string id="CSR_StoryA_birth_hunters" text="猎人" />
+    <string id="CSR_StoryA_birth_smiths" text="铁匠" />
+    <string id="CSR_StoryA_birth_traders" text="商人" />
+    <string id="CSR_StoryA_car_coin" text="附带优惠" />
+    <string id="CSR_StoryA_car_guard" text="带有警卫" />
+    <string id="CSR_StoryA_car_route" text="带有路线的" />
+    <string id="CSR_StoryA_child_books" text="与一位学者" />
+    <string id="CSR_StoryA_child_fights" text="与其他孩子发生冲突" />
+    <string id="CSR_StoryA_child_horses" text="带着马匹" />
+    <string id="CSR_StoryA_com_craft" text="手工艺品" />
+    <string id="CSR_StoryA_com_farm" text="农夫" />
+    <string id="CSR_StoryA_com_hire" text="雇佣工作" />
+    <string id="CSR_StoryA_land_loyal" text="通过忠诚" />
+    <string id="CSR_StoryA_land_steward" text="按照良好规范" />
+    <string id="CSR_StoryA_land_war" text="在战争中" />
+    <string id="CSR_StoryA_lless_envoy" text="作为一名使节" />
+    <string id="CSR_StoryA_lless_purse" text="作为钱包" />
+    <string id="CSR_StoryA_lless_sword" text="作为一把剑" />
+    <string id="CSR_StoryA_merc_band" text="领导一个乐队" />
+    <string id="CSR_StoryA_merc_hunt" text="追捕土匪" />
+    <string id="CSR_StoryA_merc_pay" text="薪资优厚" />
+    <string id="CSR_StoryA_mon_name" text="以您的名义" />
+    <string id="CSR_StoryA_mon_war" text="通过战争" />
+    <string id="CSR_StoryA_mon_wealth" text="通过财富" />
+    <string id="CSR_StoryA_out_flight" text="一次飞行" />
+    <string id="CSR_StoryA_out_gang" text="一个团伙" />
+    <string id="CSR_StoryA_out_theft" text="一起盗窃事件" />
+    <string id="CSR_StoryA_reb_army" text="领导那些愤怒的人" />
+    <string id="CSR_StoryA_reb_gold" text="为了黄金" />
+    <string id="CSR_StoryA_reb_just" text="为了正义" />
+    <string id="CSR_StoryA_sea_bosun" text="维持一支团队" />
+    <string id="CSR_StoryA_sea_crew" text="船舶的船员配置" />
+    <string id="CSR_StoryA_sea_helm" text="掌舵" />
+    <string id="CSR_StoryA_turn_battle" text="一场战斗正在进行" />
+    <string id="CSR_StoryA_turn_mercy" text="挽救了一条生命" />
+    <string id="CSR_StoryA_turn_oath" text="信守誓言" />
+    <string id="CSR_StoryA_youth_scout" text="道路" />
+    <string id="CSR_StoryA_youth_spear" text="长矛" />
+    <string id="CSR_StoryA_youth_streets" text="街道" />
+    <string id="CSR_StoryP_age_court" text="你学会了贵族们说话的方式。" />
+    <string id="CSR_StoryP_age_tourney" text="你在赛场上赢得了名声。" />
+    <string id="CSR_StoryP_age_trade" text="你所获得的成果都被妥善保存了。" />
+    <string id="CSR_StoryP_birth_hunters" text="你从小在森林里长大，并且会使用弓箭。" />
+    <string id="CSR_StoryP_birth_smiths" text="你从小就在锻造炉旁边长大。" />
+    <string id="CSR_StoryP_birth_traders" text="你从小就在市场上数钱长大。" />
+    <string id="CSR_StoryP_car_coin" text="您的存款购买了那些骡子。" />
+    <string id="CSR_StoryP_car_guard" text="你是在货物运送之前就雇佣了安保人员。" />
+    <string id="CSR_StoryP_car_route" text="你发现了一条其他人都没有走过的路。" />
+    <string id="CSR_StoryP_child_books" text="一位学者教你识字和数字。" />
+    <string id="CSR_StoryP_child_fights" text="你总是用拳头解决所有争端。" />
+    <string id="CSR_StoryP_child_horses" text="你是在学会走路之前就学会了骑马。" />
+    <string id="CSR_StoryP_com_craft" text="你卖的是你生产的产品。" />
+    <string id="CSR_StoryP_com_farm" text="你的田地滋养着你的村庄。" />
+    <string id="CSR_StoryP_com_hire" text="你被雇佣作为一名保安。" />
+    <string id="CSR_StoryP_land_loyal" text="你从未离开过你的领主的身边。" />
+    <string id="CSR_StoryP_land_steward" text="你管理领主的土地非常出色。" />
+    <string id="CSR_StoryP_land_war" text="你是在你主人的战争中赢得它的。" />
+    <string id="CSR_StoryP_lless_envoy" text="你肩负着你主人的承诺。" />
+    <string id="CSR_StoryP_lless_purse" text="你负责管理你的领主的账务。" />
+    <string id="CSR_StoryP_lless_sword" text="你率领着你的领主的军队。" />
+    <string id="CSR_StoryP_merc_band" text="你雇用了你自己的工人。" />
+    <string id="CSR_StoryP_merc_hunt" text="你为一位领主清理了道路。" />
+    <string id="CSR_StoryP_merc_pay" text="你选择了薪水最高的那个工作。" />
+    <string id="CSR_StoryP_mon_name" text="人们为你欢呼。" />
+    <string id="CSR_StoryP_mon_war" text="是你的战士们将你带到了那个位置。" />
+    <string id="CSR_StoryP_mon_wealth" text="你购买了你所需要的忠诚度。" />
+    <string id="CSR_StoryP_out_flight" text="你逃避了领主的审判。" />
+    <string id="CSR_StoryP_out_gang" text="你领导着一个自己的团伙。" />
+    <string id="CSR_StoryP_out_theft" text="你偷了一个富人的钱包。" />
+    <string id="CSR_StoryP_reb_army" text="愤怒的情绪紧随其后。" />
+    <string id="CSR_StoryP_reb_gold" text="竞争对手支付了你费用，让你升职。" />
+    <string id="CSR_StoryP_reb_just" text="您的君主违反了法律。" />
+    <string id="CSR_StoryP_sea_bosun" text="你约束了水手们的行为。" />
+    <string id="CSR_StoryP_sea_crew" text="你负责划桨和操纵船上的各种装置。" />
+    <string id="CSR_StoryP_sea_helm" text="你学会了在风暴中掌舵。" />
+    <string id="CSR_StoryP_turn_battle" text="当其他人退缩时，你坚守阵地。" />
+    <string id="CSR_StoryP_turn_mercy" text="你放过了那个乞求饶恕的敌人。" />
+    <string id="CSR_StoryP_turn_oath" text="你信守承诺，即使这给你带来了损失。" />
+    <string id="CSR_StoryP_youth_scout" text="您带领游客穿梭于山间。" />
+    <string id="CSR_StoryP_youth_spear" text="你使用了村里征收的资金进行钻探。" />
+    <string id="CSR_StoryP_youth_streets" text="你了解了哪些门可以通过行贿打开。" />
+    <string id="CSR_StoryQ_birth" text="你的家人都做了些什么？" />
+    <string id="CSR_StoryQ_caravan" text="你是如何建造你的房车/旅行车的？" />
+    <string id="CSR_StoryQ_childhood" text="你小时候的每一天都过得怎么样？" />
+    <string id="CSR_StoryQ_coming_of_age" text="你成年之后做了什么？" />
+    <string id="CSR_StoryQ_commoner" text="您现在靠什么谋生？" />
+    <string id="CSR_StoryQ_landed" text="你是如何获得你的封地？" />
+    <string id="CSR_StoryQ_landless" text="你如何效忠于你的君主？" />
+    <string id="CSR_StoryQ_mercenary" text="你签订的第一个合同是什么？" />
+    <string id="CSR_StoryQ_monarch" text="你是如何登上王位的？" />
+    <string id="CSR_StoryQ_outlaw" text="是什么让你走上了这条不归路？" />
+    <string id="CSR_StoryQ_rebel" text="你为什么要反抗？" />
+    <string id="CSR_StoryQ_sea" text="大海教会了你什么？" />
+    <string id="CSR_StoryQ_turning_point" text="是什么让你走上了这条道路？" />
+    <string id="CSR_StoryQ_youth" text="你随着成长，学到了什么？" />
+    <string id="CSR_StoryS_birth" text="您的家人" />
+    <string id="CSR_StoryS_caravan" text="您的房车" />
+    <string id="CSR_StoryS_childhood" text="童工" />
+    <string id="CSR_StoryS_coming_of_age" text="成长" />
+    <string id="CSR_StoryS_commoner" text="您的生活" />
+    <string id="CSR_StoryS_landed" text="您的领地" />
+    <string id="CSR_StoryS_landless" text="您的服务" />
+    <string id="CSR_StoryS_mercenary" text="您的第一份合同" />
+    <string id="CSR_StoryS_monarch" text="你的王座" />
+    <string id="CSR_StoryS_outlaw" text="你的罪行" />
+    <string id="CSR_StoryS_rebel" text="你的反抗" />
+    <string id="CSR_StoryS_sea" text="海洋" />
+    <string id="CSR_StoryS_turning_point" text="转折点" />
+    <string id="CSR_StoryS_youth" text="少年" />
+  </strings>
+</base>
